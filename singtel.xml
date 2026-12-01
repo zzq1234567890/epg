@@ -472,14 +472,6 @@
 		<display-name>Sony MAX</display-name>
 		<icon src="https://asset.v3.singtelcast.com/channel/img/sony-max.png" />
 	</channel>
-	<channel id="5670">
-		<display-name>maa movies</display-name>
-		<icon src="https://asset.v3.singtelcast.com/channel/img/maa_movies.png" />
-	</channel>
-	<channel id="5671">
-		<display-name>Star Maa</display-name>
-		<icon src="https://asset.v3.singtelcast.com/channel/img/maa_tv.png" />
-	</channel>
 	<channel id="5676">
 		<display-name>Times Now</display-name>
 		<icon src="https://asset.v3.singtelcast.com/channel/img/times-now.png" />
@@ -103004,110 +102996,6 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 	<programme channel="5668" start="20261206120000 +0000" stop="20261206142700 +0000">
 		<title>Alpha</title>
 		<desc>A genetically enhanced assassin hunts those tied to a secret military program, only to uncover a buried family history that changes what her revenge means.</desc>
-	</programme>
-	<programme channel="5670" start="20261129160000 +0000" stop="20261130040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261130040000 +0000" stop="20261130160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261130160000 +0000" stop="20261201040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261201040000 +0000" stop="20261201160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261201160000 +0000" stop="20261202040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261202040000 +0000" stop="20261202160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261202160000 +0000" stop="20261203040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261203040000 +0000" stop="20261203160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261203160000 +0000" stop="20261204040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261204040000 +0000" stop="20261204160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261204160000 +0000" stop="20261205040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261205040000 +0000" stop="20261205160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5670" start="20261205160000 +0000" stop="20261206040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261129160000 +0000" stop="20261130040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261130040000 +0000" stop="20261130160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261130160000 +0000" stop="20261201040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261201040000 +0000" stop="20261201160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261201160000 +0000" stop="20261202040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261202040000 +0000" stop="20261202160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261202160000 +0000" stop="20261203040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261203040000 +0000" stop="20261203160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261203160000 +0000" stop="20261204040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261204040000 +0000" stop="20261204160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261204160000 +0000" stop="20261205040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261205040000 +0000" stop="20261205160000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
-	</programme>
-	<programme channel="5671" start="20261205160000 +0000" stop="20261206040000 +0000">
-		<title>The channel has ceased</title>
-		<desc>The channel has ceased</desc>
 	</programme>
 	<programme channel="5676" start="20261129160000 +0000" stop="20261129170000 +0000">
 		<title>INDIA UPFRONT</title>
