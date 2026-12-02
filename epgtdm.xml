@@ -68,7 +68,6 @@
   </programme>
   <programme start="20261202140000 +0800" stop="20261202150000 +0800" channel="澳視澳門 91台">
     <title lang="zh">每日財經</title>
-    <live/>
   </programme>
   <programme start="20261202150000 +0800" stop="20261202154000 +0800" channel="澳視澳門 91台">
     <title lang="zh">重播競健群英 2026</title>
@@ -123,6 +122,7 @@
   </programme>
   <programme start="20261202230000 +0800" stop="20261202231500 +0800" channel="澳視澳門 91台">
     <title lang="zh">營商創新研究所</title>
+    <live/>
   </programme>
   <programme start="20261202231500 +0800" stop="20261202235000 +0800" channel="澳視澳門 91台">
     <title lang="zh">晚間新聞</title>
@@ -187,10 +187,10 @@
   <programme start="20261203090200 +0800" stop="20261203092500 +0800" channel="澳視澳門 91台">
     <title lang="zh">熱鬧新聽力</title>
   </programme>
-  <programme start="20261203092500 +0800" stop="20261203100000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">海闊潮生</title>
+  <programme start="20261203092500 +0800" stop="20261203094000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">青春旁聽生</title>
   </programme>
-  <programme start="20261203100000 +0800" stop="20261203103000 +0800" channel="澳視澳門 91台">
+  <programme start="20261203094000 +0800" stop="20261203103000 +0800" channel="澳視澳門 91台">
     <title lang="zh">新聞報道</title>
   </programme>
   <programme start="20261203103000 +0800" stop="20261203104600 +0800" channel="澳視澳門 91台">
@@ -315,7 +315,6 @@
   </programme>
   <programme start="20261202143000 +0800" stop="20261202151500 +0800" channel="澳視葡文 92台">
     <title lang="zh">Queridos Papás</title>
-    <live/>
   </programme>
   <programme start="20261202151500 +0800" stop="20261202153000 +0800" channel="澳視葡文 92台">
     <title lang="zh">O Carrinho Poli T4</title>
@@ -355,6 +354,7 @@
   </programme>
   <programme start="20261202223500 +0800" stop="20261202231000 +0800" channel="澳視葡文 92台">
     <title lang="zh">TDM News</title>
+    <live/>
   </programme>
   <programme start="20261202231000 +0800" stop="20261202235000 +0800" channel="澳視葡文 92台">
     <title lang="zh">Construção Conjunta</title>
@@ -472,7 +472,6 @@
   </programme>
   <programme start="20261202140000 +0800" stop="20261202150000 +0800" channel="澳門資訊 94台">
     <title lang="zh">每日財經</title>
-    <live/>
   </programme>
   <programme start="20261202150000 +0800" stop="20261202152500 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -536,6 +535,7 @@
   </programme>
   <programme start="20261202230000 +0800" stop="20261202231500 +0800" channel="澳門資訊 94台">
     <title lang="zh">營商創新研究所</title>
+    <live/>
   </programme>
   <programme start="20261202231500 +0800" stop="20261202235000 +0800" channel="澳門資訊 94台">
     <title lang="zh">晚間新聞</title>
@@ -573,8 +573,11 @@
   <programme start="20261203090000 +0800" stop="20261203093000 +0800" channel="澳門資訊 94台">
     <title lang="zh">重播早晨新聞</title>
   </programme>
-  <programme start="20261203093000 +0800" stop="20261203100000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">灣區全媒睇</title>
+  <programme start="20261203093000 +0800" stop="20261203094000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">海派百工2</title>
+  </programme>
+  <programme start="20261203094000 +0800" stop="20261203100000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
   </programme>
   <programme start="20261203100000 +0800" stop="20261203103000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -722,7 +725,6 @@
   </programme>
   <programme start="20261202131500 +0800" stop="20261202170000 +0800" channel="澳門體育 93台">
     <title lang="zh">2026美國網球公開賽：女單4強</title>
-    <live/>
   </programme>
   <programme start="20261202170000 +0800" stop="20261202175500 +0800" channel="澳門體育 93台">
     <title lang="zh">2026印尼羽毛球公開賽：混雙4強</title>
@@ -747,6 +749,7 @@
   </programme>
   <programme start="20261202223000 +0800" stop="20261202232500 +0800" channel="澳門體育 93台">
     <title lang="zh">錄播亞洲冠軍精英聯賽：神戶勝利船 對 紐卡素噴射機</title>
+    <live/>
   </programme>
   <programme start="20261202232500 +0800" stop="20261202233000 +0800" channel="澳門體育 93台">
     <title lang="zh">體育新聞</title>
@@ -822,7 +825,6 @@
   </programme>
   <programme start="20261202130200 +0800" stop="20261202155700 +0800" channel="澳門綜藝 95台">
     <title lang="zh">好劇連場: 星落凝成糖</title>
-    <live/>
   </programme>
   <programme start="20261202155700 +0800" stop="20261202160500 +0800" channel="澳門綜藝 95台">
     <title lang="zh">國寶時刻</title>
@@ -862,6 +864,7 @@
   </programme>
   <programme start="20261202213500 +0800" stop="20261202230800 +0800" channel="澳門綜藝 95台">
     <title lang="zh">寵他，還是愛我？</title>
+    <live/>
   </programme>
   <programme start="20261202230800 +0800" stop="20261203000100 +0800" channel="澳門綜藝 95台">
     <title lang="zh">飆速世界</title>
@@ -1009,7 +1012,6 @@
   </programme>
   <programme start="20261202145300 +0800" stop="20261202150000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">他們</title>
-    <live/>
   </programme>
   <programme start="20261202150000 +0800" stop="20261202155000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">葡語新聞</title>
@@ -1055,6 +1057,7 @@
   </programme>
   <programme start="20261202225000 +0800" stop="20261202234000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">葡語新聞</title>
+    <live/>
   </programme>
   <programme start="20261202234000 +0800" stop="20261203004000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">家家有本事</title>
