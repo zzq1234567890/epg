@@ -26,6 +26,7 @@
   </channel>
   <programme start="20261204070000 +0800" stop="20261204080000 +0800" channel="澳視澳門 91台">
     <title lang="zh">早晨新聞</title>
+    <live/>
   </programme>
   <programme start="20261204080000 +0800" stop="20261204090000 +0800" channel="澳視澳門 91台">
     <title lang="zh">澳門早晨</title>
@@ -419,6 +420,7 @@
   </programme>
   <programme start="20261204070000 +0800" stop="20261204080000 +0800" channel="澳門資訊 94台">
     <title lang="zh">早晨新聞</title>
+    <live/>
   </programme>
   <programme start="20261204080000 +0800" stop="20261204090000 +0800" channel="澳門資訊 94台">
     <title lang="zh">澳門早晨</title>
@@ -938,7 +940,6 @@
   </programme>
   <programme start="20261204033000 +0800" stop="20261204034000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">國寶時刻</title>
-    <live/>
   </programme>
   <programme start="20261204034000 +0800" stop="20261204040000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">靈感大灣區</title>
@@ -960,6 +961,7 @@
   </programme>
   <programme start="20261204070000 +0800" stop="20261204073000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+    <live/>
   </programme>
   <programme start="20261204073000 +0800" stop="20261204080000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">英語新聞</title>
