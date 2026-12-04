@@ -1,13 +1,13 @@
-RTHK tv31 20261204: 37 programmes
 RTHK tv31 20261205: 41 programmes
-RTHK tv32 20261204: 66 programmes
-RTHK tv32 20261205: 58 programmes
-RTHK tv33 20261204: 32 programmes
+RTHK tv31 20261206: 44 programmes
+RTHK tv32 20261205: 66 programmes
+RTHK tv32 20261206: 50 programmes
 RTHK tv33 20261205: 32 programmes
-RTHK tv34 20261204: 72 programmes
+RTHK tv33 20261206: 31 programmes
 RTHK tv34 20261205: 72 programmes
-RTHK tv35 20261204: 45 programmes
+RTHK tv34 20261206: 52 programmes
 RTHK tv35 20261205: 42 programmes
+RTHK tv35 20261206: 43 programmes
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "https://raw.githubusercontent.com/XMLTV/xmltv/master/xmltv.dtd">
 <tv generator-info-name="RTHK TV EPG PHP" generator-info-url="https://www.rthk.hk/timetable/tv33">
@@ -16,150 +16,6 @@ RTHK tv35 20261205: 42 programmes
 <channel id="香港電台33"><display-name lang="zh">香港電台33</display-name></channel>
 <channel id="香港電台34"><display-name lang="zh">香港電台34</display-name></channel>
 <channel id="香港電台35"><display-name lang="zh">香港電台35</display-name></channel>
-<programme channel="香港電台31" start="20261204000000 +0800" stop="20261204003000 +0800">
-<title lang="zh">灣區全媒睇</title>
-<desc lang="zh">第一千三百零四集</desc>
-</programme>
-<programme channel="香港電台31" start="20261204003000 +0800" stop="20261204010000 +0800">
-<title lang="zh">鏗鏘集</title>
-<desc lang="zh">低空「落地」</desc>
-</programme>
-<programme channel="香港電台31" start="20261204010000 +0800" stop="20261204020000 +0800">
-<title lang="zh">如果奔跑是我的人生</title>
-<desc lang="zh">第十一集：安心母親的打算</desc>
-</programme>
-<programme channel="香港電台31" start="20261204020000 +0800" stop="20261204023000 +0800">
-<title lang="zh">十八好時光</title>
-<desc lang="zh">十八好時光 12月3日</desc>
-</programme>
-<programme channel="香港電台31" start="20261204023000 +0800" stop="20261204033000 +0800">
-<title lang="zh">《2026未來科學大獎音樂會》</title>
-<desc lang="zh">《2026未來科學大獎音樂會》</desc>
-</programme>
-<programme channel="香港電台31" start="20261204033000 +0800" stop="20261204043000 +0800">
-<title lang="zh">家事法庭</title>
-<desc lang="zh">第二十集：秦睿代理任海平離婚案</desc>
-</programme>
-<programme channel="香港電台31" start="20261204043000 +0800" stop="20261204053000 +0800">
-<title lang="zh">雙城記-兩岸主播逛香港</title>
-<desc lang="zh">發現屯門</desc>
-</programme>
-<programme channel="香港電台31" start="20261204053000 +0800" stop="20261204060000 +0800">
-<title lang="zh">鏗鏘集</title>
-<desc lang="zh">低空「落地」</desc>
-</programme>
-<programme channel="香港電台31" start="20261204060000 +0800" stop="20261204063000 +0800">
-<title lang="zh">凝聚香港</title>
-<desc lang="zh">第一千一百六十四集</desc>
-</programme>
-<programme channel="香港電台31" start="20261204063000 +0800" stop="20261204065000 +0800">
-<title lang="zh">BobieLand</title>
-<desc lang="zh">第三百五十六集 - 【嘉賓來了】魚拓藝術家-李振華</desc>
-</programme>
-<programme channel="香港電台31" start="20261204065000 +0800" stop="20261204070500 +0800">
-<title lang="zh">快樂魔法森林</title>
-<desc lang="zh">赫伯特的肥料</desc>
-</programme>
-<programme channel="香港電台31" start="20261204070500 +0800" stop="20261204071500 +0800">
-<title lang="zh">奀菇菇搞搞震 2</title>
-<desc lang="zh">不翼而飛</desc>
-</programme>
-<programme channel="香港電台31" start="20261204071500 +0800" stop="20261204073000 +0800">
-<title lang="zh">奀菇菇搞搞震 2</title>
-<desc lang="zh">自信訓練班</desc>
-</programme>
-<programme channel="香港電台31" start="20261204073000 +0800" stop="20261204080000 +0800">
-<title lang="zh">灣區全媒睇</title>
-<desc lang="zh">第一千三百零四集</desc>
-</programme>
-<programme channel="香港電台31" start="20261204080000 +0800" stop="20261204080500 +0800">
-<title lang="zh">政正關你事</title>
-<desc lang="zh">勞工及福利局｜社區飯堂｜一齊開飯 $10背後的社區溫度</desc>
-</programme>
-<programme channel="香港電台31" start="20261204080500 +0800" stop="20261204100000 +0800">
-<title lang="zh">千禧年代</title>
-<desc lang="zh">千禧年代 12月4日</desc>
-</programme>
-<programme channel="香港電台31" start="20261204100000 +0800" stop="20261204140000 +0800">
-<title lang="zh">2026年成都國際乒聯混合團體世界盃</title>
-<desc lang="zh">12月4日日間賽事</desc>
-</programme>
-<programme channel="香港電台31" start="20261204140000 +0800" stop="20261204140500 +0800">
-<title lang="zh">政正關你事</title>
-<desc lang="zh">勞工及福利局｜社區飯堂｜一齊開飯 $10背後的社區溫度</desc>
-</programme>
-<programme channel="香港電台31" start="20261204140500 +0800" stop="20261204143000 +0800">
-<title lang="zh">灣區全媒睇</title>
-<desc lang="zh">第一千三百零四集</desc>
-</programme>
-<programme channel="香港電台31" start="20261204143000 +0800" stop="20261204150000 +0800">
-<title lang="zh">凝聚香港</title>
-<desc lang="zh">第一千一百六十四集</desc>
-</programme>
-<programme channel="香港電台31" start="20261204150000 +0800" stop="20261204170000 +0800">
-<title lang="zh">2026年國家憲法日座談會</title>
-<desc lang="zh">2026年國家憲法日座談會</desc>
-</programme>
-<programme channel="香港電台31" start="20261204170000 +0800" stop="20261204172000 +0800">
-<title lang="zh">BobieLand</title>
-<desc lang="zh">第三百五十七集 - 【玩轉星期五】鬥智鬥「好氣」</desc>
-</programme>
-<programme channel="香港電台31" start="20261204172000 +0800" stop="20261204173500 +0800">
-<title lang="zh">快樂魔法森林</title>
-<desc lang="zh">逆向任務</desc>
-</programme>
-<programme channel="香港電台31" start="20261204173500 +0800" stop="20261204174500 +0800">
-<title lang="zh">奀菇菇搞搞震 2</title>
-<desc lang="zh">向蝸牛說不</desc>
-</programme>
-<programme channel="香港電台31" start="20261204174500 +0800" stop="20261204180000 +0800">
-<title lang="zh">奀菇菇搞搞震 2</title>
-<desc lang="zh">狂野日</desc>
-</programme>
-<programme channel="香港電台31" start="20261204180000 +0800" stop="20261204183000 +0800">
-<title lang="zh">灣區全媒睇</title>
-<desc lang="zh">第一千三百零五集</desc>
-</programme>
-<programme channel="香港電台31" start="20261204183000 +0800" stop="20261204190000 +0800">
-<title lang="zh">凝聚香港</title>
-</programme>
-<programme channel="香港電台31" start="20261204190000 +0800" stop="20261204193000 +0800">
-<title lang="zh">新聞天地</title>
-<desc lang="zh">20261204</desc>
-</programme>
-<programme channel="香港電台31" start="20261204193000 +0800" stop="20261204202500 +0800">
-<title lang="zh">如果奔跑是我的人生</title>
-<desc lang="zh">第十二集：周凱澤跟好友訴苦</desc>
-</programme>
-<programme channel="香港電台31" start="20261204202500 +0800" stop="20261204203000 +0800">
-<title lang="zh">政正關你事 - 官員講話摘要</title>
-</programme>
-<programme channel="香港電台31" start="20261204203000 +0800" stop="20261204212500 +0800">
-<title lang="zh">家事法庭</title>
-<desc lang="zh">第二十一集：任海平假離婚疑雲</desc>
-</programme>
-<programme channel="香港電台31" start="20261204212500 +0800" stop="20261204213000 +0800">
-<title lang="zh">政正關你事 - 官員講話摘要</title>
-</programme>
-<programme channel="香港電台31" start="20261204213000 +0800" stop="20261204220000 +0800">
-<title lang="zh">One Journey, Two Worlds</title>
-<desc lang="zh">Connected By Flavour</desc>
-</programme>
-<programme channel="香港電台31" start="20261204220000 +0800" stop="20261204223000 +0800">
-<title lang="zh">廣播道會客室</title>
-<desc lang="zh">廣播道會客室｜阮蘇少湄 (2)</desc>
-</programme>
-<programme channel="香港電台31" start="20261204223000 +0800" stop="20261204230000 +0800">
-<title lang="zh">獅子山下</title>
-<desc lang="zh">四季歌（上）</desc>
-</programme>
-<programme channel="香港電台31" start="20261204230000 +0800" stop="20261204233000 +0800">
-<title lang="zh">獅子山下</title>
-<desc lang="zh">四季歌（下）</desc>
-</programme>
-<programme channel="香港電台31" start="20261204233000 +0800" stop="20261205000000 +0800">
-<title lang="zh">凝聚香港</title>
-</programme>
 <programme channel="香港電台31" start="20261205000000 +0800" stop="20261205003000 +0800">
 <title lang="zh">灣區全媒睇</title>
 <desc lang="zh">第一千三百零五集</desc>
@@ -193,6 +49,7 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台31" start="20261205060000 +0800" stop="20261205063000 +0800">
 <title lang="zh">凝聚香港</title>
+<desc lang="zh">第一千一百六十五集</desc>
 </programme>
 <programme channel="香港電台31" start="20261205063000 +0800" stop="20261205065000 +0800">
 <title lang="zh">BobieLand</title>
@@ -216,6 +73,7 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台31" start="20261205080000 +0800" stop="20261205080500 +0800">
 <title lang="zh">政正關你事 - 官員講話摘要</title>
+<desc lang="zh">政正關你事 - 官員講話摘要 #74 ( 李家超、林定國、蔡若蓮 )</desc>
 </programme>
 <programme channel="香港電台31" start="20261205080500 +0800" stop="20261205090000 +0800">
 <title lang="zh">星期六問責</title>
@@ -241,9 +99,11 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台31" start="20261205113000 +0800" stop="20261205140000 +0800">
 <title lang="zh">2026年成都國際乒聯混合團體世界盃</title>
+<desc lang="zh">準決賽(一)</desc>
 </programme>
 <programme channel="香港電台31" start="20261205140000 +0800" stop="20261205140500 +0800">
 <title lang="zh">政正關你事 - 官員講話摘要</title>
+<desc lang="zh">政正關你事 - 官員講話摘要 #74 ( 李家超、林定國、蔡若蓮 )</desc>
 </programme>
 <programme channel="香港電台31" start="20261205140500 +0800" stop="20261205143000 +0800">
 <title lang="zh">時事摘錄</title>
@@ -315,230 +175,177 @@ RTHK tv35 20261205: 42 programmes
 <title lang="zh">醫生與你</title>
 <desc lang="zh">#582 手部勞損</desc>
 </programme>
-<programme channel="香港電台32" start="20261204000000 +0800" stop="20261204001000 +0800">
-<title lang="zh">時事脈動</title>
-<desc lang="zh">時事脈動 (英語)</desc>
+<programme channel="香港電台31" start="20261206000000 +0800" stop="20261206010000 +0800">
+<title lang="zh">中醫藥旗艦展新篇</title>
+<desc lang="zh">香港中醫醫院</desc>
 </programme>
-<programme channel="香港電台32" start="20261204001000 +0800" stop="20261204003500 +0800">
-<title lang="zh">追夢者</title>
-<desc lang="zh">陳利：挑戰無極限</desc>
+<programme channel="香港電台31" start="20261206010000 +0800" stop="20261206013000 +0800">
+<title lang="zh">體壇快閃</title>
+<desc lang="zh">第38集：少年棒球聯盟｜楊繼文、梁景從</desc>
 </programme>
-<programme channel="香港電台32" start="20261204003500 +0800" stop="20261204010000 +0800">
-<title lang="zh">競爭之合謀有罪 英文版</title>
-<desc lang="zh">第三集 《仙女散花》下</desc>
+<programme channel="香港電台31" start="20261206013000 +0800" stop="20261206020000 +0800">
+<title lang="zh">醫研華章:香港內科醫學院四十周年</title>
+<desc lang="zh">#2 全人守護</desc>
 </programme>
-<programme channel="香港電台32" start="20261204010000 +0800" stop="20261204013000 +0800">
-<title lang="zh">十八好時光</title>
-<desc lang="zh">十八好時光 12月3日</desc>
+<programme channel="香港電台31" start="20261206020000 +0800" stop="20261206023000 +0800">
+<title lang="zh">創業 展能 無界限</title>
+<desc lang="zh">破土見新生</desc>
 </programme>
-<programme channel="香港電台32" start="20261204013000 +0800" stop="20261204020000 +0800">
-<title lang="zh">凝聚香港</title>
-<desc lang="zh">第一千一百六十四集</desc>
+<programme channel="香港電台31" start="20261206023000 +0800" stop="20261206033000 +0800">
+<title lang="zh">海市蜃樓</title>
+<desc lang="zh">第十九集：蜃景之謎被揭開</desc>
 </programme>
-<programme channel="香港電台32" start="20261204020000 +0800" stop="20261204041600 +0800">
-<title lang="zh">寰宇直播</title>
-<desc lang="zh">寰宇直播</desc>
-</programme>
-<programme channel="香港電台32" start="20261204041600 +0800" stop="20261204073500 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204073500 +0800" stop="20261204074000 +0800">
-<title lang="zh">政正關你事</title>
-<desc lang="zh">勞工及福利局｜社區飯堂｜一齊開飯 $10背後的社區溫度</desc>
-</programme>
-<programme channel="香港電台32" start="20261204074000 +0800" stop="20261204074400 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204074400 +0800" stop="20261204082100 +0800">
-<title lang="zh">2026年國家憲法日升旗儀式</title>
-<desc lang="zh">2026年國家憲法日升旗儀式</desc>
-</programme>
-<programme channel="香港電台32" start="20261204082100 +0800" stop="20261204100000 +0800">
-<title lang="zh">千禧年代</title>
-<desc lang="zh">千禧年代 12月4日</desc>
-</programme>
-<programme channel="香港電台32" start="20261204100000 +0800" stop="20261204100500 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204100500 +0800" stop="20261204103000 +0800">
-<title lang="zh">灣區全媒睇</title>
-<desc lang="zh">第一千三百零四集</desc>
-</programme>
-<programme channel="香港電台32" start="20261204103000 +0800" stop="20261204103500 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204103500 +0800" stop="20261204110000 +0800">
-<title lang="zh">凝聚香港</title>
-<desc lang="zh">第一千一百六十四集</desc>
-</programme>
-<programme channel="香港電台32" start="20261204110000 +0800" stop="20261204111000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204111000 +0800" stop="20261204112000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204112000 +0800" stop="20261204113000 +0800">
-<title lang="zh">國寶時刻 – 精裝版</title>
-</programme>
-<programme channel="香港電台32" start="20261204113000 +0800" stop="20261204114000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204114000 +0800" stop="20261204120000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204120000 +0800" stop="20261204121000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204121000 +0800" stop="20261204122000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204122000 +0800" stop="20261204123000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">方形象紋金飾片</desc>
-</programme>
-<programme channel="香港電台32" start="20261204123000 +0800" stop="20261204124000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204124000 +0800" stop="20261204130000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204130000 +0800" stop="20261204130700 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204130700 +0800" stop="20261204132000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204132000 +0800" stop="20261204133000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">三國彩繪宴娛圖漆盤</desc>
-</programme>
-<programme channel="香港電台32" start="20261204133000 +0800" stop="20261204133700 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204133700 +0800" stop="20261204140000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204140000 +0800" stop="20261204141000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204141000 +0800" stop="20261204142000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204142000 +0800" stop="20261204143000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">乾隆款外粉彩內青花鏤空花果紋六方套瓶</desc>
-</programme>
-<programme channel="香港電台32" start="20261204143000 +0800" stop="20261204144000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204144000 +0800" stop="20261204150000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204150000 +0800" stop="20261204151000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204151000 +0800" stop="20261204152000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204152000 +0800" stop="20261204153000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">鑲金獸首瑪瑙杯</desc>
-</programme>
-<programme channel="香港電台32" start="20261204153000 +0800" stop="20261204154000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204154000 +0800" stop="20261204160000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204160000 +0800" stop="20261204161000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204161000 +0800" stop="20261204162000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204162000 +0800" stop="20261204163000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">青花蕭何月下追韓信圖梅瓶</desc>
-</programme>
-<programme channel="香港電台32" start="20261204163000 +0800" stop="20261204164000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204164000 +0800" stop="20261204170000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204170000 +0800" stop="20261204171000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204171000 +0800" stop="20261204172000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204172000 +0800" stop="20261204173000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">《坤輿萬國全圖》</desc>
-</programme>
-<programme channel="香港電台32" start="20261204173000 +0800" stop="20261204174000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204174000 +0800" stop="20261204180000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204180000 +0800" stop="20261204181000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204181000 +0800" stop="20261204182000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204182000 +0800" stop="20261204183000 +0800">
-<title lang="zh">國寶時刻</title>
-<desc lang="zh">青瓷釉下彩羽人纹盤口壺</desc>
-</programme>
-<programme channel="香港電台32" start="20261204183000 +0800" stop="20261204184000 +0800">
-<title lang="zh">新聞簡報</title>
-</programme>
-<programme channel="香港電台32" start="20261204184000 +0800" stop="20261204190000 +0800">
-<title lang="zh">生活．健康．資訊</title>
-</programme>
-<programme channel="香港電台32" start="20261204190000 +0800" stop="20261204193000 +0800">
-<title lang="zh">新聞天地</title>
-<desc lang="zh">20261204</desc>
-</programme>
-<programme channel="香港電台32" start="20261204193000 +0800" stop="20261204200000 +0800">
-<title lang="zh">廣播道會客室</title>
-<desc lang="zh">廣播道會客室｜阮蘇少湄 (2)</desc>
-</programme>
-<programme channel="香港電台32" start="20261204200000 +0800" stop="20261204201500 +0800">
-<title lang="zh">晚間新聞</title>
-</programme>
-<programme channel="香港電台32" start="20261204201500 +0800" stop="20261204210000 +0800">
-<title lang="zh">時事脈動</title>
-</programme>
-<programme channel="香港電台32" start="20261204210000 +0800" stop="20261204215500 +0800">
-<title lang="zh">非凡香港</title>
-<desc lang="zh">海洋公園「食本地鮮」 | 運動員轉型研發運動科技 | 「和弦不同」 | FIBA 3x3</desc>
-</programme>
-<programme channel="香港電台32" start="20261204215500 +0800" stop="20261204220000 +0800">
-<title lang="zh">2026一帶一路．「港」你知</title>
-<desc lang="zh">連繫文化與商業實踐</desc>
-</programme>
-<programme channel="香港電台32" start="20261204220000 +0800" stop="20261204220500 +0800">
-<title lang="zh">政正關你事 - 官員講話摘要</title>
-</programme>
-<programme channel="香港電台32" start="20261204220500 +0800" stop="20261204223000 +0800">
-<title lang="zh">凝聚香港</title>
-</programme>
-<programme channel="香港電台32" start="20261204223000 +0800" stop="20261204230000 +0800">
+<programme channel="香港電台31" start="20261206033000 +0800" stop="20261206040000 +0800">
 <title lang="zh">時事摘錄</title>
 <desc lang="zh">時事摘錄</desc>
 </programme>
-<programme channel="香港電台32" start="20261204230000 +0800" stop="20261204233000 +0800">
-<title lang="zh">廣播道會客室</title>
-<desc lang="zh">廣播道會客室｜阮蘇少湄 (2)</desc>
+<programme channel="香港電台31" start="20261206040000 +0800" stop="20261206043000 +0800">
+<title lang="zh">陪我講-傾心診所</title>
+<desc lang="zh">愛的語言</desc>
 </programme>
-<programme channel="香港電台32" start="20261204233000 +0800" stop="20261205000000 +0800">
-<title lang="zh">時事脈動</title>
+<programme channel="香港電台31" start="20261206043000 +0800" stop="20261206050000 +0800">
+<title lang="zh">Power Up Your English 2.0</title>
+<desc lang="zh">活力英語 2.0 - EP12</desc>
+</programme>
+<programme channel="香港電台31" start="20261206050000 +0800" stop="20261206053000 +0800">
+<title lang="zh">香港故事 ---近水留情</title>
+<desc lang="zh">翱翔海浪間</desc>
+</programme>
+<programme channel="香港電台31" start="20261206053000 +0800" stop="20261206063000 +0800">
+<title lang="zh">31看世界 - 周遊列車- 再出發</title>
+<desc lang="zh">周遊列車 再出發 - 從芝加哥到洛磯山脈</desc>
+</programme>
+<programme channel="香港電台31" start="20261206063000 +0800" stop="20261206073000 +0800">
+<title lang="zh">中醫藥旗艦展新篇</title>
+<desc lang="zh">香港中醫醫院</desc>
+</programme>
+<programme channel="香港電台31" start="20261206073000 +0800" stop="20261206080000 +0800">
+<title lang="zh">鏗鏘集</title>
+<desc lang="zh">低空「落地」</desc>
+</programme>
+<programme channel="香港電台31" start="20261206080000 +0800" stop="20261206082000 +0800">
+<title lang="zh">BobieLand</title>
+<desc lang="zh">第三百五十三集 - 鐵路大冒險</desc>
+</programme>
+<programme channel="香港電台31" start="20261206082000 +0800" stop="20261206083500 +0800">
+<title lang="zh">BobieLand</title>
+<desc lang="zh">第三百五十四集 - 鐵路大冒險之鐵路問答遊戲</desc>
+</programme>
+<programme channel="香港電台31" start="20261206083500 +0800" stop="20261206085500 +0800">
+<title lang="zh">BobieLand</title>
+<desc lang="zh">第三百五十五集 - 【太空衣很重嗎？／環保捏捏樂／一步登天】</desc>
+</programme>
+<programme channel="香港電台31" start="20261206085500 +0800" stop="20261206091000 +0800">
+<title lang="zh">BobieLand</title>
+<desc lang="zh">第三百五十六集 - 【嘉賓來了】魚拓藝術家-李振華</desc>
+</programme>
+<programme channel="香港電台31" start="20261206091000 +0800" stop="20261206093000 +0800">
+<title lang="zh">BobieLand</title>
+<desc lang="zh">第三百五十七集 - 【玩轉星期五】鬥智鬥「好氣」</desc>
+</programme>
+<programme channel="香港電台31" start="20261206093000 +0800" stop="20261206094000 +0800">
+<title lang="zh">快樂魔法森林</title>
+<desc lang="zh">礦洞裏的任務</desc>
+</programme>
+<programme channel="香港電台31" start="20261206094000 +0800" stop="20261206095500 +0800">
+<title lang="zh">快樂魔法森林</title>
+<desc lang="zh">可疑的菲斯</desc>
+</programme>
+<programme channel="香港電台31" start="20261206095500 +0800" stop="20261206100500 +0800">
+<title lang="zh">奀菇菇搞搞震 2</title>
+<desc lang="zh">我要菇飛</desc>
+</programme>
+<programme channel="香港電台31" start="20261206100500 +0800" stop="20261206102000 +0800">
+<title lang="zh">奀菇菇搞搞震 2</title>
+<desc lang="zh">收藏家搬新屋</desc>
+</programme>
+<programme channel="香港電台31" start="20261206102000 +0800" stop="20261206102500 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台31" start="20261206102500 +0800" stop="20261206105000 +0800">
+<title lang="zh">《第78屆香港學校音樂節優勝者匯演精華》</title>
+<desc lang="zh">第二集《管弦飛揚》</desc>
+</programme>
+<programme channel="香港電台31" start="20261206105000 +0800" stop="20261206110000 +0800">
+<title lang="zh">政正關你事</title>
+<desc lang="zh">地區治理 地區「三會」</desc>
+</programme>
+<programme channel="香港電台31" start="20261206110000 +0800" stop="20261206112500 +0800">
+<title lang="zh">雙城聯動</title>
+<desc lang="zh">雙城聯動︰恒指二萬二水平徘徊，後市何時見方向？</desc>
+</programme>
+<programme channel="香港電台31" start="20261206112500 +0800" stop="20261206121000 +0800">
+<title lang="zh">塵封十三載</title>
+<desc lang="zh">第十一集：刀哥手下曲振祥設局一箭雙雕</desc>
+</programme>
+<programme channel="香港電台31" start="20261206121000 +0800" stop="20261206130000 +0800">
+<title lang="zh">塵封十三載</title>
+<desc lang="zh">第十二集：抓到兇手了？</desc>
+</programme>
+<programme channel="香港電台31" start="20261206130000 +0800" stop="20261206131000 +0800">
+<title lang="zh">新聞簡報</title>
+</programme>
+<programme channel="香港電台31" start="20261206131000 +0800" stop="20261206132500 +0800">
+<title lang="zh">教育建言</title>
+</programme>
+<programme channel="香港電台31" start="20261206132500 +0800" stop="20261206133000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台31" start="20261206133000 +0800" stop="20261206153000 +0800">
+<title lang="zh">2026年成都國際乒聯混合團體世界盃</title>
+</programme>
+<programme channel="香港電台31" start="20261206153000 +0800" stop="20261206154000 +0800">
+<title lang="zh">政正關你事</title>
+<desc lang="zh">地區治理 地區「三會」</desc>
+</programme>
+<programme channel="香港電台31" start="20261206154000 +0800" stop="20261206163000 +0800">
+<title lang="zh">識多一點點</title>
+<desc lang="zh">第47(手語版)香港故事-聲音導航#6心鼓共鳴(手語版)亞太廣播聯盟機械人大賽2026#5鐵掌降龍</desc>
+</programme>
+<programme channel="香港電台31" start="20261206163000 +0800" stop="20261206180000 +0800">
+<title lang="zh">學界音樂達人大挑戰2026</title>
+<desc lang="zh">學界音樂達人大挑戰2026</desc>
+</programme>
+<programme channel="香港電台31" start="20261206180000 +0800" stop="20261206183000 +0800">
+<title lang="zh">陪我講-傾心診所</title>
+<desc lang="zh">愛的語言</desc>
+</programme>
+<programme channel="香港電台31" start="20261206183000 +0800" stop="20261206190000 +0800">
+<title lang="zh">大自然深度遊 (普通話版)</title>
+<desc lang="zh">大棠观鸟日志</desc>
+</programme>
+<programme channel="香港電台31" start="20261206190000 +0800" stop="20261206191500 +0800">
+<title lang="zh">新聞天地</title>
+<desc lang="zh">20261206</desc>
+</programme>
+<programme channel="香港電台31" start="20261206191500 +0800" stop="20261206192000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台31" start="20261206192000 +0800" stop="20261206193000 +0800">
+<title lang="zh">政正關你事</title>
+<desc lang="zh">「情緒通」四大助攻</desc>
+</programme>
+<programme channel="香港電台31" start="20261206193000 +0800" stop="20261206200000 +0800">
+<title lang="zh">港樂 • 講樂</title>
+<desc lang="zh">第167集：穎喬</desc>
+</programme>
+<programme channel="香港電台31" start="20261206200000 +0800" stop="20261206220000 +0800">
+<title lang="zh">2026年成都國際乒聯混合團體世界盃</title>
+</programme>
+<programme channel="香港電台31" start="20261206220000 +0800" stop="20261206232500 +0800">
+<title lang="zh">周末大電影：美味緣是您</title>
+</programme>
+<programme channel="香港電台31" start="20261206232500 +0800" stop="20261206233000 +0800">
+<title lang="zh">政正關你事</title>
+<desc lang="zh">「情緒通」四大助攻</desc>
+</programme>
+<programme channel="香港電台31" start="20261206233000 +0800" stop="20261207000000 +0800">
+<title lang="zh">鏗鏘集</title>
+<desc lang="zh">低空「落地」</desc>
 </programme>
 <programme channel="香港電台32" start="20261205000000 +0800" stop="20261205001000 +0800">
 <title lang="zh">時事脈動</title>
+<desc lang="zh">時事脈動 (英語)</desc>
 </programme>
 <programme channel="香港電台32" start="20261205001000 +0800" stop="20261205010000 +0800">
 <title lang="zh">非凡香港</title>
@@ -550,15 +357,18 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台32" start="20261205013000 +0800" stop="20261205020000 +0800">
 <title lang="zh">凝聚香港</title>
+<desc lang="zh">第一千一百六十五集</desc>
 </programme>
 <programme channel="香港電台32" start="20261205020000 +0800" stop="20261205073000 +0800">
 <title lang="zh">生活．健康．資訊</title>
 </programme>
 <programme channel="香港電台32" start="20261205073000 +0800" stop="20261205073500 +0800">
 <title lang="zh">盛事傳城</title>
+<desc lang="zh">盛事傳城 - WTT香港總決賽</desc>
 </programme>
 <programme channel="香港電台32" start="20261205073500 +0800" stop="20261205074000 +0800">
 <title lang="zh">政正關你事 - 官員講話摘要</title>
+<desc lang="zh">政正關你事 - 官員講話摘要 #74 ( 李家超、林定國、蔡若蓮 )</desc>
 </programme>
 <programme channel="香港電台32" start="20261205074000 +0800" stop="20261205080500 +0800">
 <title lang="zh">生活．健康．資訊</title>
@@ -581,12 +391,16 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台32" start="20261205103500 +0800" stop="20261205110000 +0800">
 <title lang="zh">凝聚香港</title>
+<desc lang="zh">第一千一百六十五集</desc>
 </programme>
 <programme channel="香港電台32" start="20261205110000 +0800" stop="20261205111000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205111000 +0800" stop="20261205113000 +0800">
+<programme channel="香港電台32" start="20261205111000 +0800" stop="20261205112000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205112000 +0800" stop="20261205113000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205113000 +0800" stop="20261205114000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -597,8 +411,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205120000 +0800" stop="20261205121000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205121000 +0800" stop="20261205123000 +0800">
+<programme channel="香港電台32" start="20261205121000 +0800" stop="20261205122000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205122000 +0800" stop="20261205123000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205123000 +0800" stop="20261205124000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -609,8 +426,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205130000 +0800" stop="20261205130700 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205130700 +0800" stop="20261205133000 +0800">
+<programme channel="香港電台32" start="20261205130700 +0800" stop="20261205132000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205132000 +0800" stop="20261205133000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205133000 +0800" stop="20261205133700 +0800">
 <title lang="zh">新聞簡報</title>
@@ -621,8 +441,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205140000 +0800" stop="20261205141000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205141000 +0800" stop="20261205143000 +0800">
+<programme channel="香港電台32" start="20261205141000 +0800" stop="20261205142000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205142000 +0800" stop="20261205143000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205143000 +0800" stop="20261205144000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -633,8 +456,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205150000 +0800" stop="20261205151000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205151000 +0800" stop="20261205153000 +0800">
+<programme channel="香港電台32" start="20261205151000 +0800" stop="20261205152000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205152000 +0800" stop="20261205153000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205153000 +0800" stop="20261205154000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -645,8 +471,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205160000 +0800" stop="20261205161000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205161000 +0800" stop="20261205163000 +0800">
+<programme channel="香港電台32" start="20261205161000 +0800" stop="20261205162000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205162000 +0800" stop="20261205163000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205163000 +0800" stop="20261205164000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -657,8 +486,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205170000 +0800" stop="20261205171000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205171000 +0800" stop="20261205173000 +0800">
+<programme channel="香港電台32" start="20261205171000 +0800" stop="20261205172000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205172000 +0800" stop="20261205173000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205173000 +0800" stop="20261205174000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -669,8 +501,11 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台32" start="20261205180000 +0800" stop="20261205181000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261205181000 +0800" stop="20261205183000 +0800">
+<programme channel="香港電台32" start="20261205181000 +0800" stop="20261205182000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261205182000 +0800" stop="20261205183000 +0800">
+<title lang="zh">國寶時刻 – 精裝版</title>
 </programme>
 <programme channel="香港電台32" start="20261205183000 +0800" stop="20261205184000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -687,6 +522,7 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台32" start="20261205193000 +0800" stop="20261205200000 +0800">
 <title lang="zh">雙城聯動</title>
+<desc lang="zh">雙城聯動︰恒指二萬二水平徘徊，後市何時見方向？</desc>
 </programme>
 <programme channel="香港電台32" start="20261205200000 +0800" stop="20261205201000 +0800">
 <title lang="zh">晚間新聞</title>
@@ -714,105 +550,171 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台32" start="20261205230000 +0800" stop="20261205233000 +0800">
 <title lang="zh">雙城聯動</title>
+<desc lang="zh">雙城聯動︰恒指二萬二水平徘徊，後市何時見方向？</desc>
 </programme>
 <programme channel="香港電台32" start="20261205233000 +0800" stop="20261206000000 +0800">
 <title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204000000 +0800" stop="20261204000700 +0800">
-<title lang="zh">2026年度法治人物</title>
+<programme channel="香港電台32" start="20261206000000 +0800" stop="20261206010000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204000700 +0800" stop="20261204005700 +0800">
-<title lang="zh">千年徽州</title>
+<programme channel="香港電台32" start="20261206010000 +0800" stop="20261206013000 +0800">
+<title lang="zh">雙城聯動</title>
+<desc lang="zh">雙城聯動︰恒指二萬二水平徘徊，後市何時見方向？</desc>
 </programme>
-<programme channel="香港電台33" start="20261204005700 +0800" stop="20261204014300 +0800">
-<title lang="zh">南來北往 19</title>
+<programme channel="香港電台32" start="20261206013000 +0800" stop="20261206073500 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204014300 +0800" stop="20261204025900 +0800">
-<title lang="zh">南來北往 20</title>
+<programme channel="香港電台32" start="20261206073500 +0800" stop="20261206074000 +0800">
+<title lang="zh">政正關你事</title>
+<desc lang="zh">地區治理 地區「三會」</desc>
 </programme>
-<programme channel="香港電台33" start="20261204025900 +0800" stop="20261204034600 +0800">
-<title lang="zh">畫眉 17</title>
+<programme channel="香港電台32" start="20261206074000 +0800" stop="20261206110000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204034600 +0800" stop="20261204043200 +0800">
-<title lang="zh">畫眉 18</title>
+<programme channel="香港電台32" start="20261206110000 +0800" stop="20261206111000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204043200 +0800" stop="20261204050000 +0800">
-<title lang="zh">今日說法</title>
+<programme channel="香港電台32" start="20261206111000 +0800" stop="20261206113000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204050000 +0800" stop="20261204053000 +0800">
-<title lang="zh">新聞聯播</title>
+<programme channel="香港電台32" start="20261206113000 +0800" stop="20261206114000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204053000 +0800" stop="20261204060000 +0800">
-<title lang="zh">國家記憶</title>
+<programme channel="香港電台32" start="20261206114000 +0800" stop="20261206120000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204060000 +0800" stop="20261204083000 +0800">
-<title lang="zh">朝聞天下</title>
+<programme channel="香港電台32" start="20261206120000 +0800" stop="20261206121000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204083000 +0800" stop="20261204091200 +0800">
-<title lang="zh">生活圈</title>
+<programme channel="香港電台32" start="20261206121000 +0800" stop="20261206123000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204091200 +0800" stop="20261204095800 +0800">
-<title lang="zh">護寶尋蹤 16</title>
+<programme channel="香港電台32" start="20261206123000 +0800" stop="20261206124000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204095800 +0800" stop="20261204104400 +0800">
-<title lang="zh">護寶尋蹤 17</title>
+<programme channel="香港電台32" start="20261206124000 +0800" stop="20261206130000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204104400 +0800" stop="20261204113000 +0800">
-<title lang="zh">護寶尋蹤 18</title>
+<programme channel="香港電台32" start="20261206130000 +0800" stop="20261206130700 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204113000 +0800" stop="20261204120000 +0800">
-<title lang="zh">文脈春秋</title>
+<programme channel="香港電台32" start="20261206130700 +0800" stop="20261206133000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204120000 +0800" stop="20261204123200 +0800">
-<title lang="zh">新聞30分</title>
+<programme channel="香港電台32" start="20261206133000 +0800" stop="20261206133700 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204123200 +0800" stop="20261204130100 +0800">
-<title lang="zh">今日說法</title>
+<programme channel="香港電台32" start="20261206133700 +0800" stop="20261206140000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204130100 +0800" stop="20261204134700 +0800">
-<title lang="zh">冬去春來 30</title>
+<programme channel="香港電台32" start="20261206140000 +0800" stop="20261206141000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204134700 +0800" stop="20261204143300 +0800">
-<title lang="zh">冬去春來 31</title>
+<programme channel="香港電台32" start="20261206141000 +0800" stop="20261206143000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204143300 +0800" stop="20261204151900 +0800">
-<title lang="zh">冬去春來 32</title>
+<programme channel="香港電台32" start="20261206143000 +0800" stop="20261206144000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204151900 +0800" stop="20261204161700 +0800">
-<title lang="zh">九個彈孔 1</title>
+<programme channel="香港電台32" start="20261206144000 +0800" stop="20261206150000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204161700 +0800" stop="20261204164700 +0800">
-<title lang="zh">門楣之上</title>
+<programme channel="香港電台32" start="20261206150000 +0800" stop="20261206151000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204164700 +0800" stop="20261204173100 +0800">
-<title lang="zh">生活圈</title>
+<programme channel="香港電台32" start="20261206151000 +0800" stop="20261206153000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204173100 +0800" stop="20261204190000 +0800">
-<title lang="zh">簡牘探中華</title>
+<programme channel="香港電台32" start="20261206153000 +0800" stop="20261206154000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204190000 +0800" stop="20261204193500 +0800">
-<title lang="zh">新聞聯播</title>
+<programme channel="香港電台32" start="20261206154000 +0800" stop="20261206160000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204193500 +0800" stop="20261204194100 +0800">
-<title lang="zh">天氣預報</title>
+<programme channel="香港電台32" start="20261206160000 +0800" stop="20261206161000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204194100 +0800" stop="20261204200800 +0800">
-<title lang="zh">國家記憶</title>
+<programme channel="香港電台32" start="20261206161000 +0800" stop="20261206163000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204200800 +0800" stop="20261204214300 +0800">
-<title lang="zh">金石探文明</title>
+<programme channel="香港電台32" start="20261206163000 +0800" stop="20261206164000 +0800">
+<title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台33" start="20261204214300 +0800" stop="20261204220000 +0800">
-<title lang="zh">焦點訪談</title>
+<programme channel="香港電台32" start="20261206164000 +0800" stop="20261206170000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204220000 +0800" stop="20261204223200 +0800">
+<programme channel="香港電台32" start="20261206170000 +0800" stop="20261206171000 +0800">
+<title lang="zh">新聞簡報</title>
+</programme>
+<programme channel="香港電台32" start="20261206171000 +0800" stop="20261206173000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261206173000 +0800" stop="20261206174000 +0800">
+<title lang="zh">新聞簡報</title>
+</programme>
+<programme channel="香港電台32" start="20261206174000 +0800" stop="20261206180000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261206180000 +0800" stop="20261206181000 +0800">
+<title lang="zh">新聞簡報</title>
+</programme>
+<programme channel="香港電台32" start="20261206181000 +0800" stop="20261206183000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261206183000 +0800" stop="20261206184000 +0800">
+<title lang="zh">新聞簡報</title>
+</programme>
+<programme channel="香港電台32" start="20261206184000 +0800" stop="20261206190000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261206190000 +0800" stop="20261206191500 +0800">
+<title lang="zh">新聞天地</title>
+<desc lang="zh">20261206</desc>
+</programme>
+<programme channel="香港電台32" start="20261206191500 +0800" stop="20261206193000 +0800">
+<title lang="zh">生活．健康．資訊</title>
+</programme>
+<programme channel="香港電台32" start="20261206193000 +0800" stop="20261206200000 +0800">
+<title lang="zh">鏗鏘集</title>
+<desc lang="zh">低空「落地」</desc>
+</programme>
+<programme channel="香港電台32" start="20261206200000 +0800" stop="20261206201000 +0800">
 <title lang="zh">晚間新聞</title>
 </programme>
-<programme channel="香港電台33" start="20261204223200 +0800" stop="20261204232100 +0800">
-<title lang="zh">千年徽州</title>
+<programme channel="香港電台32" start="20261206201000 +0800" stop="20261206203000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
-<programme channel="香港電台33" start="20261204232100 +0800" stop="20261205000700 +0800">
-<title lang="zh">南來北往 21</title>
+<programme channel="香港電台32" start="20261206203000 +0800" stop="20261206210000 +0800">
+<title lang="zh">雙城聯動</title>
+<desc lang="zh">雙城聯動︰恒指二萬二水平徘徊，後市何時見方向？</desc>
+</programme>
+<programme channel="香港電台32" start="20261206210000 +0800" stop="20261206213000 +0800">
+<title lang="zh">看神州</title>
+<desc lang="zh">景區婚禮添儀式感帶旺甜蜜經濟</desc>
+</programme>
+<programme channel="香港電台32" start="20261206213000 +0800" stop="20261206220000 +0800">
+<title lang="zh">縱橫天下事</title>
+<desc lang="zh">縱橫天下事︰世界灣區經濟合作新路徑 黃仁勳復職Nvidia迎變局</desc>
+</programme>
+<programme channel="香港電台32" start="20261206220000 +0800" stop="20261206220500 +0800">
+<title lang="zh">政正關你事</title>
+<desc lang="zh">「情緒通」四大助攻</desc>
+</programme>
+<programme channel="香港電台32" start="20261206220500 +0800" stop="20261206223000 +0800">
+<title lang="zh">十八好時光</title>
+<desc lang="zh">十八好時光 12月3日</desc>
+</programme>
+<programme channel="香港電台32" start="20261206223000 +0800" stop="20261206230000 +0800">
+<title lang="zh">廣播道會客室</title>
+<desc lang="zh">廣播道會客室｜阮蘇少湄 (2)</desc>
+</programme>
+<programme channel="香港電台32" start="20261206230000 +0800" stop="20261206233000 +0800">
+<title lang="zh">大局觀</title>
+<desc lang="zh">峰會解讀</desc>
+</programme>
+<programme channel="香港電台32" start="20261206233000 +0800" stop="20261207000000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
 <programme channel="香港電台33" start="20261205000000 +0800" stop="20261205000700 +0800">
 <title lang="zh">南來北往 21</title>
@@ -910,221 +812,98 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台33" start="20261205232100 +0800" stop="20261206000700 +0800">
 <title lang="zh">南來北往 23</title>
 </programme>
-<programme channel="香港電台34" start="20261204000000 +0800" stop="20261204005600 +0800">
-<title lang="zh">新沂蒙 2</title>
+<programme channel="香港電台33" start="20261206000000 +0800" stop="20261206000700 +0800">
+<title lang="zh">南來北往 23</title>
 </programme>
-<programme channel="香港電台34" start="20261204005600 +0800" stop="20261204010000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206000700 +0800" stop="20261206005500 +0800">
+<title lang="zh">南來北往 24</title>
 </programme>
-<programme channel="香港電台34" start="20261204010000 +0800" stop="20261204012700 +0800">
-<title lang="zh">我到絲路去3</title>
+<programme channel="香港電台33" start="20261206005500 +0800" stop="20261206025700 +0800">
+<title lang="zh">簡牘探中華</title>
 </programme>
-<programme channel="香港電台34" start="20261204012700 +0800" stop="20261204013000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206025700 +0800" stop="20261206034400 +0800">
+<title lang="zh">畫眉 21</title>
 </programme>
-<programme channel="香港電台34" start="20261204013000 +0800" stop="20261204015700 +0800">
-<title lang="zh">千帆之下3</title>
+<programme channel="香港電台33" start="20261206034400 +0800" stop="20261206043000 +0800">
+<title lang="zh">畫眉 22</title>
 </programme>
-<programme channel="香港電台34" start="20261204015700 +0800" stop="20261204020000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206043000 +0800" stop="20261206050000 +0800">
+<title lang="zh">尋古中國</title>
 </programme>
-<programme channel="香港電台34" start="20261204020000 +0800" stop="20261204025600 +0800">
-<title lang="zh">鮮生史第二季5/6</title>
+<programme channel="香港電台33" start="20261206050000 +0800" stop="20261206053000 +0800">
+<title lang="zh">新聞聯播</title>
 </programme>
-<programme channel="香港電台34" start="20261204025600 +0800" stop="20261204030000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206053000 +0800" stop="20261206060000 +0800">
+<title lang="zh">國家記憶</title>
 </programme>
-<programme channel="香港電台34" start="20261204030000 +0800" stop="20261204032700 +0800">
-<title lang="zh">活力中國•我是機長</title>
+<programme channel="香港電台33" start="20261206060000 +0800" stop="20261206083000 +0800">
+<title lang="zh">朝聞天下</title>
 </programme>
-<programme channel="香港電台34" start="20261204032700 +0800" stop="20261204033000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206083000 +0800" stop="20261206091200 +0800">
+<title lang="zh">生活圈</title>
 </programme>
-<programme channel="香港電台34" start="20261204033000 +0800" stop="20261204035700 +0800">
-<title lang="zh">之江故事3</title>
+<programme channel="香港電台33" start="20261206091200 +0800" stop="20261206095800 +0800">
+<title lang="zh">護寶尋蹤 22</title>
 </programme>
-<programme channel="香港電台34" start="20261204035700 +0800" stop="20261204040000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206095800 +0800" stop="20261206104400 +0800">
+<title lang="zh">護寶尋蹤 23</title>
 </programme>
-<programme channel="香港電台34" start="20261204040000 +0800" stop="20261204045600 +0800">
-<title lang="zh">航拍中國第二季4</title>
+<programme channel="香港電台33" start="20261206104400 +0800" stop="20261206113000 +0800">
+<title lang="zh">護寶尋蹤 24</title>
 </programme>
-<programme channel="香港電台34" start="20261204045600 +0800" stop="20261204050000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206113000 +0800" stop="20261206120000 +0800">
+<title lang="zh">文脈春秋</title>
 </programme>
-<programme channel="香港電台34" start="20261204050000 +0800" stop="20261204052700 +0800">
-<title lang="zh">線下中國 大理</title>
+<programme channel="香港電台33" start="20261206120000 +0800" stop="20261206123200 +0800">
+<title lang="zh">新聞30分</title>
 </programme>
-<programme channel="香港電台34" start="20261204052700 +0800" stop="20261204053000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206123200 +0800" stop="20261206130300 +0800">
+<title lang="zh">本草流芳</title>
 </programme>
-<programme channel="香港電台34" start="20261204053000 +0800" stop="20261204055700 +0800">
-<title lang="zh">人生拼途4</title>
+<programme channel="香港電台33" start="20261206130300 +0800" stop="20261206135000 +0800">
+<title lang="zh">九個彈孔 6</title>
 </programme>
-<programme channel="香港電台34" start="20261204055700 +0800" stop="20261204060000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206135000 +0800" stop="20261206143600 +0800">
+<title lang="zh">九個彈孔 7</title>
 </programme>
-<programme channel="香港電台34" start="20261204060000 +0800" stop="20261204065600 +0800">
-<title lang="zh">新沂蒙 3</title>
+<programme channel="香港電台33" start="20261206143600 +0800" stop="20261206152400 +0800">
+<title lang="zh">九個彈孔 8</title>
 </programme>
-<programme channel="香港電台34" start="20261204065600 +0800" stop="20261204070000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206152400 +0800" stop="20261206161200 +0800">
+<title lang="zh">九個彈孔 9</title>
 </programme>
-<programme channel="香港電台34" start="20261204070000 +0800" stop="20261204072700 +0800">
-<title lang="zh">志願談1</title>
+<programme channel="香港電台33" start="20261206161200 +0800" stop="20261206164200 +0800">
+<title lang="zh">門楣之上</title>
 </programme>
-<programme channel="香港電台34" start="20261204072700 +0800" stop="20261204073000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206164200 +0800" stop="20261206172600 +0800">
+<title lang="zh">生活圈</title>
 </programme>
-<programme channel="香港電台34" start="20261204073000 +0800" stop="20261204075700 +0800">
-<title lang="zh">鄔達克1</title>
+<programme channel="香港電台33" start="20261206172600 +0800" stop="20261206190000 +0800">
+<title lang="zh">簡牘探中華</title>
 </programme>
-<programme channel="香港電台34" start="20261204075700 +0800" stop="20261204080000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206190000 +0800" stop="20261206193500 +0800">
+<title lang="zh">新聞聯播</title>
 </programme>
-<programme channel="香港電台34" start="20261204080000 +0800" stop="20261204085600 +0800">
-<title lang="zh">鮮生史第二季7/8</title>
+<programme channel="香港電台33" start="20261206193500 +0800" stop="20261206194100 +0800">
+<title lang="zh">天氣預報</title>
 </programme>
-<programme channel="香港電台34" start="20261204085600 +0800" stop="20261204090000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206194100 +0800" stop="20261206200800 +0800">
+<title lang="zh">國家記憶</title>
 </programme>
-<programme channel="香港電台34" start="20261204090000 +0800" stop="20261204092700 +0800">
-<title lang="zh">活力中國•我的盔甲夢</title>
+<programme channel="香港電台33" start="20261206200800 +0800" stop="20261206214300 +0800">
+<title lang="zh">金石探文明</title>
 </programme>
-<programme channel="香港電台34" start="20261204092700 +0800" stop="20261204093000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206214300 +0800" stop="20261206220000 +0800">
+<title lang="zh">焦點訪談</title>
 </programme>
-<programme channel="香港電台34" start="20261204093000 +0800" stop="20261204095700 +0800">
-<title lang="zh">生活的減法3/在“她”鄉6/中國微名片·世界遺產第三季6</title>
+<programme channel="香港電台33" start="20261206220000 +0800" stop="20261206223200 +0800">
+<title lang="zh">晚間新聞</title>
 </programme>
-<programme channel="香港電台34" start="20261204095700 +0800" stop="20261204100000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206223200 +0800" stop="20261206232100 +0800">
+<title lang="zh">千年徽州</title>
 </programme>
-<programme channel="香港電台34" start="20261204100000 +0800" stop="20261204105600 +0800">
-<title lang="zh">航拍中國第二季4</title>
-</programme>
-<programme channel="香港電台34" start="20261204105600 +0800" stop="20261204110000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204110000 +0800" stop="20261204112700 +0800">
-<title lang="zh">線下中國 大理</title>
-</programme>
-<programme channel="香港電台34" start="20261204112700 +0800" stop="20261204113000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204113000 +0800" stop="20261204115700 +0800">
-<title lang="zh">人生拼途4</title>
-</programme>
-<programme channel="香港電台34" start="20261204115700 +0800" stop="20261204120000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204120000 +0800" stop="20261204125600 +0800">
-<title lang="zh">新沂蒙 3</title>
-</programme>
-<programme channel="香港電台34" start="20261204125600 +0800" stop="20261204130000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204130000 +0800" stop="20261204132700 +0800">
-<title lang="zh">志願談1</title>
-</programme>
-<programme channel="香港電台34" start="20261204132700 +0800" stop="20261204133000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204133000 +0800" stop="20261204135700 +0800">
-<title lang="zh">鄔達克1</title>
-</programme>
-<programme channel="香港電台34" start="20261204135700 +0800" stop="20261204140000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204140000 +0800" stop="20261204145600 +0800">
-<title lang="zh">鮮生史第二季7/8</title>
-</programme>
-<programme channel="香港電台34" start="20261204145600 +0800" stop="20261204150000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204150000 +0800" stop="20261204152700 +0800">
-<title lang="zh">活力中國•我的盔甲夢</title>
-</programme>
-<programme channel="香港電台34" start="20261204152700 +0800" stop="20261204153000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204153000 +0800" stop="20261204155700 +0800">
-<title lang="zh">生活的減法3/在“她”鄉6/中國微名片·世界遺產第三季6</title>
-</programme>
-<programme channel="香港電台34" start="20261204155700 +0800" stop="20261204160000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204160000 +0800" stop="20261204165600 +0800">
-<title lang="zh">航拍中國第二季4</title>
-</programme>
-<programme channel="香港電台34" start="20261204165600 +0800" stop="20261204170000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204170000 +0800" stop="20261204172700 +0800">
-<title lang="zh">線下中國 大理</title>
-</programme>
-<programme channel="香港電台34" start="20261204172700 +0800" stop="20261204173000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204173000 +0800" stop="20261204175700 +0800">
-<title lang="zh">人生拼途4</title>
-</programme>
-<programme channel="香港電台34" start="20261204175700 +0800" stop="20261204180000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204180000 +0800" stop="20261204185600 +0800">
-<title lang="zh">新沂蒙 3</title>
-</programme>
-<programme channel="香港電台34" start="20261204185600 +0800" stop="20261204190000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204190000 +0800" stop="20261204192700 +0800">
-<title lang="zh">志願談1</title>
-</programme>
-<programme channel="香港電台34" start="20261204192700 +0800" stop="20261204193000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204193000 +0800" stop="20261204195700 +0800">
-<title lang="zh">鄔達克1</title>
-</programme>
-<programme channel="香港電台34" start="20261204195700 +0800" stop="20261204200000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204200000 +0800" stop="20261204205600 +0800">
-<title lang="zh">鮮生史第二季7/8</title>
-</programme>
-<programme channel="香港電台34" start="20261204205600 +0800" stop="20261204210000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204210000 +0800" stop="20261204212700 +0800">
-<title lang="zh">活力中國•我的盔甲夢</title>
-</programme>
-<programme channel="香港電台34" start="20261204212700 +0800" stop="20261204213000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204213000 +0800" stop="20261204215700 +0800">
-<title lang="zh">生活的減法3/在“她”鄉6/中國微名片·世界遺產第三季6</title>
-</programme>
-<programme channel="香港電台34" start="20261204215700 +0800" stop="20261204220000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204220000 +0800" stop="20261204225600 +0800">
-<title lang="zh">航拍中國第二季4</title>
-</programme>
-<programme channel="香港電台34" start="20261204225600 +0800" stop="20261204230000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204230000 +0800" stop="20261204232700 +0800">
-<title lang="zh">線下中國 大理</title>
-</programme>
-<programme channel="香港電台34" start="20261204232700 +0800" stop="20261204233000 +0800">
-<title lang="zh">頻道導視(英)</title>
-</programme>
-<programme channel="香港電台34" start="20261204233000 +0800" stop="20261204235700 +0800">
-<title lang="zh">人生拼途4</title>
-</programme>
-<programme channel="香港電台34" start="20261204235700 +0800" stop="20261205000000 +0800">
-<title lang="zh">頻道導視(英)</title>
+<programme channel="香港電台33" start="20261206232100 +0800" stop="20261207000700 +0800">
+<title lang="zh">南來北往 25</title>
 </programme>
 <programme channel="香港電台34" start="20261205000000 +0800" stop="20261205005600 +0800">
 <title lang="zh">新沂蒙 3</title>
@@ -1342,140 +1121,161 @@ RTHK tv35 20261205: 42 programmes
 <programme channel="香港電台34" start="20261205235700 +0800" stop="20261206000000 +0800">
 <title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204000000 +0800" stop="20261204010000 +0800">
-<title lang="zh">Global Business</title>
+<programme channel="香港電台34" start="20261206000000 +0800" stop="20261206005600 +0800">
+<title lang="zh">新沂蒙 4</title>
 </programme>
-<programme channel="香港電台35" start="20261204010000 +0800" stop="20261204020000 +0800">
-<title lang="zh">Africa Live</title>
+<programme channel="香港電台34" start="20261206005600 +0800" stop="20261206010000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204020000 +0800" stop="20261204030000 +0800">
-<title lang="zh">Global Business</title>
+<programme channel="香港電台34" start="20261206010000 +0800" stop="20261206012700 +0800">
+<title lang="zh">志願談2</title>
 </programme>
-<programme channel="香港電台35" start="20261204030000 +0800" stop="20261204033000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206012700 +0800" stop="20261206013000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204033000 +0800" stop="20261204040000 +0800">
-<title lang="zh">World Insight with Tian Wei</title>
+<programme channel="香港電台34" start="20261206013000 +0800" stop="20261206015700 +0800">
+<title lang="zh">鄔達克2</title>
 </programme>
-<programme channel="香港電台35" start="20261204040000 +0800" stop="20261204043000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206015700 +0800" stop="20261206020000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204043000 +0800" stop="20261204050000 +0800">
-<title lang="zh">Dialogue</title>
+<programme channel="香港電台34" start="20261206020000 +0800" stop="20261206025600 +0800">
+<title lang="zh">尋味東莞1</title>
 </programme>
-<programme channel="香港電台35" start="20261204050000 +0800" stop="20261204053000 +0800">
-<title lang="zh">Global Business</title>
+<programme channel="香港電台34" start="20261206025600 +0800" stop="20261206030000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204053000 +0800" stop="20261204060000 +0800">
-<title lang="zh">The Hub With Wang Guan</title>
+<programme channel="香港電台34" start="20261206030000 +0800" stop="20261206032700 +0800">
+<title lang="zh">中國印記——香料</title>
 </programme>
-<programme channel="香港電台35" start="20261204060000 +0800" stop="20261204063000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206032700 +0800" stop="20261206033000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204063000 +0800" stop="20261204070000 +0800">
-<title lang="zh">Rediscovering China</title>
+<programme channel="香港電台34" start="20261206033000 +0800" stop="20261206035700 +0800">
+<title lang="zh">《天涯共此詩》第2集/出海記·走進多米尼加|風自湘江來/在“她”鄉7</title>
 </programme>
-<programme channel="香港電台35" start="20261204070000 +0800" stop="20261204073000 +0800">
-<title lang="zh">The Heat</title>
+<programme channel="香港電台34" start="20261206035700 +0800" stop="20261206040000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204073000 +0800" stop="20261204080000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206040000 +0800" stop="20261206045600 +0800">
+<title lang="zh">大東北1/中國人的夢想與希望（第二季）1</title>
 </programme>
-<programme channel="香港電台35" start="20261204080000 +0800" stop="20261204090000 +0800">
-<title lang="zh">Global Business</title>
+<programme channel="香港電台34" start="20261206045600 +0800" stop="20261206050000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204090000 +0800" stop="20261204093000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206050000 +0800" stop="20261206055600 +0800">
+<title lang="zh">大東北2/中國人的夢想與希望（第二季）2</title>
 </programme>
-<programme channel="香港電台35" start="20261204093000 +0800" stop="20261204100000 +0800">
-<title lang="zh">China 24</title>
+<programme channel="香港電台34" start="20261206055600 +0800" stop="20261206060000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204100000 +0800" stop="20261204103000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206060000 +0800" stop="20261206065600 +0800">
+<title lang="zh">大東北3/中國人的夢想與希望（第二季）3</title>
 </programme>
-<programme channel="香港電台35" start="20261204103000 +0800" stop="20261204110000 +0800">
-<title lang="zh">World Insight with Tian Wei</title>
+<programme channel="香港電台34" start="20261206065600 +0800" stop="20261206070000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204110000 +0800" stop="20261204111500 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206070000 +0800" stop="20261206075600 +0800">
+<title lang="zh">大東北4/中國人的夢想與希望（第二季）4</title>
 </programme>
-<programme channel="香港電台35" start="20261204111500 +0800" stop="20261204113000 +0800">
-<title lang="zh">Sports Scene</title>
+<programme channel="香港電台34" start="20261206075600 +0800" stop="20261206080000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204113000 +0800" stop="20261204120000 +0800">
-<title lang="zh">The Point with Liu Xin</title>
+<programme channel="香港電台34" start="20261206080000 +0800" stop="20261206085600 +0800">
+<title lang="zh">大東北5/中國人的夢想與希望（第二季）5</title>
 </programme>
-<programme channel="香港電台35" start="20261204120000 +0800" stop="20261204130000 +0800">
-<title lang="zh">Global Watch</title>
+<programme channel="香港電台34" start="20261206085600 +0800" stop="20261206090000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204130000 +0800" stop="20261204131500 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206090000 +0800" stop="20261206095600 +0800">
+<title lang="zh">未來脈搏</title>
 </programme>
-<programme channel="香港電台35" start="20261204131500 +0800" stop="20261204133000 +0800">
-<title lang="zh">Sports Scene</title>
+<programme channel="香港電台34" start="20261206095600 +0800" stop="20261206100000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204133000 +0800" stop="20261204140000 +0800">
-<title lang="zh">Assignment Asia</title>
+<programme channel="香港電台34" start="20261206100000 +0800" stop="20261206105600 +0800">
+<title lang="zh">大東北1/中國人的夢想與希望（第二季）1</title>
 </programme>
-<programme channel="香港電台35" start="20261204140000 +0800" stop="20261204143000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206105600 +0800" stop="20261206110000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204143000 +0800" stop="20261204150000 +0800">
-<title lang="zh">The Heat</title>
+<programme channel="香港電台34" start="20261206110000 +0800" stop="20261206115600 +0800">
+<title lang="zh">大東北2/中國人的夢想與希望（第二季）2</title>
 </programme>
-<programme channel="香港電台35" start="20261204150000 +0800" stop="20261204153000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206115600 +0800" stop="20261206120000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204153000 +0800" stop="20261204160000 +0800">
-<title lang="zh">Sports Scene</title>
+<programme channel="香港電台34" start="20261206120000 +0800" stop="20261206125600 +0800">
+<title lang="zh">大東北3/中國人的夢想與希望（第二季）3</title>
 </programme>
-<programme channel="香港電台35" start="20261204160000 +0800" stop="20261204161500 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206125600 +0800" stop="20261206130000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204161500 +0800" stop="20261204170000 +0800">
-<title lang="zh">Global Business</title>
+<programme channel="香港電台34" start="20261206130000 +0800" stop="20261206135600 +0800">
+<title lang="zh">大東北4/中國人的夢想與希望（第二季）4</title>
 </programme>
-<programme channel="香港電台35" start="20261204170000 +0800" stop="20261204173000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206135600 +0800" stop="20261206140000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204173000 +0800" stop="20261204180000 +0800">
-<title lang="zh">The Vibe</title>
+<programme channel="香港電台34" start="20261206140000 +0800" stop="20261206145600 +0800">
+<title lang="zh">大東北5/中國人的夢想與希望（第二季）5</title>
 </programme>
-<programme channel="香港電台35" start="20261204180000 +0800" stop="20261204181500 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206145600 +0800" stop="20261206150000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204181500 +0800" stop="20261204190000 +0800">
-<title lang="zh">Africa Live</title>
+<programme channel="香港電台34" start="20261206150000 +0800" stop="20261206155600 +0800">
+<title lang="zh">未來脈搏</title>
 </programme>
-<programme channel="香港電台35" start="20261204190000 +0800" stop="20261204193000 +0800">
-<title lang="zh">Asia Today</title>
+<programme channel="香港電台34" start="20261206155600 +0800" stop="20261206160000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204193000 +0800" stop="20261204200000 +0800">
-<title lang="zh">Dialogue</title>
+<programme channel="香港電台34" start="20261206160000 +0800" stop="20261206165600 +0800">
+<title lang="zh">大東北1/中國人的夢想與希望（第二季）1</title>
 </programme>
-<programme channel="香港電台35" start="20261204200000 +0800" stop="20261204201500 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206165600 +0800" stop="20261206170000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204201500 +0800" stop="20261204210000 +0800">
-<title lang="zh">China 24</title>
+<programme channel="香港電台34" start="20261206170000 +0800" stop="20261206175600 +0800">
+<title lang="zh">大東北2/中國人的夢想與希望（第二季）2</title>
 </programme>
-<programme channel="香港電台35" start="20261204210000 +0800" stop="20261204213000 +0800">
-<title lang="zh">Global Business</title>
+<programme channel="香港電台34" start="20261206175600 +0800" stop="20261206180000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204213000 +0800" stop="20261204220000 +0800">
-<title lang="zh">The Point with Liu Xin</title>
+<programme channel="香港電台34" start="20261206180000 +0800" stop="20261206185600 +0800">
+<title lang="zh">大東北3/中國人的夢想與希望（第二季）3</title>
 </programme>
-<programme channel="香港電台35" start="20261204220000 +0800" stop="20261204223000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206185600 +0800" stop="20261206190000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204223000 +0800" stop="20261204230000 +0800">
-<title lang="zh">World Insight with Tian Wei</title>
+<programme channel="香港電台34" start="20261206190000 +0800" stop="20261206195600 +0800">
+<title lang="zh">大東北4/中國人的夢想與希望（第二季）4</title>
 </programme>
-<programme channel="香港電台35" start="20261204230000 +0800" stop="20261204233000 +0800">
-<title lang="zh">The World Today</title>
+<programme channel="香港電台34" start="20261206195600 +0800" stop="20261206200000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
-<programme channel="香港電台35" start="20261204233000 +0800" stop="20261205000000 +0800">
-<title lang="zh">The Vibe</title>
+<programme channel="香港電台34" start="20261206200000 +0800" stop="20261206205600 +0800">
+<title lang="zh">大東北5/中國人的夢想與希望（第二季）5</title>
+</programme>
+<programme channel="香港電台34" start="20261206205600 +0800" stop="20261206210000 +0800">
+<title lang="zh">頻道導視(英)</title>
+</programme>
+<programme channel="香港電台34" start="20261206210000 +0800" stop="20261206215600 +0800">
+<title lang="zh">未來脈搏</title>
+</programme>
+<programme channel="香港電台34" start="20261206215600 +0800" stop="20261206220000 +0800">
+<title lang="zh">頻道導視(英)</title>
+</programme>
+<programme channel="香港電台34" start="20261206220000 +0800" stop="20261206225600 +0800">
+<title lang="zh">大東北1/中國人的夢想與希望（第二季）1</title>
+</programme>
+<programme channel="香港電台34" start="20261206225600 +0800" stop="20261206230000 +0800">
+<title lang="zh">頻道導視(英)</title>
+</programme>
+<programme channel="香港電台34" start="20261206230000 +0800" stop="20261206235600 +0800">
+<title lang="zh">大東北2/中國人的夢想與希望（第二季）2</title>
+</programme>
+<programme channel="香港電台34" start="20261206235600 +0800" stop="20261207000000 +0800">
+<title lang="zh">頻道導視(英)</title>
 </programme>
 <programme channel="香港電台35" start="20261205000000 +0800" stop="20261205010000 +0800">
 <title lang="zh">Global Business</title>
@@ -1602,5 +1402,134 @@ RTHK tv35 20261205: 42 programmes
 </programme>
 <programme channel="香港電台35" start="20261205233000 +0800" stop="20261206000000 +0800">
 <title lang="zh">Inheritors</title>
+</programme>
+<programme channel="香港電台35" start="20261206000000 +0800" stop="20261206003000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206003000 +0800" stop="20261206010000 +0800">
+<title lang="zh">The Agenda</title>
+</programme>
+<programme channel="香港電台35" start="20261206010000 +0800" stop="20261206013000 +0800">
+<title lang="zh">Africa Live</title>
+</programme>
+<programme channel="香港電台35" start="20261206013000 +0800" stop="20261206020000 +0800">
+<title lang="zh">Talk Africa</title>
+</programme>
+<programme channel="香港電台35" start="20261206020000 +0800" stop="20261206023000 +0800">
+<title lang="zh">Sports Scene</title>
+</programme>
+<programme channel="香港電台35" start="20261206023000 +0800" stop="20261206030000 +0800">
+<title lang="zh">Biz Talk</title>
+</programme>
+<programme channel="香港電台35" start="20261206030000 +0800" stop="20261206033000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206033000 +0800" stop="20261206040000 +0800">
+<title lang="zh">Travelogue</title>
+</programme>
+<programme channel="香港電台35" start="20261206040000 +0800" stop="20261206043000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206043000 +0800" stop="20261206050000 +0800">
+<title lang="zh">The Agenda</title>
+</programme>
+<programme channel="香港電台35" start="20261206050000 +0800" stop="20261206053000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206053000 +0800" stop="20261206060000 +0800">
+<title lang="zh">Leaders Talk</title>
+</programme>
+<programme channel="香港電台35" start="20261206060000 +0800" stop="20261206070000 +0800">
+<title lang="zh">Full Frame</title>
+</programme>
+<programme channel="香港電台35" start="20261206070000 +0800" stop="20261206073000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206073000 +0800" stop="20261206080000 +0800">
+<title lang="zh">Assignment Asia</title>
+</programme>
+<programme channel="香港電台35" start="20261206080000 +0800" stop="20261206083000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206083000 +0800" stop="20261206090000 +0800">
+<title lang="zh">The Agenda</title>
+</programme>
+<programme channel="香港電台35" start="20261206090000 +0800" stop="20261206100000 +0800">
+<title lang="zh">Big Story</title>
+</programme>
+<programme channel="香港電台35" start="20261206100000 +0800" stop="20261206103000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206103000 +0800" stop="20261206110000 +0800">
+<title lang="zh">Inheritors</title>
+</programme>
+<programme channel="香港電台35" start="20261206110000 +0800" stop="20261206111500 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206111500 +0800" stop="20261206113000 +0800">
+<title lang="zh">Sports Scene</title>
+</programme>
+<programme channel="香港電台35" start="20261206113000 +0800" stop="20261206120000 +0800">
+<title lang="zh">Leaders Talk</title>
+</programme>
+<programme channel="香港電台35" start="20261206120000 +0800" stop="20261206130000 +0800">
+<title lang="zh">Global Watch</title>
+</programme>
+<programme channel="香港電台35" start="20261206130000 +0800" stop="20261206140000 +0800">
+<title lang="zh">Full Frame</title>
+</programme>
+<programme channel="香港電台35" start="20261206140000 +0800" stop="20261206143000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206143000 +0800" stop="20261206150000 +0800">
+<title lang="zh">Biz Talk</title>
+</programme>
+<programme channel="香港電台35" start="20261206150000 +0800" stop="20261206153000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206153000 +0800" stop="20261206160000 +0800">
+<title lang="zh">Sports Scene</title>
+</programme>
+<programme channel="香港電台35" start="20261206160000 +0800" stop="20261206163000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206163000 +0800" stop="20261206170000 +0800">
+<title lang="zh">Talk Africa</title>
+</programme>
+<programme channel="香港電台35" start="20261206170000 +0800" stop="20261206173000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206173000 +0800" stop="20261206180000 +0800">
+<title lang="zh">Faces of Africa</title>
+</programme>
+<programme channel="香港電台35" start="20261206180000 +0800" stop="20261206181500 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206181500 +0800" stop="20261206190000 +0800">
+<title lang="zh">Africa Live</title>
+</programme>
+<programme channel="香港電台35" start="20261206190000 +0800" stop="20261206200000 +0800">
+<title lang="zh">Zoom in</title>
+</programme>
+<programme channel="香港電台35" start="20261206200000 +0800" stop="20261206201500 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206201500 +0800" stop="20261206210000 +0800">
+<title lang="zh">China 24</title>
+</programme>
+<programme channel="香港電台35" start="20261206210000 +0800" stop="20261206213000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206213000 +0800" stop="20261206220000 +0800">
+<title lang="zh">The Agenda</title>
+</programme>
+<programme channel="香港電台35" start="20261206220000 +0800" stop="20261206230000 +0800">
+<title lang="zh">Big Story</title>
+</programme>
+<programme channel="香港電台35" start="20261206230000 +0800" stop="20261206233000 +0800">
+<title lang="zh">The World Today</title>
+</programme>
+<programme channel="香港電台35" start="20261206233000 +0800" stop="20261207000000 +0800">
+<title lang="zh">Travelogue</title>
 </programme>
 </tv>
