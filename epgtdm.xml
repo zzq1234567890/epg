@@ -44,7 +44,6 @@
   </programme>
   <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="澳視澳門 91台">
     <title lang="zh">新聞報道</title>
-    <live/>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209111000 +0800" channel="澳視澳門 91台">
     <title lang="zh">重播競健群英 2026</title>
@@ -54,6 +53,7 @@
   </programme>
   <programme start="20261209111500 +0800" stop="20261209122000 +0800" channel="澳視澳門 91台">
     <title lang="zh">今日宜加油</title>
+    <live/>
   </programme>
   <programme start="20261209122000 +0800" stop="20261209123600 +0800" channel="澳視澳門 91台">
     <title lang="zh">茶館·川人與茶</title>
@@ -468,7 +468,6 @@
   </programme>
   <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
-    <live/>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209110000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -481,6 +480,7 @@
   </programme>
   <programme start="20261209112000 +0800" stop="20261209120000 +0800" channel="澳門資訊 94台">
     <title lang="zh">重播競健群英 2026</title>
+    <live/>
   </programme>
   <programme start="20261209120000 +0800" stop="20261209122000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -1062,13 +1062,13 @@
   </programme>
   <programme start="20261209100000 +0800" stop="20261209103000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">粵語新聞</title>
-    <live/>
   </programme>
   <programme start="20261209103000 +0800" stop="20261209112000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">燦爛的風和海</title>
   </programme>
   <programme start="20261209112000 +0800" stop="20261209115000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">美味緣是您</title>
+    <live/>
   </programme>
   <programme start="20261209115000 +0800" stop="20261209122000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">“葡”出個味蕾</title>
