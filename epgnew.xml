@@ -7126,6 +7126,7 @@
   </programme>
   <programme start="20261208212000 +0800" stop="20261208212500 +0800" channel="香港电台31">
     <title lang="zh">天下为公：孙中山</title>
+    <desc lang="zh">医人不如医国：香港西医书院岁月</desc>
   </programme>
   <programme start="20261208212500 +0800" stop="20261208213000 +0800" channel="香港电台31">
     <title lang="zh">政正关你事 - 官员讲话摘要</title>
@@ -7288,6 +7289,7 @@
   </programme>
   <programme start="20261209202500 +0800" stop="20261209203000 +0800" channel="香港电台31">
     <title lang="zh">政正关你事</title>
+    <desc lang="zh">青花绽放－过渡性房屋</desc>
   </programme>
   <programme start="20261209203000 +0800" stop="20261209212000 +0800" channel="香港电台31">
     <title lang="zh">家事法庭</title>
@@ -7298,6 +7300,7 @@
   </programme>
   <programme start="20261209212500 +0800" stop="20261209213000 +0800" channel="香港电台31">
     <title lang="zh">政正关你事</title>
+    <desc lang="zh">青花绽放－过渡性房屋</desc>
   </programme>
   <programme start="20261209213000 +0800" stop="20261209220000 +0800" channel="香港电台31">
     <title lang="zh">医生与你</title>
@@ -7695,6 +7698,7 @@
   </programme>
   <programme start="20261209220000 +0800" stop="20261209220500 +0800" channel="香港电台32">
     <title lang="zh">政正关你事</title>
+    <desc lang="zh">青花绽放－过渡性房屋</desc>
   </programme>
   <programme start="20261209220500 +0800" stop="20261209223000 +0800" channel="香港电台32">
     <title lang="zh">凝聚香港</title>
@@ -15073,6 +15077,114 @@
   <programme start="20261208231500 +0800" stop="20261209000500 +0800" channel="广东岭南戏曲">
     <title lang="zh">剧场连线:醉打金枝(2)</title>
   </programme>
+  <programme start="20261209010000 +0800" stop="20261209060000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">风雅潮韵:若蕖(2)</title>
+  </programme>
+  <programme start="20261209060000 +0800" stop="20261209074000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">剧场连线:醉打金枝(2)</title>
+  </programme>
+  <programme start="20261209074000 +0800" stop="20261209074400 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209074400 +0800" stop="20261209074900 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209074900 +0800" stop="20261209075300 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209075300 +0800" stop="20261209090500 +0800" channel="广东岭南戏曲">
+    <title lang="zh">风雅潮韵:若蕖(2)</title>
+  </programme>
+  <programme start="20261209090500 +0800" stop="20261209100100 +0800" channel="广东岭南戏曲">
+    <title lang="zh">老倌学堂:丁凡《伦文叙传奇》</title>
+  </programme>
+  <programme start="20261209100100 +0800" stop="20261209104700 +0800" channel="广东岭南戏曲">
+    <title lang="zh">粤剧有我地:黄春强</title>
+  </programme>
+  <programme start="20261209104700 +0800" stop="20261209122700 +0800" channel="广东岭南戏曲">
+    <title lang="zh">剧场连线:醉打金枝(2)</title>
+  </programme>
+  <programme start="20261209122700 +0800" stop="20261209123100 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209123100 +0800" stop="20261209123600 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209123600 +0800" stop="20261209124000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209124000 +0800" stop="20261209134900 +0800" channel="广东岭南戏曲">
+    <title lang="zh">老倌学堂:丁凡《伦文叙传奇》</title>
+  </programme>
+  <programme start="20261209134900 +0800" stop="20261209135300 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209135300 +0800" stop="20261209135800 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209135800 +0800" stop="20261209140200 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209140200 +0800" stop="20261209153700 +0800" channel="广东岭南戏曲">
+    <title lang="zh">剧场连线:醉打金枝(2)</title>
+  </programme>
+  <programme start="20261209153700 +0800" stop="20261209154100 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209154100 +0800" stop="20261209154600 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209154600 +0800" stop="20261209155000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209155000 +0800" stop="20261209165700 +0800" channel="广东岭南戏曲">
+    <title lang="zh">锦绣梨园:珠江曲艺团粤曲展演(2)</title>
+  </programme>
+  <programme start="20261209165700 +0800" stop="20261209174300 +0800" channel="广东岭南戏曲">
+    <title lang="zh">粤剧有我地:黄春强</title>
+  </programme>
+  <programme start="20261209174300 +0800" stop="20261209184800 +0800" channel="广东岭南戏曲">
+    <title lang="zh">风雅潮韵:花笺记(1)</title>
+  </programme>
+  <programme start="20261209184800 +0800" stop="20261209185200 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209185200 +0800" stop="20261209185700 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209185700 +0800" stop="20261209190000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209190000 +0800" stop="20261209204100 +0800" channel="广东岭南戏曲">
+    <title lang="zh">剧场连线:莲花仙子词皇帝(1)</title>
+  </programme>
+  <programme start="20261209204100 +0800" stop="20261209204500 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209204500 +0800" stop="20261209205000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209205000 +0800" stop="20261209205400 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209205400 +0800" stop="20261209220200 +0800" channel="广东岭南戏曲">
+    <title lang="zh">老倌学堂:丁凡《伦文叙传奇》</title>
+  </programme>
+  <programme start="20261209220200 +0800" stop="20261209230700 +0800" channel="广东岭南戏曲">
+    <title lang="zh">锦绣梨园:珠江曲艺团粤曲展演(2)</title>
+  </programme>
+  <programme start="20261209230700 +0800" stop="20261209231100 +0800" channel="广东岭南戏曲">
+    <title lang="zh">戏人戏语(451)</title>
+  </programme>
+  <programme start="20261209231100 +0800" stop="20261209231600 +0800" channel="广东岭南戏曲">
+    <title lang="zh">岭南大舞台:资讯(966)</title>
+  </programme>
+  <programme start="20261209231600 +0800" stop="20261209232000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">趣谈广州话(922)</title>
+  </programme>
+  <programme start="20261209232000 +0800" stop="20261210001000 +0800" channel="广东岭南戏曲">
+    <title lang="zh">剧场连线:莲花仙子词皇帝(1)</title>
+  </programme>
   <programme start="20261208001200 +0800" stop="20261208001700 +0800" channel="广东移动">
     <title lang="zh">移动创星音乐榜</title>
   </programme>
@@ -18376,25 +18488,25 @@
   <programme start="20261208194400 +0800" stop="20261208200600 +0800" channel="山东生活频道">
     <title lang="zh">乐享银龄</title>
   </programme>
-  <programme start="20261208200600 +0800" stop="20261208210600 +0800" channel="山东生活频道">
+  <programme start="20261208200600 +0800" stop="20261208211200 +0800" channel="山东生活频道">
     <title lang="zh">戏宇宙</title>
   </programme>
-  <programme start="20261208210600 +0800" stop="20261208213800 +0800" channel="山东生活频道">
+  <programme start="20261208211200 +0800" stop="20261208214400 +0800" channel="山东生活频道">
     <title lang="zh">健康生活帮</title>
   </programme>
-  <programme start="20261208213800 +0800" stop="20261208221100 +0800" channel="山东生活频道">
+  <programme start="20261208214400 +0800" stop="20261208221700 +0800" channel="山东生活频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20261208221100 +0800" stop="20261208225300 +0800" channel="山东生活频道">
+  <programme start="20261208221700 +0800" stop="20261208225900 +0800" channel="山东生活频道">
     <title lang="zh">生活帮</title>
   </programme>
-  <programme start="20261208225300 +0800" stop="20261208232300 +0800" channel="山东生活频道">
+  <programme start="20261208225900 +0800" stop="20261208232900 +0800" channel="山东生活频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20261208232300 +0800" stop="20261208235300 +0800" channel="山东生活频道">
+  <programme start="20261208232900 +0800" stop="20261208235900 +0800" channel="山东生活频道">
     <title lang="zh">健康生活帮</title>
   </programme>
-  <programme start="20261208235300 +0800" stop="20261208235959 +0800" channel="山东生活频道">
+  <programme start="20261208235900 +0800" stop="20261208235959 +0800" channel="山东生活频道">
     <title lang="zh">乐享银龄</title>
   </programme>
   <programme start="20261208000000 +0800" stop="20261208013500 +0800" channel="山东体育休闲频道">
@@ -18467,7 +18579,7 @@
     <title lang="zh">巅峰赛事</title>
   </programme>
   <programme start="20261208155000 +0800" stop="20261208162000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">美食美客</title>
+    <title lang="zh">激情岁月</title>
   </programme>
   <programme start="20261208162000 +0800" stop="20261208163000 +0800" channel="山东体育休闲频道">
     <title lang="zh">体育新闻</title>
@@ -37974,25 +38086,25 @@
   <programme start="20261208194400 +0800" stop="20261208200600 +0800" channel="山东生活频道">
     <title lang="zh">乐享银龄</title>
   </programme>
-  <programme start="20261208200600 +0800" stop="20261208210600 +0800" channel="山东生活频道">
+  <programme start="20261208200600 +0800" stop="20261208211200 +0800" channel="山东生活频道">
     <title lang="zh">戏宇宙</title>
   </programme>
-  <programme start="20261208210600 +0800" stop="20261208213800 +0800" channel="山东生活频道">
+  <programme start="20261208211200 +0800" stop="20261208214400 +0800" channel="山东生活频道">
     <title lang="zh">健康生活帮</title>
   </programme>
-  <programme start="20261208213800 +0800" stop="20261208221100 +0800" channel="山东生活频道">
+  <programme start="20261208214400 +0800" stop="20261208221700 +0800" channel="山东生活频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20261208221100 +0800" stop="20261208225300 +0800" channel="山东生活频道">
+  <programme start="20261208221700 +0800" stop="20261208225900 +0800" channel="山东生活频道">
     <title lang="zh">生活帮</title>
   </programme>
-  <programme start="20261208225300 +0800" stop="20261208232300 +0800" channel="山东生活频道">
+  <programme start="20261208225900 +0800" stop="20261208232900 +0800" channel="山东生活频道">
     <title lang="zh">中国原产递</title>
   </programme>
-  <programme start="20261208232300 +0800" stop="20261208235300 +0800" channel="山东生活频道">
+  <programme start="20261208232900 +0800" stop="20261208235900 +0800" channel="山东生活频道">
     <title lang="zh">健康生活帮</title>
   </programme>
-  <programme start="20261208235300 +0800" stop="20261208235959 +0800" channel="山东生活频道">
+  <programme start="20261208235900 +0800" stop="20261208235959 +0800" channel="山东生活频道">
     <title lang="zh">乐享银龄</title>
   </programme>
   <programme start="20261208000000 +0800" stop="20261208013500 +0800" channel="山东体育休闲频道">
@@ -38065,7 +38177,7 @@
     <title lang="zh">巅峰赛事</title>
   </programme>
   <programme start="20261208155000 +0800" stop="20261208162000 +0800" channel="山东体育休闲频道">
-    <title lang="zh">美食美客</title>
+    <title lang="zh">激情岁月</title>
   </programme>
   <programme start="20261208162000 +0800" stop="20261208163000 +0800" channel="山东体育休闲频道">
     <title lang="zh">体育新闻</title>
