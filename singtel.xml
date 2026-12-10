@@ -118,7 +118,7 @@
 	</channel>
 	<channel id="5041">
 		<display-name>France 24 (English)</display-name>
-		<icon src="https://asset.v3.singtelcast.com/channel/img/france-24-english.png" />
+		<icon src="https://asset.v3.singtelcast.com/channel/img/France24(English)-potrait.png?t=261209T030101Z" />
 	</channel>
 	<channel id="5160">
 		<display-name>Vietnam Today</display-name>
@@ -1430,7 +1430,7 @@
 	</programme>
 	<programme channel="5002" start="20261212070000 +0000" stop="20261212073000 +0000">
 		<title>Spirit of Sport S12 Episode 2</title>
-		<desc>Monthly sports television magazine show</desc>
+		<desc>This month on Spirit of Sport, Formula One World Champion Lando Norris sits down for an exclusive interview, reflecting on his remarkable 2025 season and championship victory. Football legend Gareth Bale takes on a round of quickfire questions. In Hong Kong, Olympic champions Simone Biles and Li Xiaopeng visit a Laureus project using sport to support mental health and wellbeing.</desc>
 	</programme>
 	<programme channel="5002" start="20261212073000 +0000" stop="20261212085000 +0000">
 		<title>Survivor 51 Episode 10</title>
@@ -1486,7 +1486,7 @@
 	</programme>
 	<programme channel="5002" start="20261212210000 +0000" stop="20261212213000 +0000">
 		<title>Spirit of Sport S12 Episode 2</title>
-		<desc>Monthly sports television magazine show</desc>
+		<desc>This month on Spirit of Sport, Formula One World Champion Lando Norris sits down for an exclusive interview, reflecting on his remarkable 2025 season and championship victory. Football legend Gareth Bale takes on a round of quickfire questions. In Hong Kong, Olympic champions Simone Biles and Li Xiaopeng visit a Laureus project using sport to support mental health and wellbeing.</desc>
 	</programme>
 	<programme channel="5002" start="20261212213000 +0000" stop="20261212220000 +0000">
 		<title>The World's Deadliest Weather S6 Episode 23</title>
@@ -2768,9 +2768,21 @@
 		<title>金家好媳婦 Episode 238</title>
 		<desc>冠达将卖地佣金拿给彦钧应急却被彦钧婉拒视为不义之财芷琳接到工作邀约让淑云担心被新民盯上想反对却无效</desc>
 	</programme>
-	<programme channel="5003" start="20261214033000 +0000" stop="20261214050000 +0000">
+	<programme channel="5003" start="20261214033000 +0000" stop="20261214043000 +0000">
 		<title>金家好媳婦 Episode 239</title>
 		<desc>映心找人到活动现场羞辱芷琳被丽莎等人当场揭穿人面兽心狼狈跑走映心也从婉妃的话中怀疑自己和新民的关系决定找出真相</desc>
+	</programme>
+	<programme channel="5003" start="20261214043000 +0000" stop="20261214044400 +0000">
+		<title>The Wonder Shop Episode 334</title>
+		<desc>想让每天的白饭煮得更香更好吃日本制造的虎牌土锅电磁压力电饭锅采用真正陶土烧制的内锅结合先进的压力电磁加热技术和远红外线让米粒充分受热煮出来的饭颗颗饱满有光泽入口松软Q弹越嚼越香甜还有多种煮饭模式喜欢吃锅巴的也能调节火力煮出焦香酥脆的锅巴加上智能保温功能让你随时都能吃上一碗热腾腾的好米饭</desc>
+	</programme>
+	<programme channel="5003" start="20261214044400 +0000" stop="20261214044600 +0000">
+		<title>The Wonder Shop Episode 306</title>
+		<desc>Morries鸳鸯锅让你实现火锅自由创新G型双环加热管设计让热能分布均匀鸳鸯锅设计可同时享用两种不同汤底也可以一边烤肉一边煮汤2200W高功率确保快速沸腾左右独立温控系统让您精准调节加热温度套组附带可调节的无线桌面风扇</desc>
+	</programme>
+	<programme channel="5003" start="20261214044600 +0000" stop="20261214050000 +0000">
+		<title>The Wonder Shop Episode 333</title>
+		<desc>随着年龄增长肌肉的能量活力和恢复力都需要更好地维持红日牌肌力保采用日本配方日本制造每颗含100mg葫芦巴籽提取物天然含葫芦巴碱帮助支持NAD+生成再结合维生素B1B6B12C和D多方面支持肌肉功能能量代谢与恢复每天一颗为肌肉补充所需营养让日常保养更简单</desc>
 	</programme>
 	<programme channel="5003" start="20261214050000 +0000" stop="20261214053000 +0000">
 		<title>一点新闻 Episode 184</title>
@@ -2784,9 +2796,21 @@
 		<title>愛回家之开心速递 Episode 2398</title>
 		<desc>故事围绕着洪氏和龙氏家族他们的工作生活和朋友展开在之前的剧集中龙景峰的幽灵与洪氏家族成员结下了深厚的友谊</desc>
 	</programme>
-	<programme channel="5003" start="20261214063000 +0000" stop="20261214073000 +0000">
+	<programme channel="5003" start="20261214063000 +0000" stop="20261214070000 +0000">
 		<title>愛回家之开心速递 Episode 2399</title>
 		<desc>故事围绕着洪氏和龙氏家族他们的工作生活和朋友展开在之前的剧集中龙景峰的幽灵与洪氏家族成员结下了深厚的友谊</desc>
+	</programme>
+	<programme channel="5003" start="20261214070000 +0000" stop="20261214071400 +0000">
+		<title>The Wonder Shop Episode 335</title>
+		<desc>补肾益精丸由新加坡同济医院研发选用15味中药沿用逾10年按中医传统用法用于补肾益精调理疲倦乏力腰膝酸软由 Yi Shi Yuan 在新加坡获 GMP 认证的厂房生产, 适合成年男性和女性.</desc>
+	</programme>
+	<programme channel="5003" start="20261214071400 +0000" stop="20261214071600 +0000">
+		<title>The Wonder Shop Episode 309</title>
+		<desc>Tupperware 冷冻保鲜 5 件套让备餐和长期储存变得便捷有效锁住食物的新鲜度作为 Tupperware 畅销第一的冷冻容器它采用快速冷冻设计与柔韧材质冷冻后轻松脱模多种尺寸组合能轻松满足各种冷冻储存的需求</desc>
+	</programme>
+	<programme channel="5003" start="20261214071600 +0000" stop="20261214073000 +0000">
+		<title>The Wonder Shop Episode 317</title>
+		<desc>一款优质的关节养护配方每份含有 4克高剂量胶原蛋白肽并融合了玻尿酸与软骨素旨在为关节提供润滑与缓冲保护含更先进的 N-乙酰葡萄糖胺NAGNAG 能帮助软骨锁住水分并具有缓解关节炎症的作用 同时服用 Q'SAI 这组护膝黄金搭档能够产生强效的协同作用全方位加速关节的修复与保养</desc>
 	</programme>
 	<programme channel="5003" start="20261214073000 +0000" stop="20261214080000 +0000">
 		<title>企业强人 Episode 49</title>
@@ -3778,7 +3802,7 @@
 	</programme>
 	<programme channel="5005" start="20261212130000 +0000" stop="20261212140000 +0000">
 		<title>Isai Episode 3</title>
-		<desc>Four more talented music composers: Kevin Anto, Jothi, Shahjahan and Rufus, showcase their musical creativity and versatility on ISAI. Their first challenge is to compose an original song incorporating the lyric line Mounam Oru Aayutham, featuring the Violin as the lead instrument. The second challenge tests their ability to capture the essence of horror through an opening signature song for a drama titled Manthira Iravugal. Who will impress judges Shabir, Rabbit Mac and Sangeetha and secure ...</desc>
+		<desc>Composers: Kevin Anto, Jothi, Shahjahan and Rufus, showcase their musical creativity and versatility on ISAI. Their first challenge is to compose an original song incorporating the lyric line Mounam Oru Aayutham, featuring the Violin as the lead instrument. The second challenge tests their ability to capture the essence of horror through an opening signature song for a drama titled Manthira Iravugal. Who will secure a place in the next stage?</desc>
 	</programme>
 	<programme channel="5005" start="20261212140000 +0000" stop="20261212170000 +0000">
 		<title>Haraa</title>
@@ -4429,7 +4453,7 @@
 		<desc>(Live) The latest top stories of the hour.</desc>
 	</programme>
 	<programme channel="5006" start="20261212130200 +0000" stop="20261212140000 +0000">
-		<title>Undercover Asia S13: Big Cats, Small Cages</title>
+		<title>Undercover Asia S13: Big Cats For Sale</title>
 		<desc>CNA's award-winning investigative series Undercover Asia returns to expose hard truths across the region, uncovering the struggles of the disenfranchised and displaced.</desc>
 	</programme>
 	<programme channel="5006" start="20261212140000 +0000" stop="20261212143000 +0000">
@@ -4485,7 +4509,7 @@
 		<desc>Prodigies make headlines. Adulthood doesn't. When the applause dies down, why do some thrive – while others lose their way?</desc>
 	</programme>
 	<programme channel="5006" start="20261212210000 +0000" stop="20261212220000 +0000">
-		<title>Undercover Asia S13: Big Cats, Small Cages</title>
+		<title>Undercover Asia S13: Big Cats For Sale</title>
 		<desc>CNA's award-winning investigative series Undercover Asia returns to expose hard truths across the region, uncovering the struggles of the disenfranchised and displaced.</desc>
 	</programme>
 	<programme channel="5006" start="20261212220000 +0000" stop="20261212223000 +0000">
@@ -4525,7 +4549,7 @@
 		<desc>(Live) The latest top stories of the hour.</desc>
 	</programme>
 	<programme channel="5006" start="20261213020200 +0000" stop="20261213030000 +0000">
-		<title>Undercover Asia S13: Big Cats, Small Cages</title>
+		<title>Undercover Asia S13: Big Cats For Sale</title>
 		<desc>CNA's award-winning investigative series Undercover Asia returns to expose hard truths across the region, uncovering the struggles of the disenfranchised and displaced.</desc>
 	</programme>
 	<programme channel="5006" start="20261213030000 +0000" stop="20261213033000 +0000">
@@ -4629,7 +4653,7 @@
 		<desc>(Live) The latest top stories of the hour.</desc>
 	</programme>
 	<programme channel="5006" start="20261213150300 +0000" stop="20261213160000 +0000">
-		<title>Undercover Asia S13: Big Cats, Small Cages</title>
+		<title>Undercover Asia S13: Big Cats For Sale</title>
 		<desc>CNA's award-winning investigative series Undercover Asia returns to expose hard truths across the region, uncovering the struggles of the disenfranchised and displaced.</desc>
 	</programme>
 	<programme channel="5006" start="20261213160000 +0000" stop="20261213160300 +0000">
@@ -5592,9 +5616,85 @@
 		<title>The Wonder Shop Episode 322</title>
 		<desc>口味更佳感觉更好这系列优质鸡精有助于提升精力体力和免疫力它选用180日龄无激素散养鸡采用高压隔水炖煮工艺确保营养成分最大程度地被吸收100%纯天然不含脂肪胆固醇或添加添加焦糖和防腐剂</desc>
 	</programme>
-	<programme channel="5007" start="20261214034400 +0000" stop="20261214070000 +0000">
+	<programme channel="5007" start="20261214034400 +0000" stop="20261214034600 +0000">
 		<title>The Wonder Shop Episode 261</title>
 		<desc>这款La Gourmet 火焰电饭锅将火锅和烧烤炉结合一体为您提供两全其美的享受无论您是煮汤还是烧烤肉类和蔬菜都能享受多功能的膳食准备</desc>
+	</programme>
+	<programme channel="5007" start="20261214034600 +0000" stop="20261214040000 +0000">
+		<title>The Wonder Shop Episode 220</title>
+		<desc>奶蓟精华有助维护肝脏健康精神更佳皮肤更美哦</desc>
+	</programme>
+	<programme channel="5007" start="20261214040000 +0000" stop="20261214041400 +0000">
+		<title>The Wonder Shop Episode 332</title>
+		<desc>综合莓果及植物营养结合叶黄素玉米黄素等多种营养成分从多个角度为日常眼睛健康提供全面营养支持帮助维持健康眼睛与清晰视力同时提供抗氧化保护舒缓日常用眼所带来的疲劳与不适备有高浓度莓果营养饮品及便携粉剂两种形式满足不同生活方式的日常护眼需要</desc>
+	</programme>
+	<programme channel="5007" start="20261214041400 +0000" stop="20261214041600 +0000">
+		<title>The Wonder Shop Episode 308</title>
+		<desc>Naturalle 糖适宁茶采用 100% 天然叶材精制而成包括匙羹藤桑叶与绿茶口感清淡低热量糖适宁茶是适合餐后饮用有助于抑制对甜食的渴望和维持血糖健康水平非常适合经常摄取高碳水或含糖食物的人士饮用</desc>
+	</programme>
+	<programme channel="5007" start="20261214041600 +0000" stop="20261214043000 +0000">
+		<title>The Wonder Shop Episode 329</title>
+		<desc>这款双件套是在韩国的研发小组专为白发设计的头皮优先护理方案它能逐步恢复头发的自然色泽同时清洁滋养和呵护老化的头皮产品温和纯素配方并通过临床测试有助于改善头皮状况并随着长期使用减缓新白发的生长</desc>
+	</programme>
+	<programme channel="5007" start="20261214043000 +0000" stop="20261214044400 +0000">
+		<title>The Wonder Shop Episode 324</title>
+		<desc>拥有30,000Pa强吸力能吸走尘发碎屑搭载智能感应调速防缠绕与多种吸头让打扫更轻松省时不脏手洗烘消存一体采用75C高温UV与热风强效去油杀菌餐具更干净干爽机身小巧免安装每天洗碗更轻松省事</desc>
+	</programme>
+	<programme channel="5007" start="20261214044400 +0000" stop="20261214044600 +0000">
+		<title>The Wonder Shop Episode 304</title>
+		<desc>一款无线高扭矩清洁器为轻松深层清洁而设计它可伸缩手柄与6种可替换刷头轻松清洁地板瓷砖浴缸及狭小角落简约奢华设计适合每个人使用</desc>
+	</programme>
+	<programme channel="5007" start="20261214044600 +0000" stop="20261214050000 +0000">
+		<title>The Wonder Shop Episode 314</title>
+		<desc>OTO e-Physio 电波保健仪升级版足部理疗设备有助缓解酸痛肿胀与麻木同时促进血液循环韩国制造采用低频电波刺激肌肉帮助带动血流配备双通道设计可连接贴片与腰带实现全身使用帮助减轻疲劳改善循环提升整体健康状态</desc>
+	</programme>
+	<programme channel="5007" start="20261214050000 +0000" stop="20261214051400 +0000">
+		<title>The Wonder Shop Episode 280</title>
+		<desc>Ellixi发量黑洗发水采用颠覆性的4合1配方洗头同时染发护发增发量并强韧发丝仅需5天即可改善头皮与发质采用韩国专利多酚技术无需染发剂或化学添加温和自然遮盖白发结合多酚氧化着色原理与草本养护成分让秀发一洗更黑更丰盈更健康</desc>
+	</programme>
+	<programme channel="5007" start="20261214051400 +0000" stop="20261214051600 +0000">
+		<title>The Wonder Shop Episode 238</title>
+		<desc>全套组合菜刀剪刀砧板让你下厨更轻松菜刀和剪刀附专业磨刀套</desc>
+	</programme>
+	<programme channel="5007" start="20261214051600 +0000" stop="20261214053000 +0000">
+		<title>The Wonder Shop Episode 319</title>
+		<desc>AvoMilk 是一款植物营养饮品含牛油果植物蛋白和膳食纤维帮助补充营养并增加饱足感采用冻干牛油果技术约等于一颗牛油果的营养再加红枣非转基因黄豆藜麦小麦草和虎乳芝无添加糖无奶无麸质一冲即饮顺滑方便还有可可口味加入可可粉虾青素和奇亚籽像健康巧克力饮品</desc>
+	</programme>
+	<programme channel="5007" start="20261214053000 +0000" stop="20261214054400 +0000">
+		<title>The Wonder Shop Episode 230</title>
+		<desc>微电流电疗结合热敷功能帮助舒缓疼痛的好帮手哪里痛就贴哪里</desc>
+	</programme>
+	<programme channel="5007" start="20261214054400 +0000" stop="20261214054600 +0000">
+		<title>The Wonder Shop Episode 260</title>
+		<desc>韩国电视购物频台爆款这万能布能有效地清理顽固的污渍 油脂和气味</desc>
+	</programme>
+	<programme channel="5007" start="20261214054600 +0000" stop="20261214060000 +0000">
+		<title>The Wonder Shop Episode 281</title>
+		<desc>Kinohimitsu全新升级的 Collagen Diamond Pro 胶原蛋白饮融合5500毫克深海胶原胜肽与NMN白藜芦醇及虾红素从内而外激活年轻能量有效淡化细纹皱纹改善暗沉与色斑全面提升肌肤弹性与保湿力让肌肤更紧致水润透亮</desc>
+	</programme>
+	<programme channel="5007" start="20261214060000 +0000" stop="20261214061400 +0000">
+		<title>The Wonder Shop Episode 299</title>
+		<desc>护膝提供膝盖周围稳固支撑与轻柔加压分担关节压力减少磨损结合日本生化能技术与托玛琳微热作用促进血气循环舒缓僵硬, 让膝盖在日常走动运动中都保持稳定与健康 降低磨损和退化风险 透气材质天天戴都舒适</desc>
+	</programme>
+	<programme channel="5007" start="20261214061400 +0000" stop="20261214061600 +0000">
+		<title>The Wonder Shop Episode 306</title>
+		<desc>Morries鸳鸯锅让你实现火锅自由创新G型双环加热管设计让热能分布均匀鸳鸯锅设计可同时享用两种不同汤底也可以一边烤肉一边煮汤2200W高功率确保快速沸腾左右独立温控系统让您精准调节加热温度套组附带可调节的无线桌面风扇</desc>
+	</programme>
+	<programme channel="5007" start="20261214061600 +0000" stop="20261214063000 +0000">
+		<title>The Wonder Shop Episode 296</title>
+		<desc>日常双效保养组合同时守护筋骨与视力筋骨丸采用日本贝类萃取钙鱼胶原蛋白与软骨素强化骨骼维持关节灵活亮目丸精选日本蓝莓胡萝卜与叶黄素帮助过滤蓝光缓解眼睛疲劳维持清晰视力天然配方每日补充让骨骼稳关节顺双眼更舒适</desc>
+	</programme>
+	<programme channel="5007" start="20261214063000 +0000" stop="20261214064400 +0000">
+		<title>The Wonder Shop Episode 285</title>
+		<desc>厨房必备组合Acerpure Aqua WP5 滤净水器搭配2合1翻转气炸锅理想组合健康又方便随时享用 99C 热水 / 5C 冷水水质纯净安全5合1 RO+双重UV杀菌翻转气炸锅可轻松实现 空气炸烤肉煮汤操作简单安全高效干净饮水与轻松烹饪一台搞定厨房大小事</desc>
+	</programme>
+	<programme channel="5007" start="20261214064400 +0000" stop="20261214064600 +0000">
+		<title>The Wonder Shop Episode 309</title>
+		<desc>Tupperware 冷冻保鲜 5 件套让备餐和长期储存变得便捷有效锁住食物的新鲜度作为 Tupperware 畅销第一的冷冻容器它采用快速冷冻设计与柔韧材质冷冻后轻松脱模多种尺寸组合能轻松满足各种冷冻储存的需求</desc>
+	</programme>
+	<programme channel="5007" start="20261214064600 +0000" stop="20261214070000 +0000">
+		<title>The Wonder Shop Episode 241</title>
+		<desc>HQ 灵芝破壁孢子粉由新加坡配制和生产它能够增强身体的免疫系统减少疲劳促进血液循环保护肝脏并改善新陈代谢</desc>
 	</programme>
 	<programme channel="5007" start="20261214070000 +0000" stop="20261214080000 +0000">
 		<title>进击的台湾 Episode 9</title>
@@ -10724,21 +10824,73 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>A-League Men 26/27 MW 8</title>
 		<desc>Top flight men's soccer returns in the A-League Men's new season. Catch every moment on SPOTV NOW as 12 teams compete in the regular season with top 4 advancing to a single-game knockout.</desc>
 	</programme>
-	<programme channel="6114" start="20261213090000 +0000" stop="20261213110000 +0000">
-		<title>A-League Men 26/27 MW 8</title>
-		<desc>Top flight men's soccer returns in the A-League Men's new season. Catch every moment on SPOTV NOW as 12 teams compete in the regular season with top 4 advancing to a single-game knockout.</desc>
-	</programme>
-	<programme channel="6114" start="20261213110000 +0000" stop="20261213120000 +0000">
+	<programme channel="6114" start="20261213090000 +0000" stop="20261213103000 +0000">
 		<title>CelcomDigi STL 2026 GP Negeri Sembilan</title>
 		<desc>Malaysia's top sepak takraw teams compete in the CelcomDigi STL Grand Prix Negeri Sembilan, battling for victory with powerful serves, spectacular spikes and outstanding athletic skill.</desc>
+	</programme>
+	<programme channel="6114" start="20261213103000 +0000" stop="20261213113000 +0000">
+		<title>CelcomDigi STL 2026 GP Negeri Sembilan</title>
+		<desc>Malaysia's top sepak takraw teams compete in the CelcomDigi STL Grand Prix Negeri Sembilan, battling for victory with powerful serves, spectacular spikes and outstanding athletic skill.</desc>
+	</programme>
+	<programme channel="6114" start="20261213113000 +0000" stop="20261213120000 +0000">
+		<title>2026/27 ALM Mini Match MW 7</title>
+		<desc>Australia and New Zealand's top clubs battle for A-League Men glory, with star players, fierce rivalries and a season of competitive football culminating in the Finals Series.</desc>
 	</programme>
 	<programme channel="6114" start="20261213120000 +0000" stop="20261213133000 +0000">
 		<title>CelcomDigi STL 2026 GP Negeri Sembilan (Live)</title>
 		<desc>Malaysia's top sepak takraw teams compete in the CelcomDigi STL Grand Prix Negeri Sembilan, battling for victory with powerful serves, spectacular spikes and outstanding athletic skill.</desc>
 	</programme>
 	<programme channel="6114" start="20261213133000 +0000" stop="20261213144500 +0000">
+		<title>2026 LET: Andalucia Costa Del Sol Open De Espana</title>
+		<desc>The Ladies European Tour season reaches its climax in Spain, as the world's leading women golfers compete for the Andalucia Costa del Sol Open de Espana title in the final tournament of the season.</desc>
+	</programme>
+	<programme channel="6114" start="20261213144500 +0000" stop="20261213180000 +0000">
+		<title>2026 Rolex Grand Slam, Switzerland (Live)</title>
+		<desc>The world's top show jumping riders compete for glory in the prestigious Rolex Grand Slam of Show Jumping, delivering elite horsemanship, thrilling jumps, and world-class equestrian action.</desc>
+	</programme>
+	<programme channel="6114" start="20261213180000 +0000" stop="20261213200000 +0000">
+		<title>Roshn Saudi League 26/27</title>
+		<desc>The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
+	</programme>
+	<programme channel="6114" start="20261213200000 +0000" stop="20261213220000 +0000">
+		<title>Roshn Saudi League 26/27</title>
+		<desc>The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
+	</programme>
+	<programme channel="6114" start="20261213220000 +0000" stop="20261214000000 +0000">
+		<title>Roshn Saudi League 26/27</title>
+		<desc>The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
+	</programme>
+	<programme channel="6114" start="20261214000000 +0000" stop="20261214040000 +0000">
+		<title>2026 Qatar T100 Final</title>
+		<desc>40 of the world's best female and male professional triathletes battle over 8 breakneck 100km races in iconic locations around the globe in a bid to be crowned the T100 World Champions.</desc>
+	</programme>
+	<programme channel="6114" start="20261214040000 +0000" stop="20261214050000 +0000">
+		<title>CelcomDigi STL 2026 GP Negeri Sembilan</title>
+		<desc>Malaysia's top sepak takraw teams compete in the CelcomDigi STL Grand Prix Negeri Sembilan, battling for victory with powerful serves, spectacular spikes and outstanding athletic skill.</desc>
+	</programme>
+	<programme channel="6114" start="20261214050000 +0000" stop="20261214053000 +0000">
+		<title>2026/27 ALM Mini Match MW 7</title>
+		<desc>Australia and New Zealand's top clubs battle for A-League Men glory, with star players, fierce rivalries and a season of competitive football culminating in the Finals Series.</desc>
+	</programme>
+	<programme channel="6114" start="20261214053000 +0000" stop="20261214060000 +0000">
+		<title>2026/27 ALM Mini Match MW 7 Episode 2</title>
+		<desc>Australia and New Zealand's top clubs battle for A-League Men glory, with star players, fierce rivalries and a season of competitive football culminating in the Finals Series.</desc>
+	</programme>
+	<programme channel="6114" start="20261214060000 +0000" stop="20261214070000 +0000">
 		<title>2026 LET: Andalucia Costa Del Sol Open De Espana Episode 2</title>
 		<desc>The Ladies European Tour season reaches its climax in Spain, as the world's leading women golfers compete for the Andalucia Costa del Sol Open de Espana title in the final tournament of the season.</desc>
+	</programme>
+	<programme channel="6114" start="20261214070000 +0000" stop="20261214110000 +0000">
+		<title>2026 Qatar T100 Final</title>
+		<desc>40 of the world's best female and male professional triathletes battle over 8 breakneck 100km races in iconic locations around the globe in a bid to be crowned the T100 World Champions.</desc>
+	</programme>
+	<programme channel="6114" start="20261214110000 +0000" stop="20261214130000 +0000">
+		<title>A-League Men 26/27 MW 8</title>
+		<desc>Top flight men's soccer returns in the A-League Men's new season. Catch every moment on SPOTV NOW as 12 teams compete in the regular season with top 4 advancing to a single-game knockout.</desc>
+	</programme>
+	<programme channel="6114" start="20261214130000 +0000" stop="20261214143000 +0000">
+		<title>CelcomDigi STL 2026 GP Negeri Sembilan</title>
+		<desc>Malaysia's top sepak takraw teams compete in the CelcomDigi STL Grand Prix Negeri Sembilan, battling for victory with powerful serves, spectacular spikes and outstanding athletic skill.</desc>
 	</programme>
 	<programme channel="6115" start="20261207160000 +0000" stop="20261207170000 +0000">
 		<title>2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
@@ -11020,9 +11172,61 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>2026/27 Paddy Power World Darts Championship (Live)</title>
 		<desc>The world's top 128 darts players compete in a battle for the Sid Waddell Trophy at the prestigious PDC World Darts Championship, with the winner claiming the coveted world title.</desc>
 	</programme>
-	<programme channel="6115" start="20261213163000 +0000" stop="20261213170000 +0000">
-		<title>2026 Longines Global Champions Tour, Verona Episode 2</title>
-		<desc>The world's top show jumping riders compete across prestigious international venues, showcasing elite skill, speed, and championship drama throughout the season.</desc>
+	<programme channel="6115" start="20261213163000 +0000" stop="20261213170500 +0000">
+		<title>MotoGP Inside Ducati Lenovo Team</title>
+		<desc>INSIDE S2 returns, following the Ducati Lenovo Team through the 2026 MotoGP season with Marc Marquez and Francesco Bagnaia, capturing global races, emotion, unseen moments, and the people behind every result.</desc>
+	</programme>
+	<programme channel="6115" start="20261213170500 +0000" stop="20261213180000 +0000">
+		<title>2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
+		<desc>The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
+	</programme>
+	<programme channel="6115" start="20261213180000 +0000" stop="20261213190000 +0000">
+		<title>26/27 FEI Jumping World Cup</title>
+		<desc>Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
+	</programme>
+	<programme channel="6115" start="20261213190000 +0000" stop="20261213230000 +0000">
+		<title>2026/27 Paddy Power World Darts Championship (Live)</title>
+		<desc>The world's top 128 darts players compete in a battle for the Sid Waddell Trophy at the prestigious PDC World Darts Championship, with the winner claiming the coveted world title.</desc>
+	</programme>
+	<programme channel="6115" start="20261213230000 +0000" stop="20261213233000 +0000">
+		<title>MotoGP 2026 Inside the Fluo VR46</title>
+		<desc>Inside the Fluo pulls back the visor on the high-octane world of MotoGP, giving fans an unrestricted look into the inner workings of Valentino Rossi's racing team.</desc>
+	</programme>
+	<programme channel="6115" start="20261213233000 +0000" stop="20261214001500 +0000">
+		<title>MotoGP Inside Ducati Lenovo Team</title>
+		<desc>INSIDE S2 returns, following the Ducati Lenovo Team through the 2026 MotoGP season with Marc Marquez and Francesco Bagnaia, capturing global races, emotion, unseen moments, and the people behind every result.</desc>
+	</programme>
+	<programme channel="6115" start="20261214001500 +0000" stop="20261214020000 +0000">
+		<title>2026 FIM Awards Malaga, Spain</title>
+		<desc>The world's top motorcycle champions come together in Malaga for the prestigious FIM Awards, celebrating the outstanding achievements and champions of the 2026 season.</desc>
+	</programme>
+	<programme channel="6115" start="20261214020000 +0000" stop="20261214050000 +0000">
+		<title>Horse Racing: Longines Hong Kong Cup 2026</title>
+		<desc>A premier horse racing event where elite thoroughbreds and top jockeys compete, delivering speed, skill, and thrilling competition on the track.</desc>
+	</programme>
+	<programme channel="6115" start="20261214050000 +0000" stop="20261214060000 +0000">
+		<title>E1 World Championship 2026 HLs</title>
+		<desc>Immerse in the UIM E1 World Championship presented by PIF, a realm where relentless innovation, marine preservation, and exhilarating races converge, unveiling a new chapter in water sports.</desc>
+	</programme>
+	<programme channel="6115" start="20261214060000 +0000" stop="20261214070000 +0000">
+		<title>SailGP S6: Mubadala Abu Dhabi Sail Grand Prix</title>
+		<desc>Adrenaline-fueled races, legendary global locations, rival national teams and record-breaking speeds. SailGP is the most exciting racing on water - Powered By Nature.</desc>
+	</programme>
+	<programme channel="6115" start="20261214070000 +0000" stop="20261214080000 +0000">
+		<title>26/27 FEI Jumping World Cup Episode 2</title>
+		<desc>Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
+	</programme>
+	<programme channel="6115" start="20261214080000 +0000" stop="20261214113000 +0000">
+		<title>WTT Finals Hong Kong 2026</title>
+		<desc>The world's top table tennis players compete in Hong Kong for the prestigious WTT Finals title, showcasing exceptional skill and battling for the season's ultimate honours.</desc>
+	</programme>
+	<programme channel="6115" start="20261214113000 +0000" stop="20261214140000 +0000">
+		<title>WTT Finals Hong Kong 2026</title>
+		<desc>The world's top table tennis players compete in Hong Kong for the prestigious WTT Finals title, showcasing exceptional skill and battling for the season's ultimate honours.</desc>
+	</programme>
+	<programme channel="6115" start="20261214140000 +0000" stop="20261214150000 +0000">
+		<title>2026 WorldSBK Season Review</title>
+		<desc>The FIM Superbike World Championship is the leading production motorcycle racing series in the world with over 100 riders from more than 20 countries competing in various classes over 12 rounds.</desc>
 	</programme>
 	<programme channel="5118" start="20261207160000 +0000" stop="20261207175000 +0000">
 		<title>United Rugby Championship Ospreys v Leinster</title>
@@ -12748,13 +12952,9 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>LaLiga 2 2026/27: Castellon vs Eibar Episode 49</title>
 		<desc>LaLiga 2 2026/27</desc>
 	</programme>
-	<programme channel="6126" start="20261210064900 +0000" stop="20261210083000 +0000">
+	<programme channel="6126" start="20261210064900 +0000" stop="20261210090000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 9-12 Ranking 1 (Live) Episode 31</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261210083000 +0000" stop="20261210090000 +0000">
-		<title>Mini Match - LaLiga 2026/27: Getafe vs Valencia Episode 73</title>
-		<desc>Mini Match - LaLiga 2026/27</desc>
 	</programme>
 	<programme channel="6126" start="20261210090000 +0000" stop="20261210093000 +0000">
 		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
@@ -12764,29 +12964,25 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>LaLiga Goals Galore 2024/25: Raphinha Episode 5</title>
 		<desc>LaLiga Goals Galore 2024/25</desc>
 	</programme>
-	<programme channel="6126" start="20261210094900 +0000" stop="20261210113000 +0000">
+	<programme channel="6126" start="20261210094900 +0000" stop="20261210120000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 9-12 Ranking 2 (Live) Episode 32</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261210113000 +0000" stop="20261210123000 +0000">
-		<title>Ferrari Challenge Europe Highlights 2026: Barcelona Finals II Episode 8</title>
-		<desc>Ferrari Challenge Europe Highlights 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261210123000 +0000" stop="20261210124900 +0000">
+	<programme channel="6126" start="20261210120000 +0000" stop="20261210121500 +0000">
 		<title>LaLiga Goals Galore 2024/25: Julian Alvarez Episode 6</title>
 		<desc>LaLiga Goals Galore 2024/25</desc>
 	</programme>
-	<programme channel="6126" start="20261210124900 +0000" stop="20261210143000 +0000">
+	<programme channel="6126" start="20261210121500 +0000" stop="20261210124900 +0000">
+		<title>LaLiga Highlights 2026/27: Matchday 15 Episode 15</title>
+		<desc>LaLiga Highlights 2026/27</desc>
+	</programme>
+	<programme channel="6126" start="20261210124900 +0000" stop="20261210150000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 15th Place (Live) Episode 33</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261210143000 +0000" stop="20261210145000 +0000">
+	<programme channel="6126" start="20261210150000 +0000" stop="20261210152500 +0000">
 		<title>LaLiga Freetour 2026/27: Etta Eyong Episode 3</title>
 		<desc>LaLiga Freetour 2026/27</desc>
-	</programme>
-	<programme channel="6126" start="20261210145000 +0000" stop="20261210152500 +0000">
-		<title>LaLiga Highlights 2026/27: Matchday 15 Episode 15</title>
-		<desc>LaLiga Highlights 2026/27</desc>
 	</programme>
 	<programme channel="6126" start="20261210152500 +0000" stop="20261210174000 +0000">
 		<title>UEFA Conference League 2026/27: Kairat vs Craiova - MD5 (Live) Episode 73</title>
@@ -12820,15 +13016,11 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Mini Match - LaLiga 2026/27: Sevilla vs Malaga Episode 75</title>
 		<desc>Mini Match - LaLiga 2026/27</desc>
 	</programme>
-	<programme channel="6126" start="20261211033000 +0000" stop="20261211043000 +0000">
-		<title>Asian Le Mans Series Highlights 2026/27: France Race 2 Episode 2</title>
-		<desc>Asian Le Mans Series Highlights 2026/27</desc>
-	</programme>
-	<programme channel="6126" start="20261211043000 +0000" stop="20261211060000 +0000">
+	<programme channel="6126" start="20261211033000 +0000" stop="20261211053000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 13th Place Episode 35</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261211060000 +0000" stop="20261211073000 +0000">
+	<programme channel="6126" start="20261211053000 +0000" stop="20261211073000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: QF 1 Episode 36</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
@@ -12836,29 +13028,21 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Chasing the Dream 8: Yas Marina, Abu Dhabi Episode 16</title>
 		<desc>Chasing the Dream 8</desc>
 	</programme>
-	<programme channel="6126" start="20261211074900 +0000" stop="20261211093000 +0000">
+	<programme channel="6126" start="20261211074900 +0000" stop="20261211100000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 11th Place (Live) Episode 37</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261211093000 +0000" stop="20261211100000 +0000">
+	<programme channel="6126" start="20261211100000 +0000" stop="20261211103000 +0000">
 		<title>LaLiga Show 2026/27: Matchday 16 Episode 16</title>
 		<desc>LaLiga Show 2026/27</desc>
-	</programme>
-	<programme channel="6126" start="20261211100000 +0000" stop="20261211103000 +0000">
-		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
-		<desc>Fastzone 2026</desc>
 	</programme>
 	<programme channel="6126" start="20261211103000 +0000" stop="20261211104900 +0000">
 		<title>Chasing the Dream 8: Yas Marina, Abu Dhabi Episode 16</title>
 		<desc>Chasing the Dream 8</desc>
 	</programme>
-	<programme channel="6126" start="20261211104900 +0000" stop="20261211123000 +0000">
+	<programme channel="6126" start="20261211104900 +0000" stop="20261211130000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 9th Place (Live) Episode 38</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261211123000 +0000" stop="20261211130000 +0000">
-		<title>LaLiga Show 2026/27: Matchday 16 Episode 16</title>
-		<desc>LaLiga Show 2026/27</desc>
 	</programme>
 	<programme channel="6126" start="20261211130000 +0000" stop="20261211132000 +0000">
 		<title>Chasing the Dream 8: Yas Marina, Abu Dhabi Episode 16</title>
@@ -12868,13 +13052,9 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
 		<desc>Fastzone 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261211134900 +0000" stop="20261211153000 +0000">
+	<programme channel="6126" start="20261211134900 +0000" stop="20261211160000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: QF 4 (Live) Episode 39</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261211153000 +0000" stop="20261211160000 +0000">
-		<title>Gearing Up 2026: December Episode 11</title>
-		<desc>Gearing Up 2026</desc>
 	</programme>
 	<programme channel="6126" start="20261211160000 +0000" stop="20261211163000 +0000">
 		<title>LaLiga Show 2026/27: Matchday 16 Episode 16</title>
@@ -12932,13 +13112,9 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Asian Le Mans Series 2026/27: France Race 2 Episode 3</title>
 		<desc>Asian Le Mans Series 2026/27</desc>
 	</programme>
-	<programme channel="6126" start="20261212074900 +0000" stop="20261212093000 +0000">
+	<programme channel="6126" start="20261212074900 +0000" stop="20261212100000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 5-8 Ranking 1 (Live) Episode 41</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261212093000 +0000" stop="20261212100000 +0000">
-		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
-		<desc>Fastzone 2026</desc>
 	</programme>
 	<programme channel="6126" start="20261212100000 +0000" stop="20261212103500 +0000">
 		<title>Formula 1 Highlights 2026: FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 Episode 24</title>
@@ -12988,37 +13164,29 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Chasing the Dream 8: Yas Marina, Abu Dhabi Episode 16</title>
 		<desc>Chasing the Dream 8</desc>
 	</programme>
-	<programme channel="6126" start="20261213025500 +0000" stop="20261213032500 +0000">
-		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
-		<desc>Fastzone 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261213032500 +0000" stop="20261213051500 +0000">
+	<programme channel="6126" start="20261213025500 +0000" stop="20261213044500 +0000">
 		<title>LaLiga 2 2026/27: Las Palmas vs Celta Fortuna Episode 70</title>
 		<desc>LaLiga 2 2026/27</desc>
 	</programme>
-	<programme channel="6126" start="20261213051500 +0000" stop="20261213064900 +0000">
+	<programme channel="6126" start="20261213044500 +0000" stop="20261213064900 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 5-8 Ranking 2 Episode 42</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261213064900 +0000" stop="20261213083000 +0000">
+	<programme channel="6126" start="20261213064900 +0000" stop="20261213090000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 5th Place (Live) Episode 45</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6126" start="20261213083000 +0000" stop="20261213084500 +0000">
+	<programme channel="6126" start="20261213090000 +0000" stop="20261213093400 +0000">
+		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
+		<desc>Fastzone 2026</desc>
+	</programme>
+	<programme channel="6126" start="20261213093400 +0000" stop="20261213094900 +0000">
 		<title>Chasing the Dream 8: Yas Marina, Abu Dhabi Episode 16</title>
 		<desc>Chasing the Dream 8</desc>
 	</programme>
-	<programme channel="6126" start="20261213084500 +0000" stop="20261213094900 +0000">
-		<title>Daytona 24hrs Classic 2026: Highight</title>
-		<desc>Daytona 24hrs Classic 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261213094900 +0000" stop="20261213113000 +0000">
+	<programme channel="6126" start="20261213094900 +0000" stop="20261213120000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: 7th Place (Live) Episode 46</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
-	</programme>
-	<programme channel="6126" start="20261213113000 +0000" stop="20261213120000 +0000">
-		<title>Fastzone 2026: Episode Number 35 Episode 35</title>
-		<desc>Fastzone 2026</desc>
 	</programme>
 	<programme channel="6126" start="20261213120000 +0000" stop="20261213122000 +0000">
 		<title>Chasing the Dream 8: Yas Marina, Abu Dhabi Episode 16</title>
@@ -13248,17 +13416,13 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Super Lig 2026/27: Basaksehir vs Fenerbahce Episode 54</title>
 		<desc>Super Lig 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261209044000 +0000" stop="20261209061000 +0000">
+	<programme channel="6127" start="20261209044000 +0000" stop="20261209064000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: Latvia vs Finland Episode 24</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261209061000 +0000" stop="20261209063000 +0000">
-		<title>Australian Open Match Highlights: 2025 Men's Singles QF Djokovic v Alcaraz Episode 9</title>
-		<desc>Australian Open Match Highlights</desc>
-	</programme>
-	<programme channel="6127" start="20261209063000 +0000" stop="20261209064900 +0000">
-		<title>Australian Open Match Highlights: 2024 Women's Singles Final Zheng v Sabalenka Episode 10</title>
-		<desc>Australian Open Match Highlights</desc>
+	<programme channel="6127" start="20261209064000 +0000" stop="20261209064900 +0000">
+		<title>Premier Padel Match Highlights 2026: Kuwait Major Men Episode 44</title>
+		<desc>Premier Padel Match Highlights 2026</desc>
 	</programme>
 	<programme channel="6127" start="20261209064900 +0000" stop="20261209074900 +0000">
 		<title>HSBC SVNS Series Highlights 2027: Cape Town Episode 2</title>
@@ -13348,40 +13512,32 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>PSG TV 2026/27: Toulouse vs PSG Episode 14</title>
 		<desc>PSG TV 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261210033000 +0000" stop="20261210052000 +0000">
+	<programme channel="6127" start="20261210033000 +0000" stop="20261210052500 +0000">
 		<title>Super Lig 2026/27: Galatasaray vs Rizespor Episode 53</title>
 		<desc>Super Lig 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261210052000 +0000" stop="20261210065000 +0000">
-		<title>IFF Men's World Floorball Championships 2026: Playoff 4 Episode 30</title>
+	<programme channel="6127" start="20261210052500 +0000" stop="20261210072500 +0000">
+		<title>IFF Men's World Floorball Championships 2026: Slovakia vs Estonia - Playoff 2 Episode 30</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261210065000 +0000" stop="20261210070000 +0000">
-		<title>Premier Padel Match Highlights 2026: Kuwait Major Men Episode 44</title>
-		<desc>Premier Padel Match Highlights 2026</desc>
-	</programme>
-	<programme channel="6127" start="20261210070000 +0000" stop="20261210072500 +0000">
-		<title>HSBC SVNS Series 2027: 5th Place SF 2 - Cape Town Day 2, Women Episode 66</title>
-		<desc>HSBC SVNS Series 2027</desc>
-	</programme>
 	<programme channel="6127" start="20261210072500 +0000" stop="20261210075000 +0000">
-		<title>HSBC SVNS Series 2027: 5th Place SF 1 - Cape Town Day 2, Men Episode 67</title>
+		<title>HSBC SVNS Series 2027: New Zealand vs Spain Cape Town Day 2, Men Episode 67</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261210075000 +0000" stop="20261210081500 +0000">
-		<title>HSBC SVNS Series 2027: 5th Place SF 2 - Cape Town Day 2, Men Episode 68</title>
+		<title>HSBC SVNS Series 2027: Australia vs USA Cape Town Day 2, Men Episode 68</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261210081500 +0000" stop="20261210084000 +0000">
-		<title>HSBC SVNS Series 2027: Cup SF 1 - Cape Town Day 2, Women Episode 69</title>
+		<title>HSBC SVNS Series 2027: New Zealand vs France Cape Town Day 2, Women Episode 69</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261210084000 +0000" stop="20261210090500 +0000">
-		<title>HSBC SVNS Series 2027: Cup SF 2 - Cape Town Day 2, Women Episode 70</title>
+		<title>HSBC SVNS Series 2027: USA vs Australia Cape Town Day 2, Women Episode 70</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261210090500 +0000" stop="20261210093000 +0000">
-		<title>HSBC SVNS Series 2027: Cup SF 1 - Cape Town Day 2, Men Episode 71</title>
+		<title>HSBC SVNS Series 2027: France vs Argentina Cape Town Day 2, Men Episode 71</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261210093000 +0000" stop="20261210100000 +0000">
@@ -13457,7 +13613,7 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Roland Garros Match Highlights</desc>
 	</programme>
 	<programme channel="6127" start="20261211075500 +0000" stop="20261211082000 +0000">
-		<title>HSBC SVNS Series 2027: Cup SF 2 - Cape Town Day 2, Men Episode 72</title>
+		<title>HSBC SVNS Series 2027: South Africa vs Fiji Cape Town Day 2, Men Episode 72</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261211082000 +0000" stop="20261211101000 +0000">
@@ -13504,35 +13660,31 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>LaLiga 2 2026/27: Almeria vs Albacete (Live) Episode 69</title>
 		<desc>LaLiga 2 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261211213000 +0000" stop="20261211220000 +0000">
-		<title>GKA Kite World Tour 2026: Freestyle Kite World Cup Ilha do Guajiru 2026 Episode 5</title>
-		<desc>GKA Kite World Tour 2026</desc>
-	</programme>
-	<programme channel="6127" start="20261211220000 +0000" stop="20261211233000 +0000">
+	<programme channel="6127" start="20261211213000 +0000" stop="20261211230000 +0000">
 		<title>Premier Padel 2026: Paris Major Day 6 SF2 - Men Episode 548</title>
 		<desc>Premier Padel 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261211233000 +0000" stop="20261211235500 +0000">
-		<title>HSBC SVNS Series 2027: 7th Place Play-off - Cape Town Day 2, Women Episode 73</title>
+	<programme channel="6127" start="20261211230000 +0000" stop="20261211232500 +0000">
+		<title>HSBC SVNS Series 2027: Canada vs Spain Cape Town Day 2, Women Episode 73</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
-	<programme channel="6127" start="20261211235500 +0000" stop="20261212015000 +0000">
+	<programme channel="6127" start="20261211232500 +0000" stop="20261212012000 +0000">
 		<title>Women's Super League 2026/27: Everton vs Arsenal Episode 65</title>
 		<desc>Women's Super League 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261212015000 +0000" stop="20261212034000 +0000">
+	<programme channel="6127" start="20261212012000 +0000" stop="20261212031000 +0000">
 		<title>Women's Super League 2026/27: Tottenham vs Charlton Episode 66</title>
 		<desc>Women's Super League 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261212034000 +0000" stop="20261212044000 +0000">
+	<programme channel="6127" start="20261212031000 +0000" stop="20261212041000 +0000">
 		<title>HSBC SVNS Series Highlights 2027: Cape Town Episode 2</title>
 		<desc>HSBC SVNS Series Highlights 2027</desc>
 	</programme>
-	<programme channel="6127" start="20261212044000 +0000" stop="20261212063000 +0000">
+	<programme channel="6127" start="20261212041000 +0000" stop="20261212060000 +0000">
 		<title>UEFA Conference League 2026/27: Brighton vs Monaco - MD5 Episode 84</title>
 		<desc>UEFA Conference League 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261212063000 +0000" stop="20261212080000 +0000">
+	<programme channel="6127" start="20261212060000 +0000" stop="20261212080000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: QF 2 Episode 40</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
@@ -13549,11 +13701,11 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Premier Padel 2026</desc>
 	</programme>
 	<programme channel="6127" start="20261212113000 +0000" stop="20261212115500 +0000">
-		<title>HSBC SVNS Series 2027: 3rd Place Play-off - Cape Town Day 2, Women Episode 77</title>
+		<title>HSBC SVNS Series 2027: France vs USA Cape Town Day 2, Women Episode 77</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261212115500 +0000" stop="20261212122000 +0000">
-		<title>HSBC SVNS Series 2027: 3rd Place Play-off - Cape Town Day 2, Men Episode 78</title>
+		<title>HSBC SVNS Series 2027: France vs Fiji Cape Town Day 2, Men Episode 78</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261212122000 +0000" stop="20261212123500 +0000">
@@ -13564,39 +13716,31 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Women's Super League 2026/27: Chelsea vs London City Lionesses (Live) Episode 67</title>
 		<desc>Women's Super League 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261212144500 +0000" stop="20261212161500 +0000">
+	<programme channel="6127" start="20261212144500 +0000" stop="20261212164800 +0000">
 		<title>IFF Men's World Floorball Championships 2026 [Join in Progress]: SF 1 (Live) Episode 43</title>
 		<desc>IFF Men's World Floorball Championships 2026 [Join in Progress]</desc>
-	</programme>
-	<programme channel="6127" start="20261212161500 +0000" stop="20261212164800 +0000">
-		<title>Australian Open Classic: 2026 Women's Singles Final Sabalenka v Rybakina Episode 38</title>
-		<desc>Australian Open Classic</desc>
 	</programme>
 	<programme channel="6127" start="20261212164800 +0000" stop="20261212190000 +0000">
 		<title>FIFA Intercontinental Cup 2026: Challenger Cup (Live) Episode 2</title>
 		<desc>FIFA Intercontinental Cup 2026</desc>
 	</programme>
 	<programme channel="6127" start="20261212190000 +0000" stop="20261212192500 +0000">
-		<title>HSBC SVNS Series 2027: Cup Final - Cape Town Day 2, Women Episode 79</title>
+		<title>HSBC SVNS Series 2027: New Zealand vs Australia Cape Town Day 2, Women Episode 79</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261212192500 +0000" stop="20261212195200 +0000">
-		<title>HSBC SVNS Series 2027: Cup Final - Cape Town Day 2, Men Episode 80</title>
+		<title>HSBC SVNS Series 2027: Argentina vs South Africa Cape Town Day 2, Men Episode 80</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261212195200 +0000" stop="20261212220000 +0000">
 		<title>LaLiga 2 2026/27: Las Palmas vs Celta Fortuna (Live) Episode 70</title>
 		<desc>LaLiga 2 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261212220000 +0000" stop="20261212223000 +0000">
-		<title>Premier Padel Highlights 2026: Dubai P1 Episode 23</title>
-		<desc>Premier Padel Highlights 2026</desc>
-	</programme>
-	<programme channel="6127" start="20261212223000 +0000" stop="20261213002000 +0000">
+	<programme channel="6127" start="20261212220000 +0000" stop="20261212235000 +0000">
 		<title>Women's Super League 2026/27: Chelsea vs London City Lionesses Episode 67</title>
 		<desc>Women's Super League 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261213002000 +0000" stop="20261213015000 +0000">
+	<programme channel="6127" start="20261212235000 +0000" stop="20261213015000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: SF 2 Episode 44</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
@@ -13637,7 +13781,7 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>LaLiga 2 2026/27</desc>
 	</programme>
 	<programme channel="6127" start="20261213150000 +0000" stop="20261213152500 +0000">
-		<title>HSBC SVNS Series 2027: Cup Final - Cape Town Day 2, Men Episode 80</title>
+		<title>HSBC SVNS Series 2027: Argentina vs South Africa Cape Town Day 2, Men Episode 80</title>
 		<desc>HSBC SVNS Series 2027</desc>
 	</programme>
 	<programme channel="6127" start="20261213152500 +0000" stop="20261213155500 +0000">
@@ -13660,49 +13804,37 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>Premier Padel 2026: Germany P2 Day 6 Final - Men Episode 607</title>
 		<desc>Premier Padel 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261213223000 +0000" stop="20261213225500 +0000">
-		<title>HSBC SVNS Series 2027: Cup Final - Cape Town Day 2, Women Episode 79</title>
-		<desc>HSBC SVNS Series 2027</desc>
-	</programme>
-	<programme channel="6127" start="20261213225500 +0000" stop="20261214004500 +0000">
+	<programme channel="6127" start="20261213223000 +0000" stop="20261214002500 +0000">
 		<title>Women's Super League 2026/27: Crystal Palace vs Man City Episode 68</title>
 		<desc>Women's Super League 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261214004500 +0000" stop="20261214021500 +0000">
+	<programme channel="6127" start="20261214002500 +0000" stop="20261214015500 +0000">
 		<title>Premier Padel 2026: Barcelona Finals 3rd Place - Women Episode 748</title>
 		<desc>Premier Padel 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261214021500 +0000" stop="20261214034500 +0000">
+	<programme channel="6127" start="20261214015500 +0000" stop="20261214032500 +0000">
 		<title>Premier Padel 2026: Barcelona Finals 3rd Place - Men Episode 749</title>
 		<desc>Premier Padel 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261214034500 +0000" stop="20261214053500 +0000">
+	<programme channel="6127" start="20261214032500 +0000" stop="20261214051500 +0000">
 		<title>Super Lig 2026/27: Fenerbahce vs Trabzonspor Episode 59</title>
 		<desc>Super Lig 2026/27</desc>
 	</programme>
-	<programme channel="6127" start="20261214053500 +0000" stop="20261214070500 +0000">
+	<programme channel="6127" start="20261214051500 +0000" stop="20261214064500 +0000">
 		<title>Premier Padel 2026: Barcelona Finals Women's Final Episode 750</title>
 		<desc>Premier Padel 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261214070500 +0000" stop="20261214083500 +0000">
+	<programme channel="6127" start="20261214064500 +0000" stop="20261214081500 +0000">
 		<title>Premier Padel 2026: Barcelona Finals Men's Final Episode 751</title>
 		<desc>Premier Padel 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261214083500 +0000" stop="20261214084500 +0000">
-		<title>Premier Padel Match Highlights 2026: Mexico Major Men Episode 48</title>
-		<desc>Premier Padel Match Highlights 2026</desc>
-	</programme>
-	<programme channel="6127" start="20261214084500 +0000" stop="20261214101500 +0000">
+	<programme channel="6127" start="20261214081500 +0000" stop="20261214101500 +0000">
 		<title>IFF Men's World Floorball Championships 2026: Bronze Episode 47</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6127" start="20261214101500 +0000" stop="20261214114500 +0000">
+	<programme channel="6127" start="20261214101500 +0000" stop="20261214121500 +0000">
 		<title>IFF Men's World Floorball Championships 2026: Final Episode 48</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
-	</programme>
-	<programme channel="6127" start="20261214114500 +0000" stop="20261214121500 +0000">
-		<title>Australian Open Classic: 2017 Women's Singles Final Serena Williams v Venus Williams Episode 42</title>
-		<desc>Australian Open Classic</desc>
 	</programme>
 	<programme channel="6127" start="20261214121500 +0000" stop="20261214140500 +0000">
 		<title>Super Lig 2026/27: Fenerbahce vs Trabzonspor Episode 59</title>
@@ -13968,12 +14100,12 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>UEFA Champions League 2026/27: Arsenal vs Real Madrid - MD6 Episode 116</title>
 		<desc>UEFA Champions League 2026/27</desc>
 	</programme>
-	<programme channel="6110" start="20261210141900 +0000" stop="20261210160000 +0000">
+	<programme channel="6110" start="20261210141900 +0000" stop="20261210163000 +0000">
 		<title>IFF Men's World Floorball Championships 2026: QF 3 (Live) Episode 34</title>
 		<desc>IFF Men's World Floorball Championships 2026</desc>
 	</programme>
-	<programme channel="6110" start="20261210160000 +0000" stop="20261210173000 +0000">
-		<title>MUTV: Specials: Paddy: 50 Years Episode 52</title>
+	<programme channel="6110" start="20261210163000 +0000" stop="20261210173000 +0000">
+		<title>MUTV: Specials: Take A Bow David Beckham Episode 9</title>
 		<desc>MUTV: Specials</desc>
 	</programme>
 	<programme channel="6110" start="20261210173000 +0000" stop="20261210174000 +0000">
@@ -14041,7 +14173,7 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>MUTV: Top 20 Goals</desc>
 	</programme>
 	<programme channel="6110" start="20261211104000 +0000" stop="20261211123000 +0000">
-		<title>UEFA Europa League 2026/27: Crystal Palace vs Real Sociedad - MD5 Episode 82</title>
+		<title>UEFA Europa League 2026/27: Milan vs Sunderland - MD6 Episode 99</title>
 		<desc>UEFA Europa League 2026/27</desc>
 	</programme>
 	<programme channel="6110" start="20261211123000 +0000" stop="20261211133000 +0000">
@@ -14085,8 +14217,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>UEFA Champions League Magazine Show 2026/27</desc>
 	</programme>
 	<programme channel="6110" start="20261212010000 +0000" stop="20261212013000 +0000">
-		<title>MUTV Highlights 2026/27: Man United vs Brentford Episode 18</title>
-		<desc>MUTV Highlights 2026/27</desc>
+		<title>MUTV: Treble Twenty: Coventry vs Man Utd Episode 42</title>
+		<desc>MUTV: Treble Twenty</desc>
 	</programme>
 	<programme channel="6110" start="20261212013000 +0000" stop="20261212033000 +0000">
 		<title>MUTV 2026/27: Man United vs Coventry Episode 15</title>
@@ -31637,8 +31769,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Managing Middle East is CNBC's new flagship interview series that takes you inside the minds of the business leaders shaping one of the world's most dynamic regions. Fronted by CNBC's Dan Murphy, the series uncovers how the region's most influential leaders are navigating transformation, global expansion, capital markets, technology, energy transition, geopolitics and long-term growth.</desc>
 	</programme>
 	<programme channel="5173" start="20261213183000 +0000" stop="20261213190000 +0000">
-		<title>CNBC Originals</title>
-		<desc>CNBC Originals</desc>
+		<title>CNBC On Assignment</title>
+		<desc>CNBC goes on assignment at the biggest events around the world, bringing you interviews and insight from the most influential leaders in business, politics, activism and the arts.</desc>
 	</programme>
 	<programme channel="5173" start="20261213190000 +0000" stop="20261213200000 +0000">
 		<title>The Tonight Show Starring Jimmy Fallon</title>
@@ -31657,8 +31789,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>‘Executive Decisions' is a CNBC podcast offering a rare window into the minds of top decision-makers. Hosted by Steve Sedgwick, each episode explores the pivotal choices that shape the careers and legacies of business leaders and policymakers. Through candid conversations about risk, doubt and conviction, the series reminds us that even the most powerful face uncertainty and trade-offs.</desc>
 	</programme>
 	<programme channel="5173" start="20261213223000 +0000" stop="20261213230000 +0000">
-		<title>CNBC Originals</title>
-		<desc>CNBC Originals</desc>
+		<title>Leaders Playbook</title>
+		<desc>Through candid, in-depth interviews with America's top CEOs, CNBC's Senior Media &amp; Tech Correspondent Julia Boorstin explores the leadership philosophies, strategic decisions and personal decisions that have shaped today's most influential companies.</desc>
 	</programme>
 	<programme channel="5173" start="20261213230000 +0000" stop="20261213233000 +0000">
 		<title>Squawk Box Asia</title>
@@ -31689,16 +31821,16 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Managing Middle East is CNBC's new flagship interview series that takes you inside the minds of the business leaders shaping one of the world's most dynamic regions. Fronted by CNBC's Dan Murphy, the series uncovers how the region's most influential leaders are navigating transformation, global expansion, capital markets, technology, energy transition, geopolitics and long-term growth.</desc>
 	</programme>
 	<programme channel="5173" start="20261214023000 +0000" stop="20261214030000 +0000">
-		<title>CNBC Originals</title>
-		<desc>CNBC Originals</desc>
+		<title>CNBC On Assignment</title>
+		<desc>CNBC goes on assignment at the biggest events around the world, bringing you interviews and insight from the most influential leaders in business, politics, activism and the arts.</desc>
 	</programme>
 	<programme channel="5173" start="20261214030000 +0000" stop="20261214033000 +0000">
 		<title>Executive Decisions</title>
 		<desc>‘Executive Decisions' is a CNBC podcast offering a rare window into the minds of top decision-makers. Hosted by Steve Sedgwick, each episode explores the pivotal choices that shape the careers and legacies of business leaders and policymakers. Through candid conversations about risk, doubt and conviction, the series reminds us that even the most powerful face uncertainty and trade-offs.</desc>
 	</programme>
 	<programme channel="5173" start="20261214033000 +0000" stop="20261214040000 +0000">
-		<title>CNBC Originals</title>
-		<desc>CNBC Originals</desc>
+		<title>Leaders Playbook</title>
+		<desc>Through candid, in-depth interviews with America's top CEOs, CNBC's Senior Media &amp; Tech Correspondent Julia Boorstin explores the leadership philosophies, strategic decisions and personal decisions that have shaped today's most influential companies.</desc>
 	</programme>
 	<programme channel="5173" start="20261214040000 +0000" stop="20261214043000 +0000">
 		<title>Access Middle East</title>
@@ -31717,8 +31849,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Managing Middle East is CNBC's new flagship interview series that takes you inside the minds of the business leaders shaping one of the world's most dynamic regions. Fronted by CNBC's Dan Murphy, the series uncovers how the region's most influential leaders are navigating transformation, global expansion, capital markets, technology, energy transition, geopolitics and long-term growth.</desc>
 	</programme>
 	<programme channel="5173" start="20261214063000 +0000" stop="20261214070000 +0000">
-		<title>CNBC Originals</title>
-		<desc>CNBC Originals</desc>
+		<title>CNBC On Assignment</title>
+		<desc>CNBC goes on assignment at the biggest events around the world, bringing you interviews and insight from the most influential leaders in business, politics, activism and the arts.</desc>
 	</programme>
 	<programme channel="5173" start="20261214070000 +0000" stop="20261214073000 +0000">
 		<title>Squawk Box Europe</title>
@@ -36337,8 +36469,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261209220000 +0000" stop="20261209225600 +0000">
-		<title>Road of Sunshine: Young Zhuo Dancers</title>
-		<desc>Road of Sunshine: Young Zhuo Dancers</desc>
+		<title>The Road of Sunshine</title>
+		<desc>The Road of Sunshine</desc>
 	</programme>
 	<programme channel="5211" start="20261209225600 +0000" stop="20261209230000 +0000">
 		<title>Promos</title>
@@ -36353,8 +36485,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261209233000 +0000" stop="20261209235700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 1</title>
-		<desc>In Search of Ancient China Seeking the Yan State 1</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 1</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 1</desc>
 	</programme>
 	<programme channel="5211" start="20261209235700 +0000" stop="20261210000000 +0000">
 		<title>Promos</title>
@@ -36409,8 +36541,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210040000 +0000" stop="20261210045600 +0000">
-		<title>Road of Sunshine: Young Zhuo Dancers</title>
-		<desc>Road of Sunshine: Young Zhuo Dancers</desc>
+		<title>The Road of Sunshine</title>
+		<desc>The Road of Sunshine</desc>
 	</programme>
 	<programme channel="5211" start="20261210045600 +0000" stop="20261210050000 +0000">
 		<title>Promos</title>
@@ -36425,8 +36557,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210053000 +0000" stop="20261210055700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 1</title>
-		<desc>In Search of Ancient China Seeking the Yan State 1</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 1</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 1</desc>
 	</programme>
 	<programme channel="5211" start="20261210055700 +0000" stop="20261210060000 +0000">
 		<title>Promos</title>
@@ -36481,8 +36613,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210100000 +0000" stop="20261210105600 +0000">
-		<title>Road of Sunshine: Young Zhuo Dancers</title>
-		<desc>Road of Sunshine: Young Zhuo Dancers</desc>
+		<title>The Road of Sunshine</title>
+		<desc>The Road of Sunshine</desc>
 	</programme>
 	<programme channel="5211" start="20261210105600 +0000" stop="20261210110000 +0000">
 		<title>Promos</title>
@@ -36497,8 +36629,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210113000 +0000" stop="20261210115700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 1</title>
-		<desc>In Search of Ancient China Seeking the Yan State 1</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 1</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 1</desc>
 	</programme>
 	<programme channel="5211" start="20261210115700 +0000" stop="20261210120000 +0000">
 		<title>Promos</title>
@@ -36553,8 +36685,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210160000 +0000" stop="20261210165600 +0000">
-		<title>Road of Sunshine: Young Zhuo Dancers</title>
-		<desc>Road of Sunshine: Young Zhuo Dancers</desc>
+		<title>The Road of Sunshine</title>
+		<desc>The Road of Sunshine</desc>
 	</programme>
 	<programme channel="5211" start="20261210165600 +0000" stop="20261210170000 +0000">
 		<title>Promos</title>
@@ -36569,8 +36701,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210173000 +0000" stop="20261210175700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 1</title>
-		<desc>In Search of Ancient China Seeking the Yan State 1</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 1</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 1</desc>
 	</programme>
 	<programme channel="5211" start="20261210175700 +0000" stop="20261210180000 +0000">
 		<title>Promos</title>
@@ -36641,8 +36773,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261210233000 +0000" stop="20261210235700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 2</title>
-		<desc>In Search of Ancient China Seeking the Yan State 2</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 2</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 2</desc>
 	</programme>
 	<programme channel="5211" start="20261210235700 +0000" stop="20261211000000 +0000">
 		<title>Promos</title>
@@ -36665,8 +36797,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211013000 +0000" stop="20261211015700 +0000">
-		<title>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</title>
-		<desc>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261211015700 +0000" stop="20261211020000 +0000">
 		<title>Promos</title>
@@ -36713,8 +36845,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211053000 +0000" stop="20261211055700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 2</title>
-		<desc>In Search of Ancient China Seeking the Yan State 2</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 2</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 2</desc>
 	</programme>
 	<programme channel="5211" start="20261211055700 +0000" stop="20261211060000 +0000">
 		<title>Promos</title>
@@ -36737,8 +36869,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211073000 +0000" stop="20261211075700 +0000">
-		<title>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</title>
-		<desc>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261211075700 +0000" stop="20261211080000 +0000">
 		<title>Promos</title>
@@ -36785,8 +36917,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211113000 +0000" stop="20261211115700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 2</title>
-		<desc>In Search of Ancient China Seeking the Yan State 2</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 2</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 2</desc>
 	</programme>
 	<programme channel="5211" start="20261211115700 +0000" stop="20261211120000 +0000">
 		<title>Promos</title>
@@ -36809,8 +36941,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211133000 +0000" stop="20261211135700 +0000">
-		<title>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</title>
-		<desc>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261211135700 +0000" stop="20261211140000 +0000">
 		<title>Promos</title>
@@ -36857,8 +36989,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211173000 +0000" stop="20261211175700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 2</title>
-		<desc>In Search of Ancient China Seeking the Yan State 2</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 2</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 2</desc>
 	</programme>
 	<programme channel="5211" start="20261211175700 +0000" stop="20261211180000 +0000">
 		<title>Promos</title>
@@ -36881,8 +37013,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211193000 +0000" stop="20261211195700 +0000">
-		<title>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</title>
-		<desc>A Better Life by Subtraction 5 / Her Story 8 / World Heritage Site in China Season III 8</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261211195700 +0000" stop="20261211200000 +0000">
 		<title>Promos</title>
@@ -36929,8 +37061,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261211233000 +0000" stop="20261211235700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 3</title>
-		<desc>In Search of Ancient China Seeking the Yan State 3</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 3</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 3</desc>
 	</programme>
 	<programme channel="5211" start="20261211235700 +0000" stop="20261212000000 +0000">
 		<title>Promos</title>
@@ -36953,8 +37085,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212013000 +0000" stop="20261212015700 +0000">
-		<title>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season ...</title>
-		<desc>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season III 9</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261212015700 +0000" stop="20261212020000 +0000">
 		<title>Promos</title>
@@ -37001,8 +37133,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212053000 +0000" stop="20261212055700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 3</title>
-		<desc>In Search of Ancient China Seeking the Yan State 3</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 3</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 3</desc>
 	</programme>
 	<programme channel="5211" start="20261212055700 +0000" stop="20261212060000 +0000">
 		<title>Promos</title>
@@ -37025,8 +37157,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212073000 +0000" stop="20261212075700 +0000">
-		<title>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season ...</title>
-		<desc>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season III 9</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261212075700 +0000" stop="20261212080000 +0000">
 		<title>Promos</title>
@@ -37073,8 +37205,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212113000 +0000" stop="20261212115700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 3</title>
-		<desc>In Search of Ancient China Seeking the Yan State 3</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 3</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 3</desc>
 	</programme>
 	<programme channel="5211" start="20261212115700 +0000" stop="20261212120000 +0000">
 		<title>Promos</title>
@@ -37097,8 +37229,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212133000 +0000" stop="20261212135700 +0000">
-		<title>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season ...</title>
-		<desc>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season III 9</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261212135700 +0000" stop="20261212140000 +0000">
 		<title>Promos</title>
@@ -37145,8 +37277,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212173000 +0000" stop="20261212175700 +0000">
-		<title>In Search of Ancient China Seeking the Yan State 3</title>
-		<desc>In Search of Ancient China Seeking the Yan State 3</desc>
+		<title>In Search of Ancient China: Seeking the Yan State 3</title>
+		<desc>In Search of Ancient China: Seeking the Yan State 3</desc>
 	</programme>
 	<programme channel="5211" start="20261212175700 +0000" stop="20261212180000 +0000">
 		<title>Promos</title>
@@ -37169,8 +37301,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261212193000 +0000" stop="20261212195700 +0000">
-		<title>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season ...</title>
-		<desc>A Better Life by Subtraction 6 / Learning from the East, Sharing with the West — From Qingdao to the World 1 / World Heritage Site in China Season III 9</desc>
+		<title>Pixel Collage</title>
+		<desc>Pixel Collage</desc>
 	</programme>
 	<programme channel="5211" start="20261212195700 +0000" stop="20261212200000 +0000">
 		<title>Promos</title>
@@ -37401,8 +37533,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261213230000 +0000" stop="20261213232700 +0000">
-		<title>Ancient Shores: Ningbo and the Rise of Maritime China 1</title>
-		<desc>Ancient Shores: Ningbo and the Rise of Maritime China 1</desc>
+		<title>Me and My Brain 1</title>
+		<desc>Me and My Brain 1</desc>
 	</programme>
 	<programme channel="5211" start="20261213232700 +0000" stop="20261213233000 +0000">
 		<title>Promos</title>
@@ -37473,8 +37605,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261214050000 +0000" stop="20261214052700 +0000">
-		<title>Ancient Shores: Ningbo and the Rise of Maritime China 1</title>
-		<desc>Ancient Shores: Ningbo and the Rise of Maritime China 1</desc>
+		<title>Me and My Brain 1</title>
+		<desc>Me and My Brain 1</desc>
 	</programme>
 	<programme channel="5211" start="20261214052700 +0000" stop="20261214053000 +0000">
 		<title>Promos</title>
@@ -37545,8 +37677,8 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Promos</desc>
 	</programme>
 	<programme channel="5211" start="20261214110000 +0000" stop="20261214112700 +0000">
-		<title>Ancient Shores: Ningbo and the Rise of Maritime China 1</title>
-		<desc>Ancient Shores: Ningbo and the Rise of Maritime China 1</desc>
+		<title>Me and My Brain 1</title>
+		<desc>Me and My Brain 1</desc>
 	</programme>
 	<programme channel="5211" start="20261214112700 +0000" stop="20261214113000 +0000">
 		<title>Promos</title>
@@ -63557,38 +63689,38 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>A clerk with no future finds his world tossed upside down after he joins a secret group of assassins when he discovers he has special powers.</desc>
 	</programme>
 	<programme channel="6420" start="20261207171500 +0000" stop="20261207191500 +0000">
-		<title>NOT WITHOUT HOPE</title>
-		<desc>Four best friends went for a fishing trip. While attempting to free a trapped anchor, their boat capsizes, throwing them into the freezing water.</desc>
+		<title>THE BRIDE!</title>
+		<desc>THE BRIDE!</desc>
 	</programme>
 	<programme channel="6420" start="20261207191500 +0000" stop="20261207214000 +0000">
 		<title>HARRY POTTER AND THE PRISONER OF AZKABAN</title>
 		<desc>Harry, Ron and Hermione return as teenagers for a third term at Hogwarts School of Witchcraft and Wizardry and must face a dangerous convict.</desc>
 	</programme>
-	<programme channel="6420" start="20261207214000 +0000" stop="20261208001500 +0000">
-		<title>HARRY POTTER AND THE GOBLET OF FIRE</title>
-		<desc>A competition will be held between three schools of wizardry. The Goblet of Fire makes its final selection for the competition - Harry Potter.</desc>
+	<programme channel="6420" start="20261207214000 +0000" stop="20261207231000 +0000">
+		<title>TAD, THE LOST EXPLORER, AND THE SECRET OF KING MIDAS</title>
+		<desc>Tad travels to Las Vegas to see his friend Sara's latest discovery – a papyrus who turns everything he touches into gold.</desc>
 	</programme>
-	<programme channel="6420" start="20261208001500 +0000" stop="20261208020000 +0000">
-		<title>FIVE NIGHTS AT FREDDY'S 2</title>
-		<desc>After shattering the box office with a global gross of $292M and becoming Blumhouse's highest-grossing film ever, Freddy Fazbear's Pizzeria is reopening its doors. Director Emma Tammi returns to helm the eagerly anticipated sequel, promising a chilling new chapter with a bone-chilling warning: Anyone can survive five nights, this time, there will be no second chances…</desc>
-	</programme>
-	<programme channel="6420" start="20261208020000 +0000" stop="20261208030000 +0000">
-		<title>C.B. STRIKE S4</title>
-		<desc>Edie Ledwell, co-creator of the cult TV cartoon The Ink Black Heart, asks Robin to uncover the identity of her online harasser, 'Anomie.'</desc>
-	</programme>
-	<programme channel="6420" start="20261208030000 +0000" stop="20261208040000 +0000">
-		<title>C.B. STRIKE S4 Episode 2</title>
-		<desc>As Robin goes undercover, Barclay finds himself at risk, and Strike is pulled into Charlotte's messy divorce.</desc>
-	</programme>
-	<programme channel="6420" start="20261208040000 +0000" stop="20261208054500 +0000">
+	<programme channel="6420" start="20261207231000 +0000" stop="20261208010000 +0000">
 		<title>WANTED</title>
 		<desc>A clerk with no future finds his world tossed upside down after he joins a secret group of assassins when he discovers he has special powers.</desc>
 	</programme>
-	<programme channel="6420" start="20261208054500 +0000" stop="20261208075000 +0000">
+	<programme channel="6420" start="20261208010000 +0000" stop="20261208020000 +0000">
+		<title>C.B. STRIKE S5</title>
+		<desc>A weathered war veteran turned London private eye turns his keen instinct on a trio of complex cases that have baffled the police.</desc>
+	</programme>
+	<programme channel="6420" start="20261208020000 +0000" stop="20261208030000 +0000">
+		<title>C.B. STRIKE S5 Episode 2</title>
+		<desc>A weathered war veteran turned London private eye turns his keen instinct on a trio of complex cases that have baffled the police.</desc>
+	</programme>
+	<programme channel="6420" start="20261208030000 +0000" stop="20261208054000 +0000">
+		<title>HARRY POTTER AND THE GOBLET OF FIRE</title>
+		<desc>A competition will be held between three schools of wizardry. The Goblet of Fire makes its final selection for the competition - Harry Potter.</desc>
+	</programme>
+	<programme channel="6420" start="20261208054000 +0000" stop="20261208074500 +0000">
 		<title>HOW TO TRAIN YOUR DRAGON</title>
 		<desc>The beloved animated franchise about the remarkable friendship between a young Viking boy named Hiccup and Toothless.</desc>
 	</programme>
-	<programme channel="6420" start="20261208075000 +0000" stop="20261208101000 +0000">
+	<programme channel="6420" start="20261208074500 +0000" stop="20261208101000 +0000">
 		<title>TRANSFORMERS</title>
 		<desc>Two intergalactic races of robots crash land on Earth, with the future of humankind hanging in balance as they battle for the ultimate power source.</desc>
 	</programme>
@@ -63601,12 +63733,12 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<desc>Megatron is back seeking revenge and with more Decepticon reinforcements on the way, the Autobots may have more to deal with than meets the eye.</desc>
 	</programme>
 	<programme channel="6420" start="20261208140000 +0000" stop="20261208150000 +0000">
-		<title>C.B. STRIKE S4</title>
-		<desc>Edie Ledwell, co-creator of the cult TV cartoon The Ink Black Heart, asks Robin to uncover the identity of her online harasser, 'Anomie.'</desc>
+		<title>C.B. STRIKE S5</title>
+		<desc>A weathered war veteran turned London private eye turns his keen instinct on a trio of complex cases that have baffled the police.</desc>
 	</programme>
 	<programme channel="6420" start="20261208150000 +0000" stop="20261208160000 +0000">
-		<title>C.B. STRIKE S4 Episode 2</title>
-		<desc>As Robin goes undercover, Barclay finds himself at risk, and Strike is pulled into Charlotte's messy divorce.</desc>
+		<title>C.B. STRIKE S5 Episode 2</title>
+		<desc>A weathered war veteran turned London private eye turns his keen instinct on a trio of complex cases that have baffled the police.</desc>
 	</programme>
 	<programme channel="6420" start="20261208160000 +0000" stop="20261208181000 +0000">
 		<title>SUPERMAN</title>
@@ -63620,31 +63752,31 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>DESPICABLE ME</title>
 		<desc>A villain's plans to steal the moon are foiled when he encounters the immense will of three little orphaned girls who look at him as a potential Dad.</desc>
 	</programme>
-	<programme channel="6420" start="20261208203500 +0000" stop="20261208225000 +0000">
+	<programme channel="6420" start="20261208203500 +0000" stop="20261208224500 +0000">
 		<title>THE CONJURING: LAST RITES</title>
 		<desc>Experience the case that strikes at the core of Ed and Lorraine's mission and attacks the very heart of the Warren family... their daughter, Judy.</desc>
 	</programme>
-	<programme channel="6420" start="20261208225000 +0000" stop="20261208231500 +0000">
+	<programme channel="6420" start="20261208224500 +0000" stop="20261208231500 +0000">
 		<title>HOLLYWOOD ON SET S1 Episode 1198</title>
 		<desc>Each week Hollywood On Set goes behind-the-scenes on three major movies in production, featuring action footage and interviews with filmmakers.</desc>
 	</programme>
-	<programme channel="6420" start="20261208231500 +0000" stop="20261209013000 +0000">
+	<programme channel="6420" start="20261208231500 +0000" stop="20261209013500 +0000">
 		<title>WICKED: FOR GOOD</title>
 		<desc>In the epic conclusion to the story of the witches of Oz, Elphaba and Glinda must reunite if they are to change themselves—and all of Oz—for good.</desc>
 	</programme>
-	<programme channel="6420" start="20261209013000 +0000" stop="20261209032500 +0000">
+	<programme channel="6420" start="20261209013500 +0000" stop="20261209033000 +0000">
 		<title>REMINDERS OF HIM</title>
 		<desc>REMINDERS OF HIM</desc>
 	</programme>
-	<programme channel="6420" start="20261209032500 +0000" stop="20261209050000 +0000">
+	<programme channel="6420" start="20261209033000 +0000" stop="20261209050500 +0000">
 		<title>DESPICABLE ME</title>
 		<desc>A villain's plans to steal the moon are foiled when he encounters the immense will of three little orphaned girls who look at him as a potential Dad.</desc>
 	</programme>
-	<programme channel="6420" start="20261209050000 +0000" stop="20261209071000 +0000">
+	<programme channel="6420" start="20261209050500 +0000" stop="20261209071500 +0000">
 		<title>SUPERMAN</title>
 		<desc>A Superman who's driven by compassion and an inherent belief in the goodness of humankind.</desc>
 	</programme>
-	<programme channel="6420" start="20261209071000 +0000" stop="20261209094000 +0000">
+	<programme channel="6420" start="20261209071500 +0000" stop="20261209094000 +0000">
 		<title>TRANSFORMERS: REVENGE OF THE FALLEN</title>
 		<desc>Megatron is back seeking revenge and with more Decepticon reinforcements on the way, the Autobots may have more to deal with than meets the eye.</desc>
 	</programme>
@@ -63660,23 +63792,23 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>THE PITT S1 Episode 9</title>
 		<desc>THE PITT S1</desc>
 	</programme>
-	<programme channel="6420" start="20261209144500 +0000" stop="20261209170000 +0000">
+	<programme channel="6420" start="20261209144500 +0000" stop="20261209165500 +0000">
 		<title>THE CONJURING: LAST RITES</title>
 		<desc>Experience the case that strikes at the core of Ed and Lorraine's mission and attacks the very heart of the Warren family... their daughter, Judy.</desc>
 	</programme>
-	<programme channel="6420" start="20261209170000 +0000" stop="20261209180000 +0000">
+	<programme channel="6420" start="20261209165500 +0000" stop="20261209175500 +0000">
 		<title>THE GILDED AGE S4 Episode 6</title>
 		<desc>Young Marian Brook moves from rural Pennsylvania into the New York City home of her old money aunts and gets enmeshed in a Gilded Age social war with their rich neighbours.</desc>
 	</programme>
-	<programme channel="6420" start="20261209180000 +0000" stop="20261209193000 +0000">
+	<programme channel="6420" start="20261209175500 +0000" stop="20261209192500 +0000">
 		<title>TRUST</title>
 		<desc>After a scandal, a Hollywood starlet retreats to a remote cabin – but betrayal by the man she trusted sparks a brutal game of survival.</desc>
 	</programme>
-	<programme channel="6420" start="20261209193000 +0000" stop="20261209211000 +0000">
+	<programme channel="6420" start="20261209192500 +0000" stop="20261209210500 +0000">
 		<title>THE PHOENICIAN SCHEME</title>
 		<desc>This dark comedy follows a father and daughter as they try and run their family business amongst a sea of morally grey choices.</desc>
 	</programme>
-	<programme channel="6420" start="20261209211000 +0000" stop="20261209225000 +0000">
+	<programme channel="6420" start="20261209210500 +0000" stop="20261209225000 +0000">
 		<title>GHOST TOWN</title>
 		<desc>Bertram Pincus dies for seven minutes and when he wakes up, has the ability to see ghosts. Stars Ricky Gervais and Greg Kinnear.</desc>
 	</programme>
@@ -63688,27 +63820,27 @@ Chinese Restaurants, acclaimed as the pinnacle of Chinese cuisine, are considere
 		<title>PRESSURE</title>
 		<desc>With 72 hours to D-Day, General Eisenhower and James Stagg face an impossible choice: launch the largest-ever seaborne invasion or risk losing WWII.</desc>
 	</programme>
-	<programme channel="6420" start="20261210023000 +0000" stop="20261210040500 +0000">
+	<programme channel="6420" start="20261210023000 +0000" stop="20261210041000 +0000">
 		<title>RISE OF THE GUARDIANS</title>
 		<desc>Santa Claus, Easter Bunny, Tooth Fairy, Jack Frost and Sandman join forces to protect children's imagination from the evil Pitch!</desc>
 	</programme>
-	<programme channel="6420" start="20261210040500 +0000" stop="20261210043000 +0000">
+	<programme channel="6420" start="20261210041000 +0000" stop="20261210044000 +0000">
 		<title>HOLLYWOOD ON SET S1 Episode 1198</title>
 		<desc>Each week Hollywood On Set goes behind-the-scenes on three major movies in production, featuring action footage and interviews with filmmakers.</desc>
 	</programme>
-	<programme channel="6420" start="20261210043000 +0000" stop="20261210060000 +0000">
+	<programme channel="6420" start="20261210044000 +0000" stop="20261210061000 +0000">
 		<title>WARDRIVER</title>
 		<desc>WARDRIVER</desc>
 	</programme>
-	<programme channel="6420" start="20261210060000 +0000" stop="20261210083000 +0000">
+	<programme channel="6420" start="20261210061000 +0000" stop="20261210084000 +0000">
 		<title>TRANSFORMERS: DARK OF THE MOON</title>
 		<desc>The Autobots race against the Decepticons to reach the Cybertronian spacecraft, which could turn the tide in their final battle.</desc>
 	</programme>
-	<programme channel="6420" start="20261210083000 +0000" stop="20261210101500 +0000">
+	<programme channel="6420" start="20261210084000 +0000" stop="20261210102000 +0000">
 		<title>GHOST TOWN</title>
 		<desc>Bertram Pincus dies for seven minutes and when he wakes up, has the ability to see ghosts. Stars Ricky Gervais and Greg Kinnear.</desc>
 	</programme>
-	<programme channel="6420" start="20261210101500 +0000" stop="20261210130000 +0000">
+	<programme channel="6420" start="20261210102000 +0000" stop="20261210130000 +0000">
 		<title>TRANSFORMERS: AGE OF EXTINCTION</title>
 		<desc>Just as the city rebuilds from the ruins, the Autobots are swept up in yet another war of good and evil, ultimately leading to a climactic battle across the world.</desc>
 	</programme>
@@ -68944,7 +69076,7 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<desc>《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。「今日突发」环节为大家追踪即日热门新闻；专题环节，深入探讨大众关心的时事、社会及民生问题，并访问相关的专家。</desc>
 	</programme>
 	<programme channel="5511" start="20261207230000 +0000" stop="20261208000000 +0000">
-		<title>香港早晨 及 世界观 / Good Morning Hong Kong and Global View Episode 579</title>
+		<title>香港早晨 及 世界观 / Good Morning Hong Kong and Global View Episode 580</title>
 		<desc>报导香港、两岸及国际重要新闻。</desc>
 	</programme>
 	<programme channel="5511" start="20261208000000 +0000" stop="20261208010000 +0000">
@@ -69687,13 +69819,9 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>J Music / J Music 2026 Episode 42</title>
 		<desc>《J Music》致力打造高质音乐平台，一众歌手有展示音乐实力的机会之余，也可让乐迷更深入了解歌手的音乐故事。节目邀请「人气」歌手担任嘉宾，由嘉宾亲自挑选其喜欢的新旧作品，并即场演唱，分享喜爱曲目。而一些乐坛新面孔亦会亮相，透过互动交流，展现音乐潜力。此外，每集紧贴「劲歌金榜」最新形势，送上歌曲MV外，还会带来不同歌手、创作人或制作人的访问，跟观众畅谈作品，以至音乐业界的人和事。</desc>
 	</programme>
-	<programme channel="5511" start="20261212080000 +0000" stop="20261212100000 +0000">
+	<programme channel="5511" start="20261212080000 +0000" stop="20261212103000 +0000">
 		<title>钟无艳 / Wu Yen</title>
 		<desc>齐宣王误闯夜叉山，邂逅美丽寨主钟无艳，欲娶为皇后。可男可女的狐狸精看上无艳，对她许下魔咒，还化作美人夏迎春勾引齐宣王，引发错综复杂的三角关系......</desc>
-	</programme>
-	<programme channel="5511" start="20261212100000 +0000" stop="20261212103000 +0000">
-		<title>港生活．港享受 / Dolce Vita 2022 Episode 41</title>
-		<desc>香港人生活多姿多采，《港生活．港享受》既呈献高贵典雅的品味生活，也会带来贴地亲民的优质享受。节目结合多元化主题，每集探索不同范畴，并请来各行各业的精英分享成功之道。</desc>
 	</programme>
 	<programme channel="5511" start="20261212103000 +0000" stop="20261212110000 +0000">
 		<title>六点半新闻报导 / News At 18:30</title>
@@ -69707,13 +69835,9 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>东张西望 / Scoop 2026 Episode 345</title>
 		<desc>《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。「今日突发」环节为大家追踪即日热门新闻；专题环节，深入探讨大众关心的时事、社会及民生问题，并访问相关的专家。</desc>
 	</programme>
-	<programme channel="5511" start="20261212120000 +0000" stop="20261212123000 +0000">
+	<programme channel="5511" start="20261212120000 +0000" stop="20261212130000 +0000">
 		<title>香港系列之细间始终你好 / Hong Kong: Never Too Small Episode 15</title>
 		<desc>在时代浪潮的冲刷下，描绘着城市缩影的本地小店越来越少，它们却是建构城市的重要部份，也是无可取替的香港精神。有见及此，「贴地」主持人阮兆祥引领观众一店一探秘，到访衣、食、住、行四大民生领域的老字号、新派小店，带出店铺的经营历史、守业辛酸，娓娓道来几代人背后的故事，以有形小店留下无形回忆，呈现「细间」始终美好！</desc>
-	</programme>
-	<programme channel="5511" start="20261212123000 +0000" stop="20261212130000 +0000">
-		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 6</title>
-		<desc>《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
 	</programme>
 	<programme channel="5511" start="20261212130000 +0000" stop="20261212133000 +0000">
 		<title>「雄」才论香港 / The Elites Talk Episode 2</title>
@@ -69750,21 +69874,21 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 
 陈洁灵、姚焯菲合唱全新版本&lt;星夜星尘&gt;；王梓轩、郑融亦会带来耳目一新的「天王」情歌。</desc>
 	</programme>
-	<programme channel="5511" start="20261212173000 +0000" stop="20261212180000 +0000">
+	<programme channel="5511" start="20261212173000 +0000" stop="20261212182500 +0000">
 		<title>香港系列之细间始终你好 / Hong Kong: Never Too Small Episode 15</title>
 		<desc>在时代浪潮的冲刷下，描绘着城市缩影的本地小店越来越少，它们却是建构城市的重要部份，也是无可取替的香港精神。有见及此，「贴地」主持人阮兆祥引领观众一店一探秘，到访衣、食、住、行四大民生领域的老字号、新派小店，带出店铺的经营历史、守业辛酸，娓娓道来几代人背后的故事，以有形小店留下无形回忆，呈现「细间」始终美好！</desc>
 	</programme>
-	<programme channel="5511" start="20261212180000 +0000" stop="20261212190000 +0000">
+	<programme channel="5511" start="20261212182500 +0000" stop="20261212190500 +0000">
 		<title>J Music / J Music 2026 Episode 43</title>
 		<desc>《J Music》致力打造高质音乐平台，一众歌手有展示音乐实力的机会之余，也可让乐迷更深入了解歌手的音乐故事。节目邀请「人气」歌手担任嘉宾，由嘉宾亲自挑选其喜欢的新旧作品，并即场演唱，分享喜爱曲目。而一些乐坛新面孔亦会亮相，透过互动交流，展现音乐潜力。此外，每集紧贴「劲歌金榜」最新形势，送上歌曲MV外，还会带来不同歌手、创作人或制作人的访问，跟观众畅谈作品，以至音乐业界的人和事。</desc>
 	</programme>
-	<programme channel="5511" start="20261212190000 +0000" stop="20261212193000 +0000">
+	<programme channel="5511" start="20261212190500 +0000" stop="20261212193000 +0000">
 		<title>东张西望 / Scoop 2026 Episode 345</title>
 		<desc>《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。「今日突发」环节为大家追踪即日热门新闻；专题环节，深入探讨大众关心的时事、社会及民生问题，并访问相关的专家。</desc>
 	</programme>
 	<programme channel="5511" start="20261212193000 +0000" stop="20261212200000 +0000">
-		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 6</title>
-		<desc>《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
+		<title>「雄」才论香港 / The Elites Talk Episode 2</title>
+		<desc>在一连四集的访谈节目《「雄」才论香港》中，长实集团执行董事赵国雄请来多位政策制定者和行业精英，分析香港在吸引家族办公室投资和培育国际人才两大范畴的优势。赵国雄与嘉宾分析香港凭借投资市场的多元化产品组合、税务简便、以及「一国两制」等有利条件，吸引了大量家族办公室落户。至于培育国际人才方面，赵国雄与嘉宾探讨香港国际化多元的优势，对拓阔孩子视野的好处，加上北都大学城概念，定必令香港成为国际教育枢纽。</desc>
 	</programme>
 	<programme channel="5511" start="20261212200000 +0000" stop="20261212210000 +0000">
 		<title>直播灵接触 / You Are Not Alone Again Episode 25</title>
@@ -69832,17 +69956,13 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>新闻透视 / News Magazine 2026 Episode 49</title>
 		<desc>《新闻透视》，每周专题报导多段香港以至国际的瞩目新闻，聚焦港人最关心的民生话题，并邀请各界人士、学者、专家，一同深入探讨个中来龙去脉。</desc>
 	</programme>
-	<programme channel="5511" start="20261213063000 +0000" stop="20261213070000 +0000">
+	<programme channel="5511" start="20261213063000 +0000" stop="20261213073000 +0000">
 		<title>香港系列之细间始终你好 / Hong Kong: Never Too Small Episode 15</title>
 		<desc>在时代浪潮的冲刷下，描绘着城市缩影的本地小店越来越少，它们却是建构城市的重要部份，也是无可取替的香港精神。有见及此，「贴地」主持人阮兆祥引领观众一店一探秘，到访衣、食、住、行四大民生领域的老字号、新派小店，带出店铺的经营历史、守业辛酸，娓娓道来几代人背后的故事，以有形小店留下无形回忆，呈现「细间」始终美好！</desc>
 	</programme>
-	<programme channel="5511" start="20261213070000 +0000" stop="20261213073000 +0000">
+	<programme channel="5511" start="20261213073000 +0000" stop="20261213080000 +0000">
 		<title>「雄」才论香港 / The Elites Talk Episode 2</title>
 		<desc>在一连四集的访谈节目《「雄」才论香港》中，长实集团执行董事赵国雄请来多位政策制定者和行业精英，分析香港在吸引家族办公室投资和培育国际人才两大范畴的优势。赵国雄与嘉宾分析香港凭借投资市场的多元化产品组合、税务简便、以及「一国两制」等有利条件，吸引了大量家族办公室落户。至于培育国际人才方面，赵国雄与嘉宾探讨香港国际化多元的优势，对拓阔孩子视野的好处，加上北都大学城概念，定必令香港成为国际教育枢纽。</desc>
-	</programme>
-	<programme channel="5511" start="20261213073000 +0000" stop="20261213080000 +0000">
-		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 6</title>
-		<desc>《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
 	</programme>
 	<programme channel="5511" start="20261213080000 +0000" stop="20261213090000 +0000">
 		<title>J Music / J Music 2026 Episode 43</title>
@@ -69960,7 +70080,7 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 节目特设表演小舞台，让小朋友展示才艺；齐集创意工作室，DIY小手工。小教「煮」环节，家长和子女共享亲子烹饪乐趣。</desc>
 	</programme>
 	<programme channel="5511" start="20261214020000 +0000" stop="20261214023000 +0000">
-		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 6</title>
+		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 5</title>
 		<desc>《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
 	</programme>
 	<programme channel="5511" start="20261214023000 +0000" stop="20261214030000 +0000">
@@ -69998,7 +70118,7 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<desc>第十七集：凯文得知阿五是小陆的朋友，便和对方渐渐熟悉起来。脑子愈发不清醒的余颂凡欲凭借记忆碎片找到毕文浩团伙的犯罪证据。小陆杀人的新闻沸沸扬扬，他曾经和阿五撬锁入室的监控画面曝光，担心阿五受到牵连，赵屹杰来到余家强行带走了阿五，甚至和余颂凡大吵一架想把他送进养老院。彻底失去希望的余颂凡决定破釜沉舟，他要把一切真相都告诉丁宁，与她联手，彻底扳倒赵屹杰和毕先生。二人彼此心怀芥蒂许久，此时终于敞开心扉。</desc>
 	</programme>
 	<programme channel="5511" start="20261214073000 +0000" stop="20261214080000 +0000">
-		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 6</title>
+		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 5</title>
 		<desc>《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
 	</programme>
 	<programme channel="5511" start="20261214080000 +0000" stop="20261214083000 +0000">
@@ -70045,7 +70165,7 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<desc>第十八集：丁宁和余颂凡告诉对方彼此心底的秘密。原来当年那位小男孩的死并非缘于其父，而是另有原因。余颂凡也坦白了自己儿子的往事，坦言杨阿五是自己的亲孙子。二人达成共识，一定要齐心协力走到最后。他们前往肚脐宋找到的监控所在地取证，不料遇上打手，争夺过程中受伤。余颂凡记忆被唤醒，除夕夜当晚，自己曾在案发现场带走过一个行车记录仪，那是目前仅存的证据。</desc>
 	</programme>
 	<programme channel="5511" start="20261214143000 +0000" stop="20261214150000 +0000">
-		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 7</title>
+		<title>夫妻肺片2 / Lose the Battle, Win the War (Sr2) Episode 6</title>
 		<desc>《夫妻肺片》挟首季热度，强势回归！第2季由单立文、胡蓓蔚、赖慰玲、胡诺言四位婚姻老将坐镇，联同星级嘉宾召开「夫妻求生训练营」，探讨浪漫爱情背后的漫长求生战！新一季将更深入谈论婚姻中的各种现实课题，拆解香港离婚率上升、「长老」同住攻防战、同居不婚、外佣危机、婚姻保鲜诀等。节目特设「全男全女私密Talk」大爆秘密，也让男女正面交锋，再邀请专家即场「拆弹」，助天下夫妇从「激心」变「交心」，成功走到金婚！</desc>
 	</programme>
 	<programme channel="5511" start="20261214150000 +0000" stop="20261214151500 +0000">
@@ -93824,35 +93944,35 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>Boy Friend</title>
 		<desc>Priya and Shiva fall deeply in love, but their relationship faces opposition from Priya's mother, creating obstacles that test their commitment and determination.</desc>
 	</programme>
-	<programme channel="5639" start="20261209013000 +0000" stop="20261209043000 +0000">
+	<programme channel="5639" start="20261209013000 +0000" stop="20261209044000 +0000">
 		<title>Junior Mandreke</title>
 		<desc>A bust suspected to be possessed by evil spirits and its owner's attempt to rid himself of it and of its ill effects results in a hilarious series.</desc>
 	</programme>
-	<programme channel="5639" start="20261209043000 +0000" stop="20261209073000 +0000">
+	<programme channel="5639" start="20261209044000 +0000" stop="20261209074000 +0000">
 		<title>Thoovanathumbikal</title>
 		<desc>Jayakrishnan has an encounter with Clara taking him on a different journey. Release Year: 1987 Director: P. Padmarajan</desc>
 	</programme>
-	<programme channel="5639" start="20261209073000 +0000" stop="20261209103000 +0000">
+	<programme channel="5639" start="20261209074000 +0000" stop="20261209103000 +0000">
 		<title>Swathanthryam ardharathriyil</title>
 		<desc>After Jacob gets imprisoned for the alleged murder of a police officer he decides to befriend his fellow inmates and makes plans with them to break out. Release Year: 2018 Director: Tinu Pappachan</desc>
 	</programme>
 	<programme channel="5639" start="20261209103000 +0000" stop="20261209133000 +0000">
 		<title>Baak</title>
-		<desc>A man uncovers chaos and terror while searching for the truth behind his sister's suspicious death.</desc>
+		<desc>While investigating his sister's mysterious death, a grieving brother uncovers a chilling web of dark secrets, paranormal terror, and danger.</desc>
 	</programme>
-	<programme channel="5639" start="20261209133000 +0000" stop="20261209163000 +0000">
+	<programme channel="5639" start="20261209133000 +0000" stop="20261209164500 +0000">
 		<title>God Father</title>
 		<desc>Anjooran despises women, so his sons remain unmarried. Everything changes when his youngest, Ramabhadran, falls in love with Malu-whose grandmother is the family's greatest enemy. Release Year: 1991 Director: Siddique-Lal Awards: 1992 WinnerKerala State Film Award- Best Film with Popular Appeal and Aesthetic Value, 1992 WinnerKerala State Film Award- Second Best ActreSS- K.P.A.C. Lalitha</desc>
 	</programme>
-	<programme channel="5639" start="20261209163000 +0000" stop="20261209193000 +0000">
+	<programme channel="5639" start="20261209164500 +0000" stop="20261209193000 +0000">
 		<title>Ranam</title>
 		<desc>The life of a mechanic turn as he is compelled to participate in the drug trade. Release Year: 2018 Director: Nirmal Sahadev</desc>
 	</programme>
-	<programme channel="5639" start="20261209193000 +0000" stop="20261209213000 +0000">
+	<programme channel="5639" start="20261209193000 +0000" stop="20261209214500 +0000">
 		<title>Iruvattam Manavatty</title>
 		<desc>Gautham, a veterinerian, falls in love with Bhumika who, fearing her father, does not reciprocate his feelings.</desc>
 	</programme>
-	<programme channel="5639" start="20261209213000 +0000" stop="20261209233000 +0000">
+	<programme channel="5639" start="20261209214500 +0000" stop="20261209233000 +0000">
 		<title>Thaskara Lahala</title>
 		<desc>Manikantan, Ayyappan, Govindankutty and Maimuni decide to help a girl get married and stage a play to raise money. Release Year: 2010 Director: Ramesh Das</desc>
 	</programme>
@@ -93985,8 +94105,8 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<desc>Rich people were afraid of Kayamkulam Kochunni while for the poor he was Robin Hood. Release Year: 2018 Director: RoSShan Andrrews</desc>
 	</programme>
 	<programme channel="5639" start="20261213133000 +0000" stop="20261213163000 +0000">
-		<title>Kireedam</title>
-		<desc>Sethu dreams of becoming a police officer to fulfil his father's wish. But his life takes a drastic turn after he steps in to stop a criminal during a fight to save his father. Release Year: 1989 Director: Sibi Malayil Awards: National Film Award - Special Jury Award1990</desc>
+		<title>Manichithrathazhu</title>
+		<desc>Nakulan and his family move into a haunted house. Strange events begin, and he calls his psychiatrist friend for help, hoping for safety and answers before darkness. Release Year: 1993 Awards: 1994 Winner Golden Lotus AwardBest Popular Film Providing Wholesome Entertainment, 1994 Winner Kerala State Film AwardBest Film with Popular Appeal and Aesthetic Value</desc>
 	</programme>
 	<programme channel="5639" start="20261213163000 +0000" stop="20261213193000 +0000">
 		<title>Visudhan</title>
@@ -94000,25 +94120,25 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>Honey Bee</title>
 		<desc>Sebastian falls deeply in love with Angel and takes a bold step to elope with her, setting off a chain of emotional and dramatic consequences. Release Year: 2013 Director: Lal Jr.</desc>
 	</programme>
-	<programme channel="5639" start="20261213233000 +0000" stop="20261214033000 +0000">
+	<programme channel="5639" start="20261213233000 +0000" stop="20261214013000 +0000">
 		<title>Ranam</title>
 		<desc>The life of a mechanic turn as he is compelled to participate in the drug trade. Release Year: 2018 Director: Nirmal Sahadev</desc>
 	</programme>
-	<programme channel="5639" start="20261214033000 +0000" stop="20261214063000 +0000">
-		<title>Movie</title>
-		<desc>The movie name is yet to be announced by the channel.</desc>
+	<programme channel="5639" start="20261214013000 +0000" stop="20261214043000 +0000">
+		<title>Bharghavacharitham Moonnamkhantam</title>
+		<desc>A dreaded don suffers from anxiety attacks and is unable to beat up anyone. He seeks help from Dr Santaram, a psychiatrist.</desc>
 	</programme>
-	<programme channel="5639" start="20261214063000 +0000" stop="20261214093000 +0000">
-		<title>Movie</title>
-		<desc>The movie name is yet to be announced by the channel.</desc>
+	<programme channel="5639" start="20261214043000 +0000" stop="20261214073000 +0000">
+		<title>Bromance</title>
+		<desc>Binto searches for his missing brother, Shinto. Along the way, he meets allies, uncovers secrets, and experiences a journey full of twists, revelations, and emotional growth. Release Year: 2025 Director: Arun D. Jose</desc>
 	</programme>
-	<programme channel="5639" start="20261214093000 +0000" stop="20261214123000 +0000">
-		<title>Movie</title>
-		<desc>The movie name is yet to be announced by the channel.</desc>
+	<programme channel="5639" start="20261214073000 +0000" stop="20261214103000 +0000">
+		<title>Thenmavin Kombathu</title>
+		<desc>Sreekrishnan unknowingly falls for the same woman his best friend Manikyan loves. When he tries to win her heart, she resists, leading to a clash between the two friends.</desc>
 	</programme>
-	<programme channel="5639" start="20261214123000 +0000" stop="20261214153000 +0000">
-		<title>Movie</title>
-		<desc>The movie name is yet to be announced by the channel.</desc>
+	<programme channel="5639" start="20261214103000 +0000" stop="20261214133000 +0000">
+		<title>Kayamkulam Kochunni</title>
+		<desc>Rich people were afraid of Kayamkulam Kochunni while for the poor he was Robin Hood. Release Year: 2018 Director: RoSShan Andrrews</desc>
 	</programme>
 	<programme channel="5644" start="20261207160000 +0000" stop="20261207170000 +0000">
 		<title>Indian Game Show With Bharti And Harssh Episode 79</title>
@@ -97040,149 +97160,141 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>Pushpa Impossible Episode 1413</title>
 		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
 	</programme>
-	<programme channel="5648" start="20261214003000 +0000" stop="20261214005400 +0000">
-		<title>Lo Chudail Chali Sasural Episode 82</title>
+	<programme channel="5648" start="20261214003000 +0000" stop="20261214005500 +0000">
+		<title>Lo Chudail Chali Sasural Episode 21</title>
 		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
 	</programme>
-	<programme channel="5648" start="20261214005400 +0000" stop="20261214011700 +0000">
-		<title>Lo Chudail Chali Sasural Episode 83</title>
+	<programme channel="5648" start="20261214005500 +0000" stop="20261214012100 +0000">
+		<title>Hastinapur Ke Veer Episode 166</title>
+		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	</programme>
+	<programme channel="5648" start="20261214012100 +0000" stop="20261214014700 +0000">
+		<title>Kyunki Papa Kehte Hain Episode 70</title>
+		<desc>After their parents' tragic death, five siblings must grow up overnight. Eldest brother Pawan shoulders the massive responsibility of running the house and raising his younger brothers and sisters</desc>
+	</programme>
+	<programme channel="5648" start="20261214014700 +0000" stop="20261214021300 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4891</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214021300 +0000" stop="20261214023900 +0000">
+		<title>Lo Chudail Chali Sasural Episode 21</title>
 		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
 	</programme>
-	<programme channel="5648" start="20261214011700 +0000" stop="20261214014500 +0000">
-		<title>Shrimad Ramayan</title>
-		<desc>An epic tale that explores the eternal battle between good and evil, highlighting the quest for righteousness and spiritual awakening</desc>
-	</programme>
-	<programme channel="5648" start="20261214014500 +0000" stop="20261214021200 +0000">
-		<title>Shrimad Ramayan Episode 2</title>
-		<desc>An epic tale that explores the eternal battle between good and evil, highlighting the quest for righteousness and spiritual awakening</desc>
-	</programme>
-	<programme channel="5648" start="20261214021200 +0000" stop="20261214023600 +0000">
-		<title>Shrimad Ramayan Episode 3</title>
-		<desc>An epic tale that explores the eternal battle between good and evil, highlighting the quest for righteousness and spiritual awakening</desc>
-	</programme>
-	<programme channel="5648" start="20261214023600 +0000" stop="20261214030000 +0000">
-		<title>Shrimad Ramayan Episode 4</title>
-		<desc>An epic tale that explores the eternal battle between good and evil, highlighting the quest for righteousness and spiritual awakening</desc>
-	</programme>
-	<programme channel="5648" start="20261214030000 +0000" stop="20261214031800 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1281</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214031800 +0000" stop="20261214034000 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1282</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214034000 +0000" stop="20261214040100 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1283</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214040100 +0000" stop="20261214042300 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1284</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214042300 +0000" stop="20261214044600 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1285</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214044600 +0000" stop="20261214050600 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1286</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214050600 +0000" stop="20261214052800 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 1287</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214052800 +0000" stop="20261214055500 +0000">
-		<title>Hastinapur Ke Veer Episode 18</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214055500 +0000" stop="20261214062200 +0000">
-		<title>Hastinapur Ke Veer Episode 19</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214062200 +0000" stop="20261214065000 +0000">
-		<title>Hastinapur Ke Veer Episode 20</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214065000 +0000" stop="20261214071800 +0000">
-		<title>Hastinapur Ke Veer Episode 21</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214071800 +0000" stop="20261214074400 +0000">
-		<title>Hastinapur Ke Veer Episode 22</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214074400 +0000" stop="20261214081200 +0000">
-		<title>Hastinapur Ke Veer Episode 23</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214081200 +0000" stop="20261214083600 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4496</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214083600 +0000" stop="20261214090200 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4497</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214090200 +0000" stop="20261214092800 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4498</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214092800 +0000" stop="20261214095400 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4499</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214095400 +0000" stop="20261214101900 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4500</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214101900 +0000" stop="20261214104500 +0000">
-		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4501</title>
-		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
-	</programme>
-	<programme channel="5648" start="20261214104500 +0000" stop="20261214111100 +0000">
-		<title>Pushpa Impossible Episode 1018</title>
+	<programme channel="5648" start="20261214023900 +0000" stop="20261214030000 +0000">
+		<title>Pushpa Impossible Episode 1413</title>
 		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
 	</programme>
-	<programme channel="5648" start="20261214111100 +0000" stop="20261214113700 +0000">
-		<title>Pushpa Impossible Episode 1019</title>
+	<programme channel="5648" start="20261214030000 +0000" stop="20261214031400 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 2276</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214031400 +0000" stop="20261214033700 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 2277</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214033700 +0000" stop="20261214040200 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 2278</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214040200 +0000" stop="20261214043000 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 2279</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214043000 +0000" stop="20261214045900 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 2280</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214045900 +0000" stop="20261214053000 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 2281</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214053000 +0000" stop="20261214055500 +0000">
+		<title>Pushpa Impossible Episode 1413</title>
 		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
 	</programme>
-	<programme channel="5648" start="20261214113700 +0000" stop="20261214120200 +0000">
-		<title>Pushpa Impossible Episode 1020</title>
+	<programme channel="5648" start="20261214055500 +0000" stop="20261214062100 +0000">
+		<title>Lo Chudail Chali Sasural Episode 21</title>
+		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
+	</programme>
+	<programme channel="5648" start="20261214062100 +0000" stop="20261214064700 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4891</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214064700 +0000" stop="20261214071300 +0000">
+		<title>Kyunki Papa Kehte Hain Episode 70</title>
+		<desc>After their parents' tragic death, five siblings must grow up overnight. Eldest brother Pawan shoulders the massive responsibility of running the house and raising his younger brothers and sisters</desc>
+	</programme>
+	<programme channel="5648" start="20261214071300 +0000" stop="20261214073900 +0000">
+		<title>Hastinapur Ke Veer Episode 166</title>
+		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	</programme>
+	<programme channel="5648" start="20261214073900 +0000" stop="20261214080500 +0000">
+		<title>Pushpa Impossible Episode 1413</title>
 		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
 	</programme>
-	<programme channel="5648" start="20261214120200 +0000" stop="20261214122700 +0000">
-		<title>Pushpa Impossible Episode 1021</title>
+	<programme channel="5648" start="20261214080500 +0000" stop="20261214083100 +0000">
+		<title>Lo Chudail Chali Sasural Episode 21</title>
+		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
+	</programme>
+	<programme channel="5648" start="20261214083100 +0000" stop="20261214085700 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4891</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214085700 +0000" stop="20261214092300 +0000">
+		<title>Kyunki Papa Kehte Hain Episode 70</title>
+		<desc>After their parents' tragic death, five siblings must grow up overnight. Eldest brother Pawan shoulders the massive responsibility of running the house and raising his younger brothers and sisters</desc>
+	</programme>
+	<programme channel="5648" start="20261214092300 +0000" stop="20261214094900 +0000">
+		<title>Hastinapur Ke Veer Episode 166</title>
+		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	</programme>
+	<programme channel="5648" start="20261214094900 +0000" stop="20261214101500 +0000">
+		<title>Lo Chudail Chali Sasural Episode 21</title>
+		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
+	</programme>
+	<programme channel="5648" start="20261214101500 +0000" stop="20261214104100 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4891</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214104100 +0000" stop="20261214110000 +0000">
+		<title>Pushpa Impossible Episode 1413</title>
 		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
 	</programme>
-	<programme channel="5648" start="20261214122700 +0000" stop="20261214125300 +0000">
-		<title>Pushpa Impossible Episode 1022</title>
+	<programme channel="5648" start="20261214110000 +0000" stop="20261214113000 +0000">
+		<title>Kyunki Papa Kehte Hain Episode 71</title>
+		<desc>After their parents' tragic death, five siblings must grow up overnight. Eldest brother Pawan shoulders the massive responsibility of running the house and raising his younger brothers and sisters</desc>
+	</programme>
+	<programme channel="5648" start="20261214113000 +0000" stop="20261214120000 +0000">
+		<title>Hastinapur Ke Veer Episode 167</title>
+		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	</programme>
+	<programme channel="5648" start="20261214120000 +0000" stop="20261214123000 +0000">
+		<title>Lo Chudail Chali Sasural Episode 22</title>
+		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
+	</programme>
+	<programme channel="5648" start="20261214123000 +0000" stop="20261214130000 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4892</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
+	</programme>
+	<programme channel="5648" start="20261214130000 +0000" stop="20261214133000 +0000">
+		<title>Pushpa Impossible Episode 1414</title>
 		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
 	</programme>
-	<programme channel="5648" start="20261214125300 +0000" stop="20261214132500 +0000">
-		<title>Pushpa Impossible Episode 1023</title>
-		<desc>Pushpa Patel, a small entrepreneur and an endearing mother of three faces life's challenges with resilience and courage. Her constant pursuit of living a good life serves as an inspiration to many.</desc>
-	</programme>
-	<programme channel="5648" start="20261214132500 +0000" stop="20261214135100 +0000">
-		<title>Hastinapur Ke Veer Episode 18</title>
+	<programme channel="5648" start="20261214133000 +0000" stop="20261214140000 +0000">
+		<title>Hastinapur Ke Veer Episode 167</title>
 		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
 	</programme>
-	<programme channel="5648" start="20261214135100 +0000" stop="20261214141600 +0000">
-		<title>Hastinapur Ke Veer Episode 19</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	<programme channel="5648" start="20261214140000 +0000" stop="20261214143000 +0000">
+		<title>Lo Chudail Chali Sasural Episode 22</title>
+		<desc>Urvashi, a witch gives up her magical powers to become the ideal human wife. However, between the twists of marriage, family pressures, and daily chaos, resisting a little magic proves impossible.</desc>
 	</programme>
-	<programme channel="5648" start="20261214141600 +0000" stop="20261214144300 +0000">
-		<title>Hastinapur Ke Veer Episode 20</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	<programme channel="5648" start="20261214143000 +0000" stop="20261214150000 +0000">
+		<title>Taarak Mehta Ka Ooltah Chashmah Episode 4892</title>
+		<desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each other's company.</desc>
 	</programme>
-	<programme channel="5648" start="20261214144300 +0000" stop="20261214151000 +0000">
-		<title>Hastinapur Ke Veer Episode 21</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
-	</programme>
-	<programme channel="5648" start="20261214151000 +0000" stop="20261214153600 +0000">
-		<title>Hastinapur Ke Veer Episode 22</title>
-		<desc>The untold early years of the Mahabharat's two iconic families - the five righteous Pandava brothers and the ambitious hundred Kaurava brothers growing up in the kingdom of ancient Hastinapur.</desc>
+	<programme channel="5648" start="20261214150000 +0000" stop="20261214153000 +0000">
+		<title>Kyunki Papa Kehte Hain Episode 71</title>
+		<desc>After their parents' tragic death, five siblings must grow up overnight. Eldest brother Pawan shoulders the massive responsibility of running the house and raising his younger brothers and sisters</desc>
 	</programme>
 	<programme channel="5652" start="20261207160000 +0000" stop="20261207163000 +0000">
 		<title>Tuu Juliet Jatt Di Episode 385</title>
@@ -101340,23 +101452,23 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>Firangi</title>
 		<desc>In 1920 during India's freedom movement, one man firmly believes the British are not as bad as everyone believes.</desc>
 	</programme>
-	<programme channel="5668" start="20261212000000 +0000" stop="20261212003100 +0000">
+	<programme channel="5668" start="20261212000000 +0000" stop="20261212002600 +0000">
 		<title>Extraaa Storiez: 12th Fail</title>
 		<desc>Watch behind the scenes and meet the cast and crew of the movie.</desc>
 	</programme>
-	<programme channel="5668" start="20261212003100 +0000" stop="20261212025300 +0000">
+	<programme channel="5668" start="20261212002600 +0000" stop="20261212024900 +0000">
 		<title>Sukhee</title>
 		<desc>Fed up with her mundane existence, a housewife gets to relive the past while attending a school reunion.</desc>
 	</programme>
-	<programme channel="5668" start="20261212025300 +0000" stop="20261212050500 +0000">
+	<programme channel="5668" start="20261212024900 +0000" stop="20261212045900 +0000">
 		<title>Pati Patni Aur Woh - 2019</title>
 		<desc>Chintu Tyagi is an ordinary, middle class man who finds himself torn between his wife and another woman.</desc>
 	</programme>
-	<programme channel="5668" start="20261212050500 +0000" stop="20261212071900 +0000">
-		<title>An Action Hero</title>
-		<desc>A murder accusation turns a movie star's own life into an eccentric action thriller as he flees the country, with a vengeful politician hot on his heels.</desc>
+	<programme channel="5668" start="20261212045900 +0000" stop="20261212072900 +0000">
+		<title>JEEVAN EK SANGHURSH</title>
+		<desc>Karan, a thief, works for Dr. Devraj to help keep the evil don Rattan from taking over the city. His life changes when he finds his family that had disowned him when he was a child.</desc>
 	</programme>
-	<programme channel="5668" start="20261212071900 +0000" stop="20261212093900 +0000">
+	<programme channel="5668" start="20261212072900 +0000" stop="20261212093900 +0000">
 		<title>Haseen Dillruba</title>
 		<desc>Under investigation as a suspect in her husband's murder, a wife reveals details of their thorny marriage that seem to only further blur the truth.</desc>
 	</programme>
@@ -101392,9 +101504,13 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>Adipursh</title>
 		<desc>Raghav, the prince of the Ikshvaku dynasty from Kosala, tries to rescue his wife, Janaki, from the demon king Lankesh.</desc>
 	</programme>
-	<programme channel="5668" start="20261213052200 +0000" stop="20261213091500 +0000">
-		<title>Lagaan</title>
-		<desc>During the British Raj, a farmer named Bhuvan accepts the challenge of Captain Andrew Russell to beat his team in a game of cricket and enable his village to not pay taxes for the next three years.</desc>
+	<programme channel="5668" start="20261213052200 +0000" stop="20261213081900 +0000">
+		<title>Andaaz</title>
+		<desc>Jaya has a crush on her married teacher and befriends his wife. When Jaya's father dies, the teacher's wife asks her to live with them.</desc>
+	</programme>
+	<programme channel="5668" start="20261213081900 +0000" stop="20261213091500 +0000">
+		<title>Extraa Shots Ludo</title>
+		<desc>Watch behind the scenes and meet the cast and crew of the movie.</desc>
 	</programme>
 	<programme channel="5668" start="20261213091500 +0000" stop="20261213115900 +0000">
 		<title>Bade Miyan Chote Miyan</title>
@@ -101420,23 +101536,31 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>Ramji Londonwale</title>
 		<desc>This is the story about Ramji, who is a skilled cook and flies to London to try his luck in work. It is the story about his journey and life in London.</desc>
 	</programme>
-	<programme channel="5668" start="20261214000000 +0000" stop="20261214030000 +0000">
-		<title>Param Sundari</title>
-		<desc>Two hearts collide as a North and South Indian unexpectedly fall for each other. Their diverse backgrounds ignite a comedic and tumultuous love story, brimming with cultural misadventures.</desc>
+	<programme channel="5668" start="20261214000000 +0000" stop="20261214002500 +0000">
+		<title>Extraaa Storiez Kgf: Chapter 2</title>
+		<desc>Watch behind the scenes and meet the cast and crew of the movie.</desc>
 	</programme>
-	<programme channel="5668" start="20261214030000 +0000" stop="20261214060000 +0000">
+	<programme channel="5668" start="20261214002500 +0000" stop="20261214031100 +0000">
+		<title>Taqdeerwala</title>
+		<desc>Yamraj and Chitragupta come to Earth to find the missing book of destiny but discover it with a man who won't return it, as it reveals details about his mother's lifespan.</desc>
+	</programme>
+	<programme channel="5668" start="20261214031100 +0000" stop="20261214052600 +0000">
+		<title>Raaz</title>
+		<desc>Sanjana and Aditya go to Ooty for a holiday to save their unsteady marriage. However, Sanjana is haunted by a spirit who reveals some dark secrets about Aditya and his past.</desc>
+	</programme>
+	<programme channel="5668" start="20261214052600 +0000" stop="20261214071600 +0000">
 		<title>Kahan Shuru Kahan Khatam</title>
 		<desc>A woman rejects her arranged marriage, sparking a chaotic chase as she tries to escape the wedding, while the groom and his family try to catch her.</desc>
 	</programme>
-	<programme channel="5668" start="20261214060000 +0000" stop="20261214090000 +0000">
+	<programme channel="5668" start="20261214071600 +0000" stop="20261214093300 +0000">
 		<title>MARJAAVAN</title>
 		<desc>Young couple Raghu and Zoya enjoy their lives together until a vertically challenged gang leader with harmful intentions turns their world upside down.</desc>
 	</programme>
-	<programme channel="5668" start="20261214090000 +0000" stop="20261214120000 +0000">
+	<programme channel="5668" start="20261214093300 +0000" stop="20261214120000 +0000">
 		<title>Satyameva Jayate 2</title>
 		<desc>In a fight against corruption, several people take a mighty stand to put an end to the social evils and establish a law-abiding society.</desc>
 	</programme>
-	<programme channel="5668" start="20261214120000 +0000" stop="20261214153200 +0000">
+	<programme channel="5668" start="20261214120000 +0000" stop="20261214144300 +0000">
 		<title>Na Tum Jaano Na Hum</title>
 		<desc>A romantically inclined couple decide to get to know each other through letters without disclosing their identities.</desc>
 	</programme>

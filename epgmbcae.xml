@@ -9,90 +9,6 @@
   <channel id="mbc 2">
     <display-name lang="en">mbc 2</display-name>
   </channel>
-  <programme start="20261209003000 +0800" stop="20261209013000 +0800" channel="mbc action">
-    <title lang="en">برنامج ملاعب مع فيصل الجفن</title>
-  </programme>
-  <programme start="20261209013000 +0800" stop="20261209020000 +0800" channel="mbc action">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
-  <programme start="20261209020000 +0800" stop="20261209025500 +0800" channel="mbc action">
-    <title lang="en">برنامج car issuse</title>
-  </programme>
-  <programme start="20261209025500 +0800" stop="20261209040000 +0800" channel="mbc action">
-    <title lang="en">برنامج go hard or go home</title>
-  </programme>
-  <programme start="20261209040000 +0800" stop="20261209043000 +0800" channel="mbc action">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
-  <programme start="20261209043000 +0800" stop="20261209060500 +0800" channel="mbc action">
-    <title lang="en">ابرز لحظات بطولة العالم للراليات 2026</title>
-  </programme>
-  <programme start="20261209060500 +0800" stop="20261209070500 +0800" channel="mbc action">
-    <title lang="en">برنامج go hard or go home</title>
-  </programme>
-  <programme start="20261209070500 +0800" stop="20261209080000 +0800" channel="mbc action">
-    <title lang="en">برنامج motor city masters</title>
-  </programme>
-  <programme start="20261209080000 +0800" stop="20261209090000 +0800" channel="mbc action">
-    <title lang="en">ابرز لحظات بطولة العالم للراليات 2026</title>
-  </programme>
-  <programme start="20261209090000 +0800" stop="20261209093000 +0800" channel="mbc action">
-    <title lang="en">الأربعاء</title>
-  </programme>
-  <programme start="20261209093000 +0800" stop="20261209103000 +0800" channel="mbc action">
-    <title lang="en">برنامج موتورواي</title>
-  </programme>
-  <programme start="20261209103000 +0800" stop="20261209113000 +0800" channel="mbc action">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
-  <programme start="20261209113000 +0800" stop="20261209123000 +0800" channel="mbc action">
-    <title lang="en">ابرز لحظات بطولة العالم للراليات 2026</title>
-  </programme>
-  <programme start="20261209123000 +0800" stop="20261209130000 +0800" channel="mbc action">
-    <title lang="en">مستر بين</title>
-  </programme>
-  <programme start="20261209130000 +0800" stop="20261209140500 +0800" channel="mbc action">
-    <title lang="en">برنامج هيروينز</title>
-  </programme>
-  <programme start="20261209140500 +0800" stop="20261209150000 +0800" channel="mbc action">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
-  <programme start="20261209150000 +0800" stop="20261209160000 +0800" channel="mbc action">
-    <title lang="en">برنامج fifth gear</title>
-  </programme>
-  <programme start="20261209160000 +0800" stop="20261209170000 +0800" channel="mbc action">
-    <title lang="en">برنامج سبورتس كويست</title>
-  </programme>
-  <programme start="20261209170000 +0800" stop="20261209173000 +0800" channel="mbc action">
-    <title lang="en">برنامج the inside line</title>
-  </programme>
-  <programme start="20261209173000 +0800" stop="20261209180000 +0800" channel="mbc action">
-    <title lang="en">برنامج the football review</title>
-  </programme>
-  <programme start="20261209180000 +0800" stop="20261209190000 +0800" channel="mbc action">
-    <title lang="en">برنامج lego masters</title>
-  </programme>
-  <programme start="20261209190000 +0800" stop="20261209200000 +0800" channel="mbc action">
-    <title lang="en">Digimon Beatbreak</title>
-  </programme>
-  <programme start="20261209200000 +0800" stop="20261209210000 +0800" channel="mbc action">
-    <title lang="en">برنامج ملاعب مع فيصل الجفن</title>
-  </programme>
-  <programme start="20261209210000 +0800" stop="20261209213000 +0800" channel="mbc action">
-    <title lang="en">برنامج the outdoor sports show</title>
-  </programme>
-  <programme start="20261209213000 +0800" stop="20261209220000 +0800" channel="mbc action">
-    <title lang="en">برنامج جيرينج اب</title>
-  </programme>
-  <programme start="20261209220000 +0800" stop="20261209230000 +0800" channel="mbc action">
-    <title lang="en">ابرز لحظات بطولة العالم للراليات 2026</title>
-  </programme>
-  <programme start="20261209230000 +0800" stop="20261209233000 +0800" channel="mbc action">
-    <title lang="en">مستر بين</title>
-  </programme>
-  <programme start="20261209233000 +0800" stop="20261210003000 +0800" channel="mbc action">
-    <title lang="en">ابرز لقطات الدوري الألماني</title>
-  </programme>
   <programme start="20261210003000 +0800" stop="20261210013000 +0800" channel="mbc action">
     <title lang="en">برنامج ملاعب مع فيصل الجفن</title>
   </programme>
@@ -213,44 +129,80 @@
   <programme start="20261211093000 +0800" stop="20261211103000 +0800" channel="mbc action">
     <title lang="en">برنامج fifth gear</title>
   </programme>
-  <programme start="20261209003000 +0800" stop="20261209030000 +0800" channel="mbc max">
-    <title lang="en">Harry Potter and the Goblet of Fire</title>
+  <programme start="20261211103000 +0800" stop="20261211113000 +0800" channel="mbc action">
+    <title lang="en">Digimon Beatbreak</title>
   </programme>
-  <programme start="20261209030000 +0800" stop="20261209050000 +0800" channel="mbc max">
-    <title lang="en">Jack the Giant Slayer</title>
+  <programme start="20261211113000 +0800" stop="20261211123000 +0800" channel="mbc action">
+    <title lang="en">ابرز لحظات بطولة العالم للراليات 2026</title>
   </programme>
-  <programme start="20261209050000 +0800" stop="20261209063500 +0800" channel="mbc max">
-    <title lang="en">Red Riding Hood</title>
+  <programme start="20261211123000 +0800" stop="20261211130000 +0800" channel="mbc action">
+    <title lang="en">مستر بين</title>
   </programme>
-  <programme start="20261209063500 +0800" stop="20261209070500 +0800" channel="mbc max">
-    <title lang="en">Hollywood Buzz</title>
+  <programme start="20261211130000 +0800" stop="20261211140000 +0800" channel="mbc action">
+    <title lang="en">برنامج سبورتس كويست</title>
   </programme>
-  <programme start="20261209070500 +0800" stop="20261209090000 +0800" channel="mbc max">
-    <title lang="en">Dark Shadows</title>
+  <programme start="20261211140000 +0800" stop="20261211150500 +0800" channel="mbc action">
+    <title lang="en">Digimon Beatbreak</title>
   </programme>
-  <programme start="20261209090000 +0800" stop="20261209113000 +0800" channel="mbc max">
-    <title lang="en">Shazam!</title>
+  <programme start="20261211150500 +0800" stop="20261211160000 +0800" channel="mbc action">
+    <title lang="en">برنامج motor city masters</title>
   </programme>
-  <programme start="20261209113000 +0800" stop="20261209140000 +0800" channel="mbc max">
-    <title lang="en">The Mask of Zorro</title>
+  <programme start="20261211160000 +0800" stop="20261211170000 +0800" channel="mbc action">
+    <title lang="en">برنامج هيروينز</title>
   </programme>
-  <programme start="20261209140000 +0800" stop="20261209162500 +0800" channel="mbc max">
-    <title lang="en">Harry Potter and the Prisoner of Azkaban</title>
+  <programme start="20261211170000 +0800" stop="20261211173000 +0800" channel="mbc action">
+    <title lang="en">برنامج the inside line</title>
   </programme>
-  <programme start="20261209162500 +0800" stop="20261209180000 +0800" channel="mbc max">
-    <title lang="en">Red Riding Hood</title>
+  <programme start="20261211173000 +0800" stop="20261211180000 +0800" channel="mbc action">
+    <title lang="en">برنامج the football review</title>
   </programme>
-  <programme start="20261209180000 +0800" stop="20261209183000 +0800" channel="mbc max">
-    <title lang="en">Hollywood Buzz</title>
+  <programme start="20261211180000 +0800" stop="20261211190000 +0800" channel="mbc action">
+    <title lang="en">برنامج car issuse</title>
   </programme>
-  <programme start="20261209183000 +0800" stop="20261209203000 +0800" channel="mbc max">
-    <title lang="en">Jack the Giant Slayer</title>
+  <programme start="20261211190000 +0800" stop="20261211200000 +0800" channel="mbc action">
+    <title lang="en">Digimon Beatbreak</title>
   </programme>
-  <programme start="20261209203000 +0800" stop="20261209230000 +0800" channel="mbc max">
-    <title lang="en">The New World</title>
+  <programme start="20261211200000 +0800" stop="20261211205500 +0800" channel="mbc action">
+    <title lang="en">برنامج نادينا</title>
   </programme>
-  <programme start="20261209230000 +0800" stop="20261210003000 +0800" channel="mbc max">
-    <title lang="en">The Great Wall</title>
+  <programme start="20261211205500 +0800" stop="20261211231500 +0800" channel="mbc action">
+    <title lang="en">FIFA Intercontinental Cup 2026</title>
+  </programme>
+  <programme start="20261211231500 +0800" stop="20261212010000 +0800" channel="mbc action">
+    <title lang="en">الدوري الممتاز للسيدات 2026</title>
+  </programme>
+  <programme start="20261212010000 +0800" stop="20261212015500 +0800" channel="mbc action">
+    <title lang="en">Digimon Beatbreak</title>
+  </programme>
+  <programme start="20261212015500 +0800" stop="20261212043000 +0800" channel="mbc action">
+    <title lang="en">FIFA Intercontinental Cup 2026</title>
+  </programme>
+  <programme start="20261212043000 +0800" stop="20261212050000 +0800" channel="mbc action">
+    <title lang="en">Digimon Beatbreak</title>
+  </programme>
+  <programme start="20261212050000 +0800" stop="20261212053000 +0800" channel="mbc action">
+    <title lang="en">برنامج the inside line</title>
+  </programme>
+  <programme start="20261212053000 +0800" stop="20261212060500 +0800" channel="mbc action">
+    <title lang="en">برنامج the football review</title>
+  </programme>
+  <programme start="20261212060500 +0800" stop="20261212070000 +0800" channel="mbc action">
+    <title lang="en">برنامج police 24/7</title>
+  </programme>
+  <programme start="20261212070000 +0800" stop="20261212080000 +0800" channel="mbc action">
+    <title lang="en">برنامج lego masters</title>
+  </programme>
+  <programme start="20261212080000 +0800" stop="20261212090000 +0800" channel="mbc action">
+    <title lang="en">السبت</title>
+  </programme>
+  <programme start="20261212090000 +0800" stop="20261212093000 +0800" channel="mbc action">
+    <title lang="en">مستر بين</title>
+  </programme>
+  <programme start="20261212093000 +0800" stop="20261212100000 +0800" channel="mbc action">
+    <title lang="en">برنامج the outdoor sports show</title>
+  </programme>
+  <programme start="20261212100000 +0800" stop="20261212103000 +0800" channel="mbc action">
+    <title lang="en">برنامج جيرينج اب</title>
   </programme>
   <programme start="20261210003000 +0800" stop="20261210010000 +0800" channel="mbc max">
     <title lang="en">برنامج World Of Movies</title>
@@ -333,53 +285,47 @@
   <programme start="20261211093000 +0800" stop="20261211113000 +0800" channel="mbc max">
     <title lang="en">300</title>
   </programme>
-  <programme start="20261209000000 +0800" stop="20261209020000 +0800" channel="mbc 2">
-    <title lang="en">The Fast and the Furious</title>
+  <programme start="20261211113000 +0800" stop="20261211140000 +0800" channel="mbc max">
+    <title lang="en">The New World</title>
   </programme>
-  <programme start="20261209020000 +0800" stop="20261209040000 +0800" channel="mbc 2">
-    <title lang="en">2 Fast 2 Furious</title>
+  <programme start="20261211140000 +0800" stop="20261211160000 +0800" channel="mbc max">
+    <title lang="en">The Notebook</title>
   </programme>
-  <programme start="20261209040000 +0800" stop="20261209060000 +0800" channel="mbc 2">
-    <title lang="en">Inside Man</title>
+  <programme start="20261211160000 +0800" stop="20261211173000 +0800" channel="mbc max">
+    <title lang="en">Nights in Rodanthe</title>
   </programme>
-  <programme start="20261209060000 +0800" stop="20261209063000 +0800" channel="mbc 2">
-    <title lang="en">Action Zone</title>
+  <programme start="20261211173000 +0800" stop="20261211180000 +0800" channel="mbc max">
+    <title lang="en">Hollywood Buzz</title>
   </programme>
-  <programme start="20261209063000 +0800" stop="20261209080000 +0800" channel="mbc 2">
-    <title lang="en">Bullet Head</title>
+  <programme start="20261211180000 +0800" stop="20261211200000 +0800" channel="mbc max">
+    <title lang="en">Hereafter</title>
   </programme>
-  <programme start="20261209080000 +0800" stop="20261209100000 +0800" channel="mbc 2">
-    <title lang="en">Three Kings</title>
+  <programme start="20261211200000 +0800" stop="20261211203000 +0800" channel="mbc max">
+    <title lang="en">برنامج planet action 6</title>
   </programme>
-  <programme start="20261209100000 +0800" stop="20261209113000 +0800" channel="mbc 2">
-    <title lang="en">Lights Out</title>
+  <programme start="20261211203000 +0800" stop="20261211230000 +0800" channel="mbc max">
+    <title lang="en">The Last Samurai</title>
   </programme>
-  <programme start="20261209113000 +0800" stop="20261209120000 +0800" channel="mbc 2">
-    <title lang="en">Films &amp; Stars</title>
+  <programme start="20261211230000 +0800" stop="20261212010000 +0800" channel="mbc max">
+    <title lang="en">In the Heart of the Sea</title>
   </programme>
-  <programme start="20261209120000 +0800" stop="20261209140000 +0800" channel="mbc 2">
-    <title lang="en">Ip Man 4: The Finale</title>
+  <programme start="20261212010000 +0800" stop="20261212030000 +0800" channel="mbc max">
+    <title lang="en">Sherlock Holmes</title>
   </programme>
-  <programme start="20261209140000 +0800" stop="20261209153000 +0800" channel="mbc 2">
-    <title lang="en">Safe</title>
+  <programme start="20261212030000 +0800" stop="20261212050000 +0800" channel="mbc max">
+    <title lang="en">Sherlock Holmes: A Game of Shadows</title>
   </programme>
-  <programme start="20261209153000 +0800" stop="20261209160000 +0800" channel="mbc 2">
-    <title lang="en">Films &amp; Stars</title>
+  <programme start="20261212050000 +0800" stop="20261212053000 +0800" channel="mbc max">
+    <title lang="en">Hollywood Buzz</title>
   </programme>
-  <programme start="20261209160000 +0800" stop="20261209180000 +0800" channel="mbc 2">
-    <title lang="en">2 Fast 2 Furious</title>
+  <programme start="20261212053000 +0800" stop="20261212074500 +0800" channel="mbc max">
+    <title lang="en">The Prestige</title>
   </programme>
-  <programme start="20261209180000 +0800" stop="20261209194500 +0800" channel="mbc 2">
-    <title lang="en">The Fast and the Furious</title>
+  <programme start="20261212074500 +0800" stop="20261212093000 +0800" channel="mbc max">
+    <title lang="en">Nights in Rodanthe</title>
   </programme>
-  <programme start="20261209194500 +0800" stop="20261209220000 +0800" channel="mbc 2">
-    <title lang="en">Inside Man</title>
-  </programme>
-  <programme start="20261209220000 +0800" stop="20261209233000 +0800" channel="mbc 2">
-    <title lang="en">Mr. Woodcock</title>
-  </programme>
-  <programme start="20261209233000 +0800" stop="20261210000000 +0800" channel="mbc 2">
-    <title lang="en">برنامج Celebrity Scoop 9</title>
+  <programme start="20261212093000 +0800" stop="20261212110000 +0800" channel="mbc max">
+    <title lang="en">300: Rise of an Empire</title>
   </programme>
   <programme start="20261210000000 +0800" stop="20261210013000 +0800" channel="mbc 2">
     <title lang="en">The Boss Baby</title>
@@ -458,5 +404,44 @@
   </programme>
   <programme start="20261211101500 +0800" stop="20261211123000 +0800" channel="mbc 2">
     <title lang="en">Inherent Vice</title>
+  </programme>
+  <programme start="20261211123000 +0800" stop="20261211130000 +0800" channel="mbc 2">
+    <title lang="en">Films &amp; Stars</title>
+  </programme>
+  <programme start="20261211130000 +0800" stop="20261211143000 +0800" channel="mbc 2">
+    <title lang="en">Mr. Woodcock</title>
+  </programme>
+  <programme start="20261211143000 +0800" stop="20261211170000 +0800" channel="mbc 2">
+    <title lang="en">The Da Vinci Code</title>
+  </programme>
+  <programme start="20261211170000 +0800" stop="20261211190000 +0800" channel="mbc 2">
+    <title lang="en">Central Intelligence</title>
+  </programme>
+  <programme start="20261211190000 +0800" stop="20261211210000 +0800" channel="mbc 2">
+    <title lang="en">The Dukes of Hazzard</title>
+  </programme>
+  <programme start="20261211210000 +0800" stop="20261211213000 +0800" channel="mbc 2">
+    <title lang="en">Films &amp; Stars</title>
+  </programme>
+  <programme start="20261211213000 +0800" stop="20261212000000 +0800" channel="mbc 2">
+    <title lang="en">Speed Racer</title>
+  </programme>
+  <programme start="20261212000000 +0800" stop="20261212020000 +0800" channel="mbc 2">
+    <title lang="en">Sucker Punch</title>
+  </programme>
+  <programme start="20261212020000 +0800" stop="20261212050000 +0800" channel="mbc 2">
+    <title lang="en">Avengers Endgame: Encore re-release</title>
+  </programme>
+  <programme start="20261212050000 +0800" stop="20261212063000 +0800" channel="mbc 2">
+    <title lang="en">Underworld: Blood Wars</title>
+  </programme>
+  <programme start="20261212063000 +0800" stop="20261212083000 +0800" channel="mbc 2">
+    <title lang="en">Conan the Barbarian</title>
+  </programme>
+  <programme start="20261212083000 +0800" stop="20261212101500 +0800" channel="mbc 2">
+    <title lang="en">The Dukes of Hazzard</title>
+  </programme>
+  <programme start="20261212101500 +0800" stop="20261212120000 +0800" channel="mbc 2">
+    <title lang="en">Til Death Do Us Part</title>
   </programme>
 </tv>
