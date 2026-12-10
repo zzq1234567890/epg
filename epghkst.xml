@@ -267,6 +267,7 @@
 </programme>
 <programme channel="香港電台31" start="20261211131000 +0800" stop="20261211140000 +0800">
 <title lang="zh">精靈一點</title>
+<desc lang="zh">精靈一點 12月11日</desc>
 </programme>
 <programme channel="香港電台31" start="20261211140000 +0800" stop="20261211140500 +0800">
 <title lang="zh">政正關你事</title>
@@ -385,19 +386,27 @@
 <title lang="zh">生活．健康．資訊</title>
 <desc lang="zh">生活．健康．資訊</desc>
 </programme>
-<programme channel="香港電台32" start="20261210080500 +0800" stop="20261210100000 +0800">
+<programme channel="香港電台32" start="20261210080500 +0800" stop="20261210090600 +0800">
 <title lang="zh">千禧年代</title>
 <desc lang="zh">千禧年代 12月10日</desc>
 </programme>
-<programme channel="香港電台32" start="20261210100000 +0800" stop="20261210100500 +0800">
+<programme channel="香港電台32" start="20261210090600 +0800" stop="20261210092200 +0800">
+<title lang="zh">千禧年代</title>
+<desc lang="zh">千禧年代 12月10日</desc>
+</programme>
+<programme channel="香港電台32" start="20261210092200 +0800" stop="20261210100000 +0800">
+<title lang="zh">千禧年代</title>
+<desc lang="zh">千禧年代 12月10日</desc>
+</programme>
+<programme channel="香港電台32" start="20261210100000 +0800" stop="20261210100800 +0800">
 <title lang="zh">生活．健康．資訊</title>
 <desc lang="zh">生活．健康．資訊</desc>
 </programme>
-<programme channel="香港電台32" start="20261210100500 +0800" stop="20261210103000 +0800">
-<title lang="zh">灣區全媒睇</title>
-<desc lang="zh">第一千三百零八集</desc>
+<programme channel="香港電台32" start="20261210100800 +0800" stop="20261210101600 +0800">
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
 </programme>
-<programme channel="香港電台32" start="20261210103000 +0800" stop="20261210103500 +0800">
+<programme channel="香港電台32" start="20261210101600 +0800" stop="20261210103500 +0800">
 <title lang="zh">生活．健康．資訊</title>
 <desc lang="zh">生活．健康．資訊</desc>
 </programme>
@@ -405,10 +414,17 @@
 <title lang="zh">凝聚香港</title>
 <desc lang="zh">第一千一百六十八集</desc>
 </programme>
-<programme channel="香港電台32" start="20261210110000 +0800" stop="20261210111000 +0800">
+<programme channel="香港電台32" start="20261210110000 +0800" stop="20261210110400 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261210111000 +0800" stop="20261210112000 +0800">
+<programme channel="香港電台32" start="20261210110400 +0800" stop="20261210111000 +0800">
+<title lang="zh">新聞簡報</title>
+</programme>
+<programme channel="香港電台32" start="20261210111000 +0800" stop="20261210111600 +0800">
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
+</programme>
+<programme channel="香港電台32" start="20261210111600 +0800" stop="20261210112000 +0800">
 <title lang="zh">生活．健康．資訊</title>
 <desc lang="zh">生活．健康．資訊</desc>
 </programme>
@@ -419,7 +435,11 @@
 <programme channel="香港電台32" start="20261210113000 +0800" stop="20261210114000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261210114000 +0800" stop="20261210120000 +0800">
+<programme channel="香港電台32" start="20261210114000 +0800" stop="20261210114300 +0800">
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
+</programme>
+<programme channel="香港電台32" start="20261210114300 +0800" stop="20261210120000 +0800">
 <title lang="zh">生活．健康．資訊</title>
 <desc lang="zh">生活．健康．資訊</desc>
 </programme>
@@ -437,16 +457,21 @@
 <programme channel="香港電台32" start="20261210123000 +0800" stop="20261210124000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261210124000 +0800" stop="20261210130000 +0800">
+<programme channel="香港電台32" start="20261210124000 +0800" stop="20261210124500 +0800">
 <title lang="zh">生活．健康．資訊</title>
-<desc lang="zh">生活．健康．資訊</desc>
+</programme>
+<programme channel="香港電台32" start="20261210124500 +0800" stop="20261210125400 +0800">
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
+</programme>
+<programme channel="香港電台32" start="20261210125400 +0800" stop="20261210130000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
 <programme channel="香港電台32" start="20261210130000 +0800" stop="20261210130700 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261210130700 +0800" stop="20261210132000 +0800">
 <title lang="zh">生活．健康．資訊</title>
-<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261210132000 +0800" stop="20261210133000 +0800">
 <title lang="zh">國寶時刻</title>
@@ -455,9 +480,15 @@
 <programme channel="香港電台32" start="20261210133000 +0800" stop="20261210133700 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261210133700 +0800" stop="20261210140000 +0800">
+<programme channel="香港電台32" start="20261210133700 +0800" stop="20261210134100 +0800">
 <title lang="zh">生活．健康．資訊</title>
-<desc lang="zh">生活．健康．資訊</desc>
+</programme>
+<programme channel="香港電台32" start="20261210134100 +0800" stop="20261210135800 +0800">
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
+</programme>
+<programme channel="香港電台32" start="20261210135800 +0800" stop="20261210140000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
 <programme channel="香港電台32" start="20261210140000 +0800" stop="20261210141000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -473,9 +504,15 @@
 <programme channel="香港電台32" start="20261210143000 +0800" stop="20261210144000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
-<programme channel="香港電台32" start="20261210144000 +0800" stop="20261210150000 +0800">
+<programme channel="香港電台32" start="20261210144000 +0800" stop="20261210144600 +0800">
 <title lang="zh">生活．健康．資訊</title>
-<desc lang="zh">生活．健康．資訊</desc>
+</programme>
+<programme channel="香港電台32" start="20261210144600 +0800" stop="20261210145900 +0800">
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
+</programme>
+<programme channel="香港電台32" start="20261210145900 +0800" stop="20261210150000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
 <programme channel="香港電台32" start="20261210150000 +0800" stop="20261210151000 +0800">
 <title lang="zh">新聞簡報</title>
@@ -492,7 +529,6 @@
 </programme>
 <programme channel="香港電台32" start="20261210154000 +0800" stop="20261210160000 +0800">
 <title lang="zh">生活．健康．資訊</title>
-<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261210160000 +0800" stop="20261210161000 +0800">
 <title lang="zh">新聞簡報</title>

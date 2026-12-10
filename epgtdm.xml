@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="TDM-EPG-PHP7.4" generator-info-url="https://www.tdm.com.mo">
+  <channel id="國際視通ch4">
+    <display-name lang="zh">國際視通ch4</display-name>
+  </channel>
   <channel id="澳視澳門 91台">
     <display-name lang="zh">澳視澳門 91台</display-name>
     <icon src="https://cdn2.tdm.com.mo/uploads/attachment/2021-03/a8fbac1841a5372178278304967c69fb.png"/>
@@ -47,7 +50,6 @@
   </programme>
   <programme start="20261210103000 +0800" stop="20261210104600 +0800" channel="澳視澳門 91台">
     <title lang="zh">重播放眼世界</title>
-    <live/>
   </programme>
   <programme start="20261210104600 +0800" stop="20261210105800 +0800" channel="澳視澳門 91台">
     <title lang="zh">重播新聞深度遊</title>
@@ -90,6 +92,7 @@
   </programme>
   <programme start="20261210152800 +0800" stop="20261210154000 +0800" channel="澳視澳門 91台">
     <title lang="zh">營商創新研究所</title>
+    <live/>
   </programme>
   <programme start="20261210154000 +0800" stop="20261210160000 +0800" channel="澳視澳門 91台">
     <title lang="zh">澳門早晨精華錄</title>
@@ -345,6 +348,7 @@
   </programme>
   <programme start="20261210153000 +0800" stop="20261210161000 +0800" channel="澳視葡文 92台">
     <title lang="zh">A Minha Geração</title>
+    <live/>
   </programme>
   <programme start="20261210161000 +0800" stop="20261210163500 +0800" channel="澳視葡文 92台">
     <title lang="zh">Crescendo Com TianTian T1 - T4</title>
@@ -459,7 +463,6 @@
   </programme>
   <programme start="20261210103000 +0800" stop="20261210110000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
-    <live/>
   </programme>
   <programme start="20261210110000 +0800" stop="20261210111200 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -514,6 +517,7 @@
   </programme>
   <programme start="20261210153000 +0800" stop="20261210160000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
+    <live/>
   </programme>
   <programme start="20261210160000 +0800" stop="20261210163000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -745,7 +749,6 @@
   </programme>
   <programme start="20261210092500 +0800" stop="20261210130000 +0800" channel="澳門體育 93台">
     <title lang="zh">直播2026世界羽毛球巡迴賽 – 總決賽：第二輪</title>
-    <live/>
   </programme>
   <programme start="20261210130000 +0800" stop="20261210130500 +0800" channel="澳門體育 93台">
     <title lang="zh">體育新聞</title>
@@ -755,6 +758,7 @@
   </programme>
   <programme start="20261210153000 +0800" stop="20261210161000 +0800" channel="澳門體育 93台">
     <title lang="zh">競健群英2026</title>
+    <live/>
   </programme>
   <programme start="20261210161000 +0800" stop="20261210174000 +0800" channel="澳門體育 93台">
     <title lang="zh">2026温布頓網球錦標賽：女單8強</title>
@@ -848,10 +852,10 @@
   </programme>
   <programme start="20261210100000 +0800" stop="20261210130400 +0800" channel="澳門綜藝 95台">
     <title lang="zh">好劇連場: 一起深呼吸</title>
-    <live/>
   </programme>
   <programme start="20261210130400 +0800" stop="20261210160500 +0800" channel="澳門綜藝 95台">
     <title lang="zh">好劇連場: 救了一萬次的你</title>
+    <live/>
   </programme>
   <programme start="20261210160500 +0800" stop="20261210162000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">詩詞有故事</title>
@@ -1014,7 +1018,6 @@
   </programme>
   <programme start="20261210103000 +0800" stop="20261210112000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">燦爛的風和海</title>
-    <live/>
   </programme>
   <programme start="20261210112000 +0800" stop="20261210115000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">美味緣是您</title>
@@ -1045,6 +1048,7 @@
   </programme>
   <programme start="20261210150000 +0800" stop="20261210155000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">葡語新聞</title>
+    <live/>
   </programme>
   <programme start="20261210155000 +0800" stop="20261210160500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">錫蘭王子東行記</title>
