@@ -1,6 +1,7 @@
 <?php
 // 定义要合并的XML文件列表
 $xmlFiles = [
+   '//./epgdongsenasia.xml',
    './epgkankanlive.xml',
    './epgkankantv.xml',
    './epglifetv.xml',
