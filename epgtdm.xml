@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="TDM-EPG-PHP7.4" generator-info-url="https://www.tdm.com.mo">
-  <channel id="國際視通ch4">
-    <display-name lang="zh">國際視通ch4</display-name>
-  </channel>
   <channel id="澳視澳門 91台">
     <display-name lang="zh">澳視澳門 91台</display-name>
     <icon src="https://cdn2.tdm.com.mo/uploads/attachment/2021-03/a8fbac1841a5372178278304967c69fb.png"/>
@@ -27,168 +24,12 @@
     <display-name lang="zh">澳門-Macau 96台</display-name>
     <icon src="https://cdn2.tdm.com.mo/uploads/attachment/2021-09/931a1b83173c0557b46f6b7343e7e9f2.png"/>
   </channel>
-  <programme start="20261210070000 +0800" stop="20261210075700 +0800" channel="澳視澳門 91台">
-    <title lang="zh">早晨新聞</title>
-  </programme>
-  <programme start="20261210075700 +0800" stop="20261210080000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">健康天天問</title>
-  </programme>
-  <programme start="20261210080000 +0800" stop="20261210090000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">澳門早晨</title>
-  </programme>
-  <programme start="20261210090000 +0800" stop="20261210090200 +0800" channel="澳視澳門 91台">
-    <title lang="zh">TDM 新視點</title>
-  </programme>
-  <programme start="20261210090200 +0800" stop="20261210092500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">熱鬧新聽力</title>
-  </programme>
-  <programme start="20261210092500 +0800" stop="20261210100000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">人類的記憶 ─ 中國的世界遺產 瑤池黃龍</title>
-  </programme>
-  <programme start="20261210100000 +0800" stop="20261210103000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210103000 +0800" stop="20261210104600 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播放眼世界</title>
-  </programme>
-  <programme start="20261210104600 +0800" stop="20261210105800 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播新聞深度遊</title>
-  </programme>
-  <programme start="20261210105800 +0800" stop="20261210111000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">營商創新研究所</title>
-  </programme>
-  <programme start="20261210111000 +0800" stop="20261210111500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">TDM 新視點</title>
-  </programme>
-  <programme start="20261210111500 +0800" stop="20261210122500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">今日宜加油</title>
-  </programme>
-  <programme start="20261210122500 +0800" stop="20261210124000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">四川非遺100 - 第五季</title>
-  </programme>
-  <programme start="20261210124000 +0800" stop="20261210125000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">故鄉與遠方</title>
-  </programme>
-  <programme start="20261210125000 +0800" stop="20261210131700 +0800" channel="澳視澳門 91台">
-    <title lang="zh">如何找到圖靈</title>
-  </programme>
-  <programme start="20261210131700 +0800" stop="20261210132400 +0800" channel="澳視澳門 91台">
-    <title lang="zh">育才成長  築新未來︰家長學堂</title>
-  </programme>
-  <programme start="20261210132400 +0800" stop="20261210133000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">午間天氣報告</title>
-  </programme>
-  <programme start="20261210133000 +0800" stop="20261210140000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">午間新聞</title>
-  </programme>
-  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">每日財經</title>
-  </programme>
-  <programme start="20261210150000 +0800" stop="20261210151600 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播放眼世界</title>
-  </programme>
-  <programme start="20261210151600 +0800" stop="20261210152800 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播新聞深度遊</title>
-  </programme>
-  <programme start="20261210152800 +0800" stop="20261210154000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">營商創新研究所</title>
-    <live/>
-  </programme>
-  <programme start="20261210154000 +0800" stop="20261210160000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">澳門早晨精華錄</title>
-  </programme>
-  <programme start="20261210160000 +0800" stop="20261210160500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">健康天天問</title>
-  </programme>
-  <programme start="20261210160500 +0800" stop="20261210163000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">兒童節目︰舒克貝塔 第2季</title>
-  </programme>
-  <programme start="20261210163000 +0800" stop="20261210165600 +0800" channel="澳視澳門 91台">
-    <title lang="zh">兒童節目︰妙奇變身少女第1季</title>
-  </programme>
-  <programme start="20261210165600 +0800" stop="20261210170000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">兒童節目︰萌浪兔 第2季</title>
-  </programme>
-  <programme start="20261210170000 +0800" stop="20261210180000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">兒童節目︰開心超人聯盟之平行時空大冒險 (第十八季)</title>
-  </programme>
-  <programme start="20261210180000 +0800" stop="20261210184300 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播動感教菁</title>
-  </programme>
-  <programme start="20261210184300 +0800" stop="20261210185000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">育才成長  築新未來︰家長學堂</title>
-  </programme>
-  <programme start="20261210185000 +0800" stop="20261210190000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">新聞提要</title>
-  </programme>
-  <programme start="20261210190000 +0800" stop="20261210195500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">澳視新聞</title>
-  </programme>
-  <programme start="20261210195500 +0800" stop="20261210200000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">天氣報告</title>
-  </programme>
-  <programme start="20261210200000 +0800" stop="20261210211000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">今日宜加油</title>
-  </programme>
-  <programme start="20261210211000 +0800" stop="20261210213300 +0800" channel="澳視澳門 91台">
-    <title lang="zh">Z世代 青年說第二季</title>
-  </programme>
-  <programme start="20261210213300 +0800" stop="20261210220000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">教煮CHILL 好玩</title>
-  </programme>
-  <programme start="20261210220000 +0800" stop="20261210223000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">普通話新聞</title>
-  </programme>
-  <programme start="20261210223000 +0800" stop="20261210231500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">十點半澳視縱橫︰風火台</title>
-  </programme>
-  <programme start="20261210231500 +0800" stop="20261210235000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">晚間新聞</title>
-  </programme>
-  <programme start="20261210235000 +0800" stop="20261211000100 +0800" channel="澳視澳門 91台">
-    <title lang="zh">體育新聞</title>
-  </programme>
-  <programme start="20261211000100 +0800" stop="20261211002700 +0800" channel="澳視澳門 91台">
-    <title lang="zh">灣區全媒睇</title>
-  </programme>
-  <programme start="20261211002700 +0800" stop="20261211004900 +0800" channel="澳視澳門 91台">
-    <title lang="zh">教煮CHILL 好玩</title>
-  </programme>
-  <programme start="20261211004900 +0800" stop="20261211012700 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播風火台</title>
-  </programme>
-  <programme start="20261211012700 +0800" stop="20261211023500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">今日宜加油</title>
-  </programme>
-  <programme start="20261211023500 +0800" stop="20261211025000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">Z世代 青年說第二季</title>
-  </programme>
-  <programme start="20261211025000 +0800" stop="20261211030000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">四川非遺100 - 第五季</title>
-  </programme>
-  <programme start="20261211030000 +0800" stop="20261211032500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">錄播普通話新聞</title>
-  </programme>
-  <programme start="20261211032500 +0800" stop="20261211040000 +0800" channel="澳視澳門 91台">
-    <title lang="zh">錄播晚間新聞</title>
-  </programme>
-  <programme start="20261211040000 +0800" stop="20261211042500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">教煮CHILL 好玩</title>
-  </programme>
-  <programme start="20261211042500 +0800" stop="20261211044700 +0800" channel="澳視澳門 91台">
-    <title lang="zh">澳門早晨精華錄</title>
-  </programme>
-  <programme start="20261211044700 +0800" stop="20261211052500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">重播風火台</title>
-  </programme>
-  <programme start="20261211052500 +0800" stop="20261211062500 +0800" channel="澳視澳門 91台">
-    <title lang="zh">七夜雪</title>
-  </programme>
   <programme start="20261211070000 +0800" stop="20261211080000 +0800" channel="澳視澳門 91台">
     <title lang="zh">早晨新聞</title>
   </programme>
   <programme start="20261211080000 +0800" stop="20261211090000 +0800" channel="澳視澳門 91台">
     <title lang="zh">澳門早晨</title>
+    <live/>
   </programme>
   <programme start="20261211090000 +0800" stop="20261211090200 +0800" channel="澳視澳門 91台">
     <title lang="zh">TDM 新視點</title>
@@ -340,57 +181,149 @@
   <programme start="20261212052500 +0800" stop="20261212062500 +0800" channel="澳視澳門 91台">
     <title lang="zh">七夜雪</title>
   </programme>
-  <programme start="20261210133000 +0800" stop="20261210143000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Telejornal RTPi (Diferido)</title>
+  <programme start="20261212070000 +0800" stop="20261212075700 +0800" channel="澳視澳門 91台">
+    <title lang="zh">早晨新聞</title>
   </programme>
-  <programme start="20261210143000 +0800" stop="20261210153000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">RTPi Directo</title>
+  <programme start="20261212075700 +0800" stop="20261212080000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">健康天天問</title>
   </programme>
-  <programme start="20261210153000 +0800" stop="20261210161000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">A Minha Geração</title>
-    <live/>
+  <programme start="20261212080000 +0800" stop="20261212090000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">澳門早晨</title>
   </programme>
-  <programme start="20261210161000 +0800" stop="20261210163500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Crescendo Com TianTian T1 - T4</title>
+  <programme start="20261212090000 +0800" stop="20261212090200 +0800" channel="澳視澳門 91台">
+    <title lang="zh">TDM 新視點</title>
   </programme>
-  <programme start="20261210163500 +0800" stop="20261210171000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Os Smurfs</title>
+  <programme start="20261212090200 +0800" stop="20261212094800 +0800" channel="澳視澳門 91台">
+    <title lang="zh">吃‧東西 2</title>
   </programme>
-  <programme start="20261210171000 +0800" stop="20261210173500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Nutri Ventures - Em busca dos 7 Reinos</title>
+  <programme start="20261212094800 +0800" stop="20261212100000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">5億年，岩石裡的生命奇跡</title>
   </programme>
-  <programme start="20261210173500 +0800" stop="20261210180000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Legend Quest</title>
+  <programme start="20261212100000 +0800" stop="20261212103000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">新聞報道</title>
   </programme>
-  <programme start="20261210180000 +0800" stop="20261210185000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Mania de Você (Repetição)</title>
+  <programme start="20261212103000 +0800" stop="20261212110000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">重播澳視新聞檔案</title>
   </programme>
-  <programme start="20261210185000 +0800" stop="20261210191500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Solteira e Boa Rapariga</title>
+  <programme start="20261212110000 +0800" stop="20261212111000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">育才成長  築新未來︰家長學堂</title>
   </programme>
-  <programme start="20261210191500 +0800" stop="20261210200000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">A Fazenda</title>
+  <programme start="20261212111000 +0800" stop="20261212111500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">TDM 新視點</title>
   </programme>
-  <programme start="20261210200000 +0800" stop="20261210205000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Telejornal</title>
+  <programme start="20261212111500 +0800" stop="20261212125000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">金色大道</title>
   </programme>
-  <programme start="20261210205000 +0800" stop="20261210212000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Foodwise T2 - Fim</title>
+  <programme start="20261212125000 +0800" stop="20261212130500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">考古者說</title>
   </programme>
-  <programme start="20261210212000 +0800" stop="20261210214500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Figuras Históricas de Macau 2</title>
+  <programme start="20261212130500 +0800" stop="20261212131200 +0800" channel="澳視澳門 91台">
+    <title lang="zh">神奇生物在哪裡</title>
   </programme>
-  <programme start="20261210214500 +0800" stop="20261210223500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Mania de Você</title>
+  <programme start="20261212131200 +0800" stop="20261212131700 +0800" channel="澳視澳門 91台">
+    <title lang="zh">“你問我答”粵澳法律直播間 </title>
   </programme>
-  <programme start="20261210223500 +0800" stop="20261210231000 +0800" channel="澳視葡文 92台">
-    <title lang="zh">TDM News</title>
+  <programme start="20261212131700 +0800" stop="20261212132400 +0800" channel="澳視澳門 91台">
+    <title lang="zh">2026世界大事記</title>
   </programme>
-  <programme start="20261210231000 +0800" stop="20261211000500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">Tudo É Economia</title>
+  <programme start="20261212132400 +0800" stop="20261212133000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">午間天氣報告</title>
   </programme>
-  <programme start="20261211000500 +0800" stop="20261211010500 +0800" channel="澳視葡文 92台">
-    <title lang="zh">RTPi Directo</title>
+  <programme start="20261212133000 +0800" stop="20261212140000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">午間新聞</title>
+  </programme>
+  <programme start="20261212140000 +0800" stop="20261212153400 +0800" channel="澳視澳門 91台">
+    <title lang="zh">白鹿原</title>
+  </programme>
+  <programme start="20261212153400 +0800" stop="20261212154000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">巧手時光</title>
+  </programme>
+  <programme start="20261212154000 +0800" stop="20261212160000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">澳門早晨精華錄</title>
+  </programme>
+  <programme start="20261212160000 +0800" stop="20261212160500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">健康天天問</title>
+  </programme>
+  <programme start="20261212160500 +0800" stop="20261212163000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">兒童節目︰舒克貝塔 第2季</title>
+  </programme>
+  <programme start="20261212163000 +0800" stop="20261212165600 +0800" channel="澳視澳門 91台">
+    <title lang="zh">兒童節目︰妙奇變身少女第1季</title>
+  </programme>
+  <programme start="20261212165600 +0800" stop="20261212170000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">兒童節目︰萌浪兔 第2季</title>
+  </programme>
+  <programme start="20261212170000 +0800" stop="20261212180000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">兒童節目︰開心超人聯盟 勇敢之城 1  棋獸傳奇 (第十九季)</title>
+  </programme>
+  <programme start="20261212180000 +0800" stop="20261212184300 +0800" channel="澳視澳門 91台">
+    <title lang="zh">重播動感教菁</title>
+  </programme>
+  <programme start="20261212184300 +0800" stop="20261212185000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">2026世界大事記</title>
+  </programme>
+  <programme start="20261212185000 +0800" stop="20261212190000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">新聞提要</title>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212195500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">澳視新聞</title>
+  </programme>
+  <programme start="20261212195500 +0800" stop="20261212200000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">天氣報告</title>
+  </programme>
+  <programme start="20261212200000 +0800" stop="20261212201000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">漫遊澳門．樂在各區</title>
+  </programme>
+  <programme start="20261212201000 +0800" stop="20261212203500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">愛上博物館</title>
+  </programme>
+  <programme start="20261212203500 +0800" stop="20261212212000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">非一般婚禮</title>
+  </programme>
+  <programme start="20261212212000 +0800" stop="20261212220000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">沃野千里</title>
+  </programme>
+  <programme start="20261212220000 +0800" stop="20261212223000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">普通話新聞</title>
+  </programme>
+  <programme start="20261212223000 +0800" stop="20261212231500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">十點半澳視縱橫︰財經雜誌</title>
+  </programme>
+  <programme start="20261212231500 +0800" stop="20261212235000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">晚間新聞</title>
+  </programme>
+  <programme start="20261212235000 +0800" stop="20261213000100 +0800" channel="澳視澳門 91台">
+    <title lang="zh">體育新聞</title>
+  </programme>
+  <programme start="20261213000100 +0800" stop="20261213013500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">白鹿原</title>
+  </programme>
+  <programme start="20261213013500 +0800" stop="20261213015500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">露天風情葡萄牙 第三季</title>
+  </programme>
+  <programme start="20261213015500 +0800" stop="20261213020000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">蟲出江湖</title>
+  </programme>
+  <programme start="20261213020000 +0800" stop="20261213022500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">愛上博物館</title>
+  </programme>
+  <programme start="20261213022500 +0800" stop="20261213030000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">沃野千里</title>
+  </programme>
+  <programme start="20261213030000 +0800" stop="20261213032500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">錄播普通話新聞</title>
+  </programme>
+  <programme start="20261213032500 +0800" stop="20261213040000 +0800" channel="澳視澳門 91台">
+    <title lang="zh">錄播晚間新聞</title>
+  </programme>
+  <programme start="20261213040000 +0800" stop="20261213044700 +0800" channel="澳視澳門 91台">
+    <title lang="zh">吃‧東西 2</title>
+  </programme>
+  <programme start="20261213044700 +0800" stop="20261213052500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">重播財經雜誌</title>
+  </programme>
+  <programme start="20261213052500 +0800" stop="20261213062500 +0800" channel="澳視澳門 91台">
+    <title lang="zh">金色大道</title>
   </programme>
   <programme start="20261211133000 +0800" stop="20261211143000 +0800" channel="澳視葡文 92台">
     <title lang="zh">Telejornal RTPi (Diferido)</title>
@@ -443,156 +376,59 @@
   <programme start="20261211235500 +0800" stop="20261212005500 +0800" channel="澳視葡文 92台">
     <title lang="zh">RTPi Directo</title>
   </programme>
-  <programme start="20261210065900 +0800" stop="20261210070000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">開台</title>
+  <programme start="20261212133000 +0800" stop="20261212143500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Telejornal RTPi (Diferido)</title>
   </programme>
-  <programme start="20261210070000 +0800" stop="20261210080000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">早晨新聞</title>
+  <programme start="20261212143500 +0800" stop="20261212151000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Emoções no Índico</title>
   </programme>
-  <programme start="20261210080000 +0800" stop="20261210090000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">澳門早晨</title>
+  <programme start="20261212151000 +0800" stop="20261212153000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Pocoyo T1</title>
   </programme>
-  <programme start="20261210090000 +0800" stop="20261210093000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">重播早晨新聞</title>
+  <programme start="20261212153000 +0800" stop="20261212154500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Senninha na Pista Maluca T1 - Fim</title>
   </programme>
-  <programme start="20261210093000 +0800" stop="20261210100000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">灣區全媒睇</title>
+  <programme start="20261212154500 +0800" stop="20261212160500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Snoopy no Espaço T1</title>
   </programme>
-  <programme start="20261210100000 +0800" stop="20261210103000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
+  <programme start="20261212160500 +0800" stop="20261212163000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Extreme Football T1</title>
   </programme>
-  <programme start="20261210103000 +0800" stop="20261210110000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
+  <programme start="20261212163000 +0800" stop="20261212170000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Sandra: The Fairytale Detective - Estreia</title>
   </programme>
-  <programme start="20261210110000 +0800" stop="20261210111200 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
+  <programme start="20261212170000 +0800" stop="20261212175500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Ásia</title>
   </programme>
-  <programme start="20261210111200 +0800" stop="20261210112000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">育才成長 築新未來： 青年事務所</title>
+  <programme start="20261212175500 +0800" stop="20261212183500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Hora dos Portugueses</title>
   </programme>
-  <programme start="20261210112000 +0800" stop="20261210113800 +0800" channel="澳門資訊 94台">
-    <title lang="zh">重播放眼世界</title>
+  <programme start="20261212183500 +0800" stop="20261212190000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">O Programa dos Barcos</title>
   </programme>
-  <programme start="20261210113800 +0800" stop="20261210115000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">重播新聞深度遊</title>
+  <programme start="20261212190000 +0800" stop="20261212200000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Ben Fogle e o Mundo Perdido de Monserrate - Fim</title>
   </programme>
-  <programme start="20261210115000 +0800" stop="20261210120000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">澳門早晨精華篇</title>
+  <programme start="20261212200000 +0800" stop="20261212205000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Telejornal</title>
   </programme>
-  <programme start="20261210120000 +0800" stop="20261210122000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
+  <programme start="20261212205000 +0800" stop="20261212213500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Parenthood: Uma História de Família T5</title>
   </programme>
-  <programme start="20261210122000 +0800" stop="20261210122700 +0800" channel="澳門資訊 94台">
-    <title lang="zh">育才成長 築新未來： 青年事務所</title>
+  <programme start="20261212213500 +0800" stop="20261212214500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Minha Terra, Minha Gente</title>
   </programme>
-  <programme start="20261210122700 +0800" stop="20261210123000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">街市情報</title>
+  <programme start="20261212214500 +0800" stop="20261212223500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Ritmos da Cidade - Fim</title>
   </programme>
-  <programme start="20261210123000 +0800" stop="20261210125000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
+  <programme start="20261212223500 +0800" stop="20261212231000 +0800" channel="澳視葡文 92台">
+    <title lang="zh">TDM News</title>
   </programme>
-  <programme start="20261210125000 +0800" stop="20261210130000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">四川非遺100（第三季）</title>
+  <programme start="20261212231000 +0800" stop="20261213004500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Christmas Is Canceled</title>
   </programme>
-  <programme start="20261210130000 +0800" stop="20261210131700 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210131700 +0800" stop="20261210132400 +0800" channel="澳門資訊 94台">
-    <title lang="zh">育才成長 築新未來： 青年事務所</title>
-  </programme>
-  <programme start="20261210132400 +0800" stop="20261210133000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">午間天氣報告</title>
-  </programme>
-  <programme start="20261210133000 +0800" stop="20261210140000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">午間新聞</title>
-  </programme>
-  <programme start="20261210140000 +0800" stop="20261210150000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">每日財經</title>
-  </programme>
-  <programme start="20261210150000 +0800" stop="20261210152500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210152500 +0800" stop="20261210153000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">街市情報</title>
-  </programme>
-  <programme start="20261210153000 +0800" stop="20261210160000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-    <live/>
-  </programme>
-  <programme start="20261210160000 +0800" stop="20261210163000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210163000 +0800" stop="20261210170000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210170000 +0800" stop="20261210172700 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210172700 +0800" stop="20261210173000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">健康天天問</title>
-  </programme>
-  <programme start="20261210173000 +0800" stop="20261210175000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210175000 +0800" stop="20261210180000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">育才成長 築新未來： 青年事務所</title>
-  </programme>
-  <programme start="20261210180000 +0800" stop="20261210180500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">新聞報道</title>
-  </programme>
-  <programme start="20261210180500 +0800" stop="20261210180700 +0800" channel="澳門資訊 94台">
-    <title lang="zh">TDM 新視點</title>
-  </programme>
-  <programme start="20261210180700 +0800" stop="20261210183200 +0800" channel="澳門資訊 94台">
-    <title lang="zh">澳門早晨精華錄</title>
-  </programme>
-  <programme start="20261210183200 +0800" stop="20261210190000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">灣區全媒睇</title>
-  </programme>
-  <programme start="20261210190000 +0800" stop="20261210195500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">澳視新聞</title>
-  </programme>
-  <programme start="20261210195500 +0800" stop="20261210195800 +0800" channel="澳門資訊 94台">
-    <title lang="zh">天氣報告</title>
-  </programme>
-  <programme start="20261210195800 +0800" stop="20261210200000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">TDM 新視點</title>
-  </programme>
-  <programme start="20261210200000 +0800" stop="20261210210000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">錄播澳視新聞</title>
-  </programme>
-  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">錄播澳視新聞</title>
-  </programme>
-  <programme start="20261210220000 +0800" stop="20261210223000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">普通話新聞</title>
-  </programme>
-  <programme start="20261210223000 +0800" stop="20261210231500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">十點半澳視縱橫：風火台</title>
-  </programme>
-  <programme start="20261210231500 +0800" stop="20261210235000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">晚間新聞</title>
-  </programme>
-  <programme start="20261210235000 +0800" stop="20261211000500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">體育新聞</title>
-  </programme>
-  <programme start="20261211000500 +0800" stop="20261211003500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">中國城市報道</title>
-  </programme>
-  <programme start="20261211003500 +0800" stop="20261211004500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">澳門早晨精華篇</title>
-  </programme>
-  <programme start="20261211004500 +0800" stop="20261211011500 +0800" channel="澳門資訊 94台">
-    <title lang="zh">錄播普通話新聞</title>
-  </programme>
-  <programme start="20261211011500 +0800" stop="20261211015000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">錄播晚間新聞</title>
-  </programme>
-  <programme start="20261211015000 +0800" stop="20261211020000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">重播體育新聞</title>
-  </programme>
-  <programme start="20261211020000 +0800" stop="20261211030000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">收台</title>
+  <programme start="20261213004500 +0800" stop="20261213014500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">RTPi Directo</title>
   </programme>
   <programme start="20261211065900 +0800" stop="20261211070000 +0800" channel="澳門資訊 94台">
     <title lang="zh">開台</title>
@@ -602,6 +438,7 @@
   </programme>
   <programme start="20261211080000 +0800" stop="20261211090000 +0800" channel="澳門資訊 94台">
     <title lang="zh">澳門早晨</title>
+    <live/>
   </programme>
   <programme start="20261211090000 +0800" stop="20261211093000 +0800" channel="澳門資訊 94台">
     <title lang="zh">重播早晨新聞</title>
@@ -744,65 +581,166 @@
   <programme start="20261212020000 +0800" stop="20261212030000 +0800" channel="澳門資訊 94台">
     <title lang="zh">收台</title>
   </programme>
-  <programme start="20261210092400 +0800" stop="20261210092500 +0800" channel="澳門體育 93台">
+  <programme start="20261212065900 +0800" stop="20261212070000 +0800" channel="澳門資訊 94台">
     <title lang="zh">開台</title>
   </programme>
-  <programme start="20261210092500 +0800" stop="20261210130000 +0800" channel="澳門體育 93台">
-    <title lang="zh">直播2026世界羽毛球巡迴賽 – 總決賽：第二輪</title>
+  <programme start="20261212070000 +0800" stop="20261212080000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">早晨新聞</title>
   </programme>
-  <programme start="20261210130000 +0800" stop="20261210130500 +0800" channel="澳門體育 93台">
+  <programme start="20261212080000 +0800" stop="20261212090000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">澳門早晨</title>
+  </programme>
+  <programme start="20261212090000 +0800" stop="20261212093000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">重播早晨新聞</title>
+  </programme>
+  <programme start="20261212093000 +0800" stop="20261212095500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">家家有求</title>
+  </programme>
+  <programme start="20261212095500 +0800" stop="20261212100000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">澳門早晨精華篇</title>
+  </programme>
+  <programme start="20261212100000 +0800" stop="20261212103000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212103000 +0800" stop="20261212110000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212110000 +0800" stop="20261212111200 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212111200 +0800" stop="20261212112000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">2026世界大事記</title>
+  </programme>
+  <programme start="20261212112000 +0800" stop="20261212115000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">重播澳視新聞檔案</title>
+  </programme>
+  <programme start="20261212115000 +0800" stop="20261212120000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">育才成長 築新未來： 青年事務所</title>
+  </programme>
+  <programme start="20261212120000 +0800" stop="20261212122000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212122000 +0800" stop="20261212122700 +0800" channel="澳門資訊 94台">
+    <title lang="zh">2026世界大事記</title>
+  </programme>
+  <programme start="20261212122700 +0800" stop="20261212123000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">街市情報</title>
+  </programme>
+  <programme start="20261212123000 +0800" stop="20261212125000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212125000 +0800" stop="20261212130000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">帶路行 - 斯里蘭卡篇</title>
+  </programme>
+  <programme start="20261212130000 +0800" stop="20261212131000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212131000 +0800" stop="20261212131700 +0800" channel="澳門資訊 94台">
+    <title lang="zh">營商創新研究所</title>
+  </programme>
+  <programme start="20261212131700 +0800" stop="20261212132400 +0800" channel="澳門資訊 94台">
+    <title lang="zh">2026世界大事記</title>
+  </programme>
+  <programme start="20261212132400 +0800" stop="20261212133000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">午間天氣報告</title>
+  </programme>
+  <programme start="20261212133000 +0800" stop="20261212140000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">午間新聞</title>
+  </programme>
+  <programme start="20261212140000 +0800" stop="20261212144800 +0800" channel="澳門資訊 94台">
+    <title lang="zh">改變世界的科技</title>
+  </programme>
+  <programme start="20261212144800 +0800" stop="20261212145400 +0800" channel="澳門資訊 94台">
+    <title lang="zh">澳門早晨精華篇</title>
+  </programme>
+  <programme start="20261212145400 +0800" stop="20261212150000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">“你問我答”粵澳法律直播間 </title>
+  </programme>
+  <programme start="20261212150000 +0800" stop="20261212152500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212152500 +0800" stop="20261212153000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">街市情報</title>
+  </programme>
+  <programme start="20261212153000 +0800" stop="20261212160000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212160000 +0800" stop="20261212163000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212163000 +0800" stop="20261212170000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212170000 +0800" stop="20261212172700 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212172700 +0800" stop="20261212173000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">健康天天問</title>
+  </programme>
+  <programme start="20261212173000 +0800" stop="20261212174200 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212174200 +0800" stop="20261212175000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">橫琴攻略</title>
+  </programme>
+  <programme start="20261212175000 +0800" stop="20261212180000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">2026世界大事記</title>
+  </programme>
+  <programme start="20261212180000 +0800" stop="20261212180500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">新聞報道</title>
+  </programme>
+  <programme start="20261212180500 +0800" stop="20261212180700 +0800" channel="澳門資訊 94台">
+    <title lang="zh">TDM 新視點</title>
+  </programme>
+  <programme start="20261212180700 +0800" stop="20261212183200 +0800" channel="澳門資訊 94台">
+    <title lang="zh">澳門早晨精華錄</title>
+  </programme>
+  <programme start="20261212183200 +0800" stop="20261212190000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">灣區全媒睇</title>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212195500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">澳視新聞</title>
+  </programme>
+  <programme start="20261212195500 +0800" stop="20261212195800 +0800" channel="澳門資訊 94台">
+    <title lang="zh">天氣報告</title>
+  </programme>
+  <programme start="20261212195800 +0800" stop="20261212200000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">TDM 新視點</title>
+  </programme>
+  <programme start="20261212200000 +0800" stop="20261212210000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">錄播澳視新聞</title>
+  </programme>
+  <programme start="20261212210000 +0800" stop="20261212220000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">錄播澳視新聞</title>
+  </programme>
+  <programme start="20261212220000 +0800" stop="20261212223000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">普通話新聞</title>
+  </programme>
+  <programme start="20261212223000 +0800" stop="20261212231500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">十點半澳視縱橫：財經雜誌</title>
+  </programme>
+  <programme start="20261212231500 +0800" stop="20261212235000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">晚間新聞</title>
+  </programme>
+  <programme start="20261212235000 +0800" stop="20261213000500 +0800" channel="澳門資訊 94台">
     <title lang="zh">體育新聞</title>
   </programme>
-  <programme start="20261210130500 +0800" stop="20261210153000 +0800" channel="澳門體育 93台">
-    <title lang="zh">直播2026世界羽毛球巡迴賽 – 總決賽：第二輪</title>
+  <programme start="20261213000500 +0800" stop="20261213003500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">中國城市報道</title>
   </programme>
-  <programme start="20261210153000 +0800" stop="20261210161000 +0800" channel="澳門體育 93台">
-    <title lang="zh">競健群英2026</title>
-    <live/>
+  <programme start="20261213003500 +0800" stop="20261213004500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">澳門早晨精華篇</title>
   </programme>
-  <programme start="20261210161000 +0800" stop="20261210174000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026温布頓網球錦標賽：女單8強</title>
+  <programme start="20261213004500 +0800" stop="20261213011500 +0800" channel="澳門資訊 94台">
+    <title lang="zh">錄播普通話新聞</title>
   </programme>
-  <programme start="20261210174000 +0800" stop="20261210184000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026年超級跑車錦標賽精華：第三集 - 墨爾本站</title>
+  <programme start="20261213011500 +0800" stop="20261213015000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">錄播晚間新聞</title>
   </programme>
-  <programme start="20261210184000 +0800" stop="20261210185000 +0800" channel="澳門體育 93台">
-    <title lang="zh">每周體育精華</title>
+  <programme start="20261213015000 +0800" stop="20261213020000 +0800" channel="澳門資訊 94台">
+    <title lang="zh">重播體育新聞</title>
   </programme>
-  <programme start="20261210185000 +0800" stop="20261210205000 +0800" channel="澳門體育 93台">
-    <title lang="zh">亞洲冠軍精英聯賽：柏克塔哥 對 泰拉克托</title>
-  </programme>
-  <programme start="20261210205000 +0800" stop="20261210210000 +0800" channel="澳門體育 93台">
-    <title lang="zh">體育新聞</title>
-  </programme>
-  <programme start="20261210210000 +0800" stop="20261210213000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026勒芒盃雜誌：第五集 銀石站</title>
-  </programme>
-  <programme start="20261210213000 +0800" stop="20261210223000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026世界盃小輪車賽精華：第四集 荷蘭站</title>
-  </programme>
-  <programme start="20261210223000 +0800" stop="20261210232000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026/2027歐洲冠軍聯賽精華</title>
-  </programme>
-  <programme start="20261210232000 +0800" stop="20261210233000 +0800" channel="澳門體育 93台">
-    <title lang="zh">體育新聞</title>
-  </programme>
-  <programme start="20261210233000 +0800" stop="20261211005000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026温布頓網球錦標賽：女單8強</title>
-  </programme>
-  <programme start="20261211005000 +0800" stop="20261211014000 +0800" channel="澳門體育 93台">
-    <title lang="zh">2026/2027歐洲聯賽及歐洲協會聯賽雜誌</title>
-  </programme>
-  <programme start="20261211014000 +0800" stop="20261211034500 +0800" channel="澳門體育 93台">
-    <title lang="zh">直播2026/2027 歐洲聯賽：馬賽 對 切爾達</title>
-  </programme>
-  <programme start="20261211034500 +0800" stop="20261211035500 +0800" channel="澳門體育 93台">
-    <title lang="zh">每周體育精華</title>
-  </programme>
-  <programme start="20261211035500 +0800" stop="20261211060000 +0800" channel="澳門體育 93台">
-    <title lang="zh">直播2026/2027 歐洲聯賽：AC米蘭 對 新特蘭</title>
-  </programme>
-  <programme start="20261211060000 +0800" stop="20261211070000 +0800" channel="澳門體育 93台">
+  <programme start="20261213020000 +0800" stop="20261213030000 +0800" channel="澳門資訊 94台">
     <title lang="zh">收台</title>
   </programme>
   <programme start="20261211092400 +0800" stop="20261211092500 +0800" channel="澳門體育 93台">
@@ -847,68 +785,52 @@
   <programme start="20261212010000 +0800" stop="20261212020000 +0800" channel="澳門體育 93台">
     <title lang="zh">收台</title>
   </programme>
-  <programme start="20261210095900 +0800" stop="20261210100000 +0800" channel="澳門綜藝 95台">
+  <programme start="20261212095900 +0800" stop="20261212100000 +0800" channel="澳門體育 93台">
     <title lang="zh">開台</title>
   </programme>
-  <programme start="20261210100000 +0800" stop="20261210130400 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">好劇連場: 一起深呼吸</title>
+  <programme start="20261212100000 +0800" stop="20261212105500 +0800" channel="澳門體育 93台">
+    <title lang="zh">愛知．名古屋第20屆亞運會：舉重女子77公斤級決賽</title>
   </programme>
-  <programme start="20261210130400 +0800" stop="20261210160500 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">好劇連場: 救了一萬次的你</title>
-    <live/>
+  <programme start="20261212105500 +0800" stop="20261212130000 +0800" channel="澳門體育 93台">
+    <title lang="zh">直播2026 WTT乒乓球年終總決賽：女單、男單8強</title>
   </programme>
-  <programme start="20261210160500 +0800" stop="20261210162000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">詩詞有故事</title>
+  <programme start="20261212130000 +0800" stop="20261212130500 +0800" channel="澳門體育 93台">
+    <title lang="zh">體育新聞</title>
   </programme>
-  <programme start="20261210162000 +0800" stop="20261210163500 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">風味百千萬</title>
+  <programme start="20261212130500 +0800" stop="20261212150000 +0800" channel="澳門體育 93台">
+    <title lang="zh">直播2026 WTT乒乓球年終總決賽：女單、男單8強</title>
   </programme>
-  <programme start="20261210163500 +0800" stop="20261210173000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">飯罪現場</title>
+  <programme start="20261212150000 +0800" stop="20261212154000 +0800" channel="澳門體育 93台">
+    <title lang="zh">環球體育</title>
   </programme>
-  <programme start="20261210173000 +0800" stop="20261210175800 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">澳門早晨精華錄</title>
+  <programme start="20261212154000 +0800" stop="20261212174000 +0800" channel="澳門體育 93台">
+    <title lang="zh">亞洲冠軍精英聯賽：艾華斯爾 對 伊蒂哈德</title>
   </programme>
-  <programme start="20261210175800 +0800" stop="20261210180000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">TDM 新視點</title>
+  <programme start="20261212174000 +0800" stop="20261212175500 +0800" channel="澳門體育 93台">
+    <title lang="zh">每周體育精華</title>
   </programme>
-  <programme start="20261210180000 +0800" stop="20261210182500 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">籃球旋風 第二季</title>
+  <programme start="20261212175500 +0800" stop="20261212205500 +0800" channel="澳門體育 93台">
+    <title lang="zh">直播2026 WTT乒乓球年終總決賽：女單、男單8強及混雙決賽</title>
   </programme>
-  <programme start="20261210182500 +0800" stop="20261210200000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">九部的檢察官</title>
+  <programme start="20261212205500 +0800" stop="20261212210000 +0800" channel="澳門體育 93台">
+    <title lang="zh">體育新聞</title>
   </programme>
-  <programme start="20261210200000 +0800" stop="20261210203000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">青春有歌</title>
+  <programme start="20261212210000 +0800" stop="20261212230000 +0800" channel="澳門體育 93台">
+    <title lang="zh">直播2026 WTT乒乓球年終總決賽：女單、男單8強及混雙決賽</title>
   </programme>
-  <programme start="20261210203000 +0800" stop="20261210212000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">街頭藝術挑戰</title>
+  <programme start="20261212230000 +0800" stop="20261212231000 +0800" channel="澳門體育 93台">
+    <title lang="zh">體育新聞</title>
   </programme>
-  <programme start="20261210212000 +0800" stop="20261210213500 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">風味百千萬</title>
+  <programme start="20261212231000 +0800" stop="20261213011500 +0800" channel="澳門體育 93台">
+    <title lang="zh">直播2026/2027西班牙甲組足球聯賽：維拉利爾  對  華歷簡奴</title>
   </programme>
-  <programme start="20261210213500 +0800" stop="20261210231000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">九部的檢察官</title>
+  <programme start="20261213011500 +0800" stop="20261213012500 +0800" channel="澳門體育 93台">
+    <title lang="zh">每周體育精華</title>
   </programme>
-  <programme start="20261210231000 +0800" stop="20261211000100 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">臥底旅行團 4.0</title>
+  <programme start="20261213012500 +0800" stop="20261213033000 +0800" channel="澳門體育 93台">
+    <title lang="zh">直播2026/2027西班牙甲組足球聯賽：馬拉加  對  巴塞羅那</title>
   </programme>
-  <programme start="20261211000100 +0800" stop="20261211013000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">電影: 詩人奶奶</title>
-  </programme>
-  <programme start="20261211013000 +0800" stop="20261211014000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">世界文化遺產短片</title>
-  </programme>
-  <programme start="20261211014000 +0800" stop="20261211034500 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">直播2026/2027歐洲協會聯賽: 費雷堡 對  彭拿典奈高斯</title>
-  </programme>
-  <programme start="20261211034500 +0800" stop="20261211035500 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">烈火，鮮血與旗幟</title>
-  </programme>
-  <programme start="20261211035500 +0800" stop="20261211060000 +0800" channel="澳門綜藝 95台">
-    <title lang="zh">直播2026/2027歐洲協會聯賽: 白禮頓  對  摩納哥</title>
-  </programme>
-  <programme start="20261211060000 +0800" stop="20261211070000 +0800" channel="澳門綜藝 95台">
+  <programme start="20261213033000 +0800" stop="20261213043000 +0800" channel="澳門體育 93台">
     <title lang="zh">收台</title>
   </programme>
   <programme start="20261211095900 +0800" stop="20261211100000 +0800" channel="澳門綜藝 95台">
@@ -959,141 +881,53 @@
   <programme start="20261212000100 +0800" stop="20261212010100 +0800" channel="澳門綜藝 95台">
     <title lang="zh">收台</title>
   </programme>
-  <programme start="20261210000200 +0800" stop="20261210010500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">莫桑比克的魅力</title>
+  <programme start="20261212092400 +0800" stop="20261212092500 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">開台</title>
   </programme>
-  <programme start="20261210010500 +0800" stop="20261210013500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">美味緣是您</title>
+  <programme start="20261212092500 +0800" stop="20261212153000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">直播2026世界羽毛球巡迴總決賽: - 4強</title>
   </programme>
-  <programme start="20261210013500 +0800" stop="20261210020500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">英語新聞</title>
+  <programme start="20261212153000 +0800" stop="20261212160500 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">秘色之城</title>
   </programme>
-  <programme start="20261210020500 +0800" stop="20261210025000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">葡語新聞</title>
+  <programme start="20261212160500 +0800" stop="20261212165500 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">九部的檢察官</title>
   </programme>
-  <programme start="20261210025000 +0800" stop="20261210031000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門早晨精華錄</title>
+  <programme start="20261212165500 +0800" stop="20261212190000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">直播2026-27 東亞超級籃球聯賽: 富邦勇士  對  昊駿</title>
   </programme>
-  <programme start="20261210031000 +0800" stop="20261210034000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">“葡”出個味蕾</title>
+  <programme start="20261212190000 +0800" stop="20261212194800 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">九部的檢察官</title>
   </programme>
-  <programme start="20261210034000 +0800" stop="20261210043000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">燦爛的風和海</title>
+  <programme start="20261212194800 +0800" stop="20261212195000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">TDM 新視點</title>
   </programme>
-  <programme start="20261210043000 +0800" stop="20261210044000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">國寶時刻</title>
+  <programme start="20261212195000 +0800" stop="20261212200000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">神秘蜀韻  百部川揚</title>
   </programme>
-  <programme start="20261210044000 +0800" stop="20261210053000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">葡語新聞</title>
+  <programme start="20261212200000 +0800" stop="20261212205000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">阿順有煮意</title>
   </programme>
-  <programme start="20261210053000 +0800" stop="20261210061000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">大國建造第三季﹕共同的建造</title>
+  <programme start="20261212205000 +0800" stop="20261212210000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">近在眼前</title>
   </programme>
-  <programme start="20261210061000 +0800" stop="20261210071000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">莫桑比克的魅力</title>
+  <programme start="20261212210000 +0800" stop="20261212214500 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">衣衣不捨</title>
   </programme>
-  <programme start="20261210071000 +0800" stop="20261210073000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門經典車小百科</title>
+  <programme start="20261212214500 +0800" stop="20261212220000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">石韻風華(第二季)</title>
   </programme>
-  <programme start="20261210073000 +0800" stop="20261210080000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">英語新聞</title>
+  <programme start="20261212220000 +0800" stop="20261212225000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">唐頓莊園 第五季</title>
   </programme>
-  <programme start="20261210080000 +0800" stop="20261210083000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">“葡”出個味蕾</title>
+  <programme start="20261212225000 +0800" stop="20261212230000 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">來宵夜吧</title>
   </programme>
-  <programme start="20261210083000 +0800" stop="20261210085500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門人澳門事</title>
+  <programme start="20261212230000 +0800" stop="20261213000100 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">青春有歌</title>
   </programme>
-  <programme start="20261210085500 +0800" stop="20261210092500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">灣區全媒睇</title>
-  </programme>
-  <programme start="20261210092500 +0800" stop="20261210094500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">放眼世界</title>
-  </programme>
-  <programme start="20261210094500 +0800" stop="20261210100000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">新聞深度遊</title>
-  </programme>
-  <programme start="20261210100000 +0800" stop="20261210103000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">粵語新聞</title>
-  </programme>
-  <programme start="20261210103000 +0800" stop="20261210112000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">燦爛的風和海</title>
-  </programme>
-  <programme start="20261210112000 +0800" stop="20261210115000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">美味緣是您</title>
-  </programme>
-  <programme start="20261210115000 +0800" stop="20261210122000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">“葡”出個味蕾</title>
-  </programme>
-  <programme start="20261210122000 +0800" stop="20261210124000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">放眼世界</title>
-  </programme>
-  <programme start="20261210124000 +0800" stop="20261210125500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">新聞深度遊</title>
-  </programme>
-  <programme start="20261210125500 +0800" stop="20261210133000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門經典車小百科</title>
-  </programme>
-  <programme start="20261210133000 +0800" stop="20261210135300 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門人澳門事</title>
-  </programme>
-  <programme start="20261210135300 +0800" stop="20261210140000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">家家有餸煮</title>
-  </programme>
-  <programme start="20261210140000 +0800" stop="20261210142500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">粵語新聞</title>
-  </programme>
-  <programme start="20261210142500 +0800" stop="20261210150000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">大國建造第三季﹕共同的建造</title>
-  </programme>
-  <programme start="20261210150000 +0800" stop="20261210155000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">葡語新聞</title>
-    <live/>
-  </programme>
-  <programme start="20261210155000 +0800" stop="20261210160500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">錫蘭王子東行記</title>
-  </programme>
-  <programme start="20261210160500 +0800" stop="20261210165500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">燦爛的風和海</title>
-  </programme>
-  <programme start="20261210165500 +0800" stop="20261210175500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">莫桑比克的魅力</title>
-  </programme>
-  <programme start="20261210175500 +0800" stop="20261210182500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">“葡”出個味蕾</title>
-  </programme>
-  <programme start="20261210182500 +0800" stop="20261210185000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門人澳門事</title>
-  </programme>
-  <programme start="20261210185000 +0800" stop="20261210191000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門早晨精華錄</title>
-  </programme>
-  <programme start="20261210191000 +0800" stop="20261210193000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">放眼世界</title>
-  </programme>
-  <programme start="20261210193000 +0800" stop="20261210194500 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">新聞深度遊</title>
-  </programme>
-  <programme start="20261210194500 +0800" stop="20261210200000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">鈷彩凝珍</title>
-  </programme>
-  <programme start="20261210200000 +0800" stop="20261210210000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">粵語新聞</title>
-  </programme>
-  <programme start="20261210210000 +0800" stop="20261210214000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">大國建造第三季﹕共同的建造</title>
-  </programme>
-  <programme start="20261210214000 +0800" stop="20261210220000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">AI 劇場 解夢人</title>
-  </programme>
-  <programme start="20261210220000 +0800" stop="20261210225000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">粵語新聞</title>
-  </programme>
-  <programme start="20261210225000 +0800" stop="20261210234000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">葡語新聞</title>
-  </programme>
-  <programme start="20261210234000 +0800" stop="20261211004000 +0800" channel="澳門-Macau 96台">
-    <title lang="zh">澳門人澳門事</title>
+  <programme start="20261213000100 +0800" stop="20261213010100 +0800" channel="澳門綜藝 95台">
+    <title lang="zh">收台</title>
   </programme>
   <programme start="20261211000200 +0800" stop="20261211010000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">莫桑比克的魅力</title>
@@ -1142,6 +976,7 @@
   </programme>
   <programme start="20261211080000 +0800" stop="20261211083000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">“葡”出個味蕾</title>
+    <live/>
   </programme>
   <programme start="20261211083000 +0800" stop="20261211085300 +0800" channel="澳門-Macau 96台">
     <title lang="zh">家家有本事</title>
@@ -1229,5 +1064,149 @@
   </programme>
   <programme start="20261211234000 +0800" stop="20261212004000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">家家有本事</title>
+  </programme>
+  <programme start="20261212000200 +0800" stop="20261212004800 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語體育</title>
+  </programme>
+  <programme start="20261212004800 +0800" stop="20261212010000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡文節目重溫 - 葡式烹飪</title>
+  </programme>
+  <programme start="20261212010000 +0800" stop="20261212013000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261212013000 +0800" stop="20261212020000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">英語新聞</title>
+  </programme>
+  <programme start="20261212020000 +0800" stop="20261212025000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261212025000 +0800" stop="20261212031000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳門早晨精華錄</title>
+  </programme>
+  <programme start="20261212031000 +0800" stop="20261212034000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261212034000 +0800" stop="20261212043000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">燦爛的風和海</title>
+  </programme>
+  <programme start="20261212043000 +0800" stop="20261212052000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261212052000 +0800" stop="20261212055300 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">絲路時間U Silk - 民以食為天</title>
+  </programme>
+  <programme start="20261212055300 +0800" stop="20261212060000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">國寶時刻</title>
+  </programme>
+  <programme start="20261212060000 +0800" stop="20261212064500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語體育</title>
+  </programme>
+  <programme start="20261212064500 +0800" stop="20261212070000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡文節目重溫 - 葡式烹飪</title>
+  </programme>
+  <programme start="20261212070000 +0800" stop="20261212072000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳門經典車小百科</title>
+  </programme>
+  <programme start="20261212072000 +0800" stop="20261212073000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">好書分享</title>
+  </programme>
+  <programme start="20261212073000 +0800" stop="20261212080000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">英語新聞</title>
+  </programme>
+  <programme start="20261212080000 +0800" stop="20261212083000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261212083000 +0800" stop="20261212085200 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">教煮CHILL 好玩</title>
+  </programme>
+  <programme start="20261212085200 +0800" stop="20261212092000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">灣區全媒睇</title>
+  </programme>
+  <programme start="20261212092000 +0800" stop="20261212095000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳視新聞檔案</title>
+  </programme>
+  <programme start="20261212095000 +0800" stop="20261212100000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">鈷彩凝珍</title>
+  </programme>
+  <programme start="20261212100000 +0800" stop="20261212103000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">粵語新聞</title>
+  </programme>
+  <programme start="20261212103000 +0800" stop="20261212112000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">燦爛的風和海</title>
+  </programme>
+  <programme start="20261212112000 +0800" stop="20261212115000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261212115000 +0800" stop="20261212122000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261212122000 +0800" stop="20261212125000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳視新聞檔案</title>
+  </programme>
+  <programme start="20261212125000 +0800" stop="20261212133000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳門經典車小百科</title>
+  </programme>
+  <programme start="20261212133000 +0800" stop="20261212135200 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">教煮CHILL 好玩</title>
+  </programme>
+  <programme start="20261212135200 +0800" stop="20261212140000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">時局綜觀-英文字幕版</title>
+  </programme>
+  <programme start="20261212140000 +0800" stop="20261212143000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">粵語新聞</title>
+  </programme>
+  <programme start="20261212143000 +0800" stop="20261212150000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261212150000 +0800" stop="20261212155000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261212155000 +0800" stop="20261212160500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">錫蘭王子東行記</title>
+  </programme>
+  <programme start="20261212160500 +0800" stop="20261212165500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">燦爛的風和海</title>
+  </programme>
+  <programme start="20261212165500 +0800" stop="20261212174000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語體育</title>
+  </programme>
+  <programme start="20261212174000 +0800" stop="20261212181000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261212181000 +0800" stop="20261212183000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳門經典車小百科</title>
+  </programme>
+  <programme start="20261212183000 +0800" stop="20261212184000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">時局綜觀-英文字幕版</title>
+  </programme>
+  <programme start="20261212184000 +0800" stop="20261212190000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳門早晨精華錄</title>
+  </programme>
+  <programme start="20261212190000 +0800" stop="20261212192300 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">教煮CHILL 好玩</title>
+  </programme>
+  <programme start="20261212192300 +0800" stop="20261212193000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">家家有餸煮</title>
+  </programme>
+  <programme start="20261212193000 +0800" stop="20261212200000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳視新聞檔案</title>
+  </programme>
+  <programme start="20261212200000 +0800" stop="20261212210000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">粵語新聞</title>
+  </programme>
+  <programme start="20261212210000 +0800" stop="20261212213000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">灣區全媒睇</title>
+  </programme>
+  <programme start="20261212213000 +0800" stop="20261212220000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261212220000 +0800" stop="20261212225000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">粵語新聞</title>
+  </programme>
+  <programme start="20261212225000 +0800" stop="20261212234000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261212234000 +0800" stop="20261213004000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">教煮CHILL 好玩</title>
   </programme>
 </tv>
