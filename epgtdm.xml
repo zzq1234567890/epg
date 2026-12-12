@@ -98,6 +98,7 @@
   </programme>
   <programme start="20261212170000 +0800" stop="20261212180000 +0800" channel="澳視澳門 91台">
     <title lang="zh">兒童節目︰開心超人聯盟 勇敢之城 1  棋獸傳奇 (第十九季)</title>
+    <live/>
   </programme>
   <programme start="20261212180000 +0800" stop="20261212184300 +0800" channel="澳視澳門 91台">
     <title lang="zh">重播動感教菁</title>
@@ -323,6 +324,7 @@
   </programme>
   <programme start="20261212170000 +0800" stop="20261212175500 +0800" channel="澳視葡文 92台">
     <title lang="zh">Ásia</title>
+    <live/>
   </programme>
   <programme start="20261212175500 +0800" stop="20261212183500 +0800" channel="澳視葡文 92台">
     <title lang="zh">Hora dos Portugueses</title>
@@ -509,6 +511,7 @@
   </programme>
   <programme start="20261212172700 +0800" stop="20261212173000 +0800" channel="澳門資訊 94台">
     <title lang="zh">健康天天問</title>
+    <live/>
   </programme>
   <programme start="20261212173000 +0800" stop="20261212174200 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -761,6 +764,7 @@
   </programme>
   <programme start="20261212154000 +0800" stop="20261212174000 +0800" channel="澳門體育 93台">
     <title lang="zh">亞洲冠軍精英聯賽：艾華斯爾 對 伊蒂哈德</title>
+    <live/>
   </programme>
   <programme start="20261212174000 +0800" stop="20261212175500 +0800" channel="澳門體育 93台">
     <title lang="zh">每周體育精華</title>
@@ -848,6 +852,7 @@
   </programme>
   <programme start="20261212165500 +0800" stop="20261212190000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">直播2026-27 東亞超級籃球聯賽: 富邦勇士  對  昊駿</title>
+    <live/>
   </programme>
   <programme start="20261212190000 +0800" stop="20261212194800 +0800" channel="澳門綜藝 95台">
     <title lang="zh">九部的檢察官</title>
@@ -953,7 +958,6 @@
   </programme>
   <programme start="20261212060000 +0800" stop="20261212064500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">葡語體育</title>
-    <live/>
   </programme>
   <programme start="20261212064500 +0800" stop="20261212070000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">葡文節目重溫 - 葡式烹飪</title>
@@ -1023,6 +1027,7 @@
   </programme>
   <programme start="20261212165500 +0800" stop="20261212174000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">葡語體育</title>
+    <live/>
   </programme>
   <programme start="20261212174000 +0800" stop="20261212181000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">拳心</title>
@@ -1062,5 +1067,146 @@
   </programme>
   <programme start="20261212234000 +0800" stop="20261213004000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">教煮CHILL 好玩</title>
+  </programme>
+  <programme start="20261213000200 +0800" stop="20261213003300 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">中國360°</title>
+  </programme>
+  <programme start="20261213003300 +0800" stop="20261213010500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">好豐味 2</title>
+  </programme>
+  <programme start="20261213010500 +0800" stop="20261213013000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261213013000 +0800" stop="20261213020000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">英語新聞</title>
+  </programme>
+  <programme start="20261213020000 +0800" stop="20261213025000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261213025000 +0800" stop="20261213031000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">澳門早晨精華錄</title>
+  </programme>
+  <programme start="20261213031000 +0800" stop="20261213034000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261213034000 +0800" stop="20261213043000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">燦爛的風和海</title>
+  </programme>
+  <programme start="20261213043000 +0800" stop="20261213044000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">國寶時刻</title>
+  </programme>
+  <programme start="20261213044000 +0800" stop="20261213053000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261213053000 +0800" stop="20261213060000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">絲路時間U Silk - 民以食為天</title>
+  </programme>
+  <programme start="20261213060000 +0800" stop="20261213063000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">中國360°</title>
+  </programme>
+  <programme start="20261213063000 +0800" stop="20261213065000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">好豐味 2</title>
+  </programme>
+  <programme start="20261213065000 +0800" stop="20261213070000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">好書分享</title>
+  </programme>
+  <programme start="20261213070000 +0800" stop="20261213073000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">無名的愛</title>
+  </programme>
+  <programme start="20261213073000 +0800" stop="20261213080000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">英語新聞</title>
+  </programme>
+  <programme start="20261213080000 +0800" stop="20261213081000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">時局綜觀-英文字幕版</title>
+  </programme>
+  <programme start="20261213081000 +0800" stop="20261213084000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261213084000 +0800" stop="20261213090300 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">家家有本事</title>
+  </programme>
+  <programme start="20261213090300 +0800" stop="20261213093000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">灣區全媒睇</title>
+  </programme>
+  <programme start="20261213093000 +0800" stop="20261213101000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261213101000 +0800" stop="20261213103500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">趨記茶餐廳</title>
+  </programme>
+  <programme start="20261213103500 +0800" stop="20261213112500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">燦爛的風和海</title>
+  </programme>
+  <programme start="20261213112500 +0800" stop="20261213115500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261213115500 +0800" stop="20261213122500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261213122500 +0800" stop="20261213130500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261213130500 +0800" stop="20261213133000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">無名的愛</title>
+  </programme>
+  <programme start="20261213133000 +0800" stop="20261213135500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">家家有本事</title>
+  </programme>
+  <programme start="20261213135500 +0800" stop="20261213140500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">時局綜觀-英文字幕版</title>
+  </programme>
+  <programme start="20261213140500 +0800" stop="20261213143000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">趨記茶餐廳</title>
+  </programme>
+  <programme start="20261213143000 +0800" stop="20261213150000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261213150000 +0800" stop="20261213155000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261213155000 +0800" stop="20261213160500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">錫蘭王子東行記</title>
+  </programme>
+  <programme start="20261213160500 +0800" stop="20261213165500 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">燦爛的風和海</title>
+  </programme>
+  <programme start="20261213165500 +0800" stop="20261213173000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">中國360°</title>
+  </programme>
+  <programme start="20261213173000 +0800" stop="20261213180000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">拳心</title>
+  </programme>
+  <programme start="20261213180000 +0800" stop="20261213183000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">無名的愛</title>
+  </programme>
+  <programme start="20261213183000 +0800" stop="20261213185200 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">趨記茶餐廳</title>
+  </programme>
+  <programme start="20261213185200 +0800" stop="20261213190000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">時局綜觀-英文字幕版</title>
+  </programme>
+  <programme start="20261213190000 +0800" stop="20261213192200 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">家家有本事</title>
+  </programme>
+  <programme start="20261213192200 +0800" stop="20261213200000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">財經雜誌</title>
+  </programme>
+  <programme start="20261213200000 +0800" stop="20261213210000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">粵語新聞</title>
+  </programme>
+  <programme start="20261213210000 +0800" stop="20261213213000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">灣區全媒睇</title>
+  </programme>
+  <programme start="20261213213000 +0800" stop="20261213220000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
+  </programme>
+  <programme start="20261213220000 +0800" stop="20261213225000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">粵語新聞</title>
+  </programme>
+  <programme start="20261213225000 +0800" stop="20261213234000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">葡語新聞</title>
+  </programme>
+  <programme start="20261213234000 +0800" stop="20261214004000 +0800" channel="澳門-Macau 96台">
+    <title lang="zh">家家有本事</title>
   </programme>
 </tv>
