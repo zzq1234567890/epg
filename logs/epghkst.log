@@ -1,4 +1,4 @@
-RTHK tv31 20261214: 41 programmes
+RTHK tv31 20261214: 42 programmes
 RTHK tv31 20261215: 43 programmes
 RTHK tv32 20261214: 59 programmes
 RTHK tv32 20261215: 56 programmes
@@ -72,9 +72,12 @@ RTHK tv35 20261215: 45 programmes
 <title lang="zh">千禧年代</title>
 <desc lang="zh">千禧年代 12月14日</desc>
 </programme>
-<programme channel="香港電台31" start="20261214093000 +0800" stop="20261214120000 +0800">
+<programme channel="香港電台31" start="20261214093000 +0800" stop="20261214114900 +0800">
 <title lang="zh">中共二十屆五中全會精神宣講會</title>
 <desc lang="zh">中共二十屆五中全會精神宣講會</desc>
+</programme>
+<programme channel="香港電台31" start="20261214114900 +0800" stop="20261214120000 +0800">
+<title lang="zh">生活．健康．資訊</title>
 </programme>
 <programme channel="香港電台31" start="20261214120000 +0800" stop="20261214123000 +0800">
 <title lang="zh">習近平的文化情緣</title>
@@ -333,6 +336,7 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214000000 +0800" stop="20261214073500 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214073500 +0800" stop="20261214074000 +0800">
 <title lang="zh">政正關你事</title>
@@ -340,6 +344,7 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214074000 +0800" stop="20261214080500 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214080500 +0800" stop="20261214100000 +0800">
 <title lang="zh">千禧年代</title>
@@ -347,6 +352,7 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214100000 +0800" stop="20261214100500 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214100500 +0800" stop="20261214103000 +0800">
 <title lang="zh">灣區全媒睇</title>
@@ -354,6 +360,7 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214103000 +0800" stop="20261214103500 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214103500 +0800" stop="20261214110000 +0800">
 <title lang="zh">鏗鏘集</title>
@@ -364,6 +371,7 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214111000 +0800" stop="20261214112000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214112000 +0800" stop="20261214113000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -373,12 +381,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214114000 +0800" stop="20261214120000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214120000 +0800" stop="20261214121000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214121000 +0800" stop="20261214122000 +0800">
-<title lang="zh">生活．健康．資訊</title>
+<title lang="zh">本地新聞</title>
+<desc lang="zh">本地新聞</desc>
 </programme>
 <programme channel="香港電台32" start="20261214122000 +0800" stop="20261214123000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -388,12 +398,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214124000 +0800" stop="20261214130000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214130000 +0800" stop="20261214130700 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214130700 +0800" stop="20261214132000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214132000 +0800" stop="20261214133000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -403,12 +415,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214133700 +0800" stop="20261214140000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214140000 +0800" stop="20261214141000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214141000 +0800" stop="20261214142000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214142000 +0800" stop="20261214143000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -418,12 +432,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214144000 +0800" stop="20261214150000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214150000 +0800" stop="20261214151000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214151000 +0800" stop="20261214152000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214152000 +0800" stop="20261214153000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -433,12 +449,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214154000 +0800" stop="20261214160000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214160000 +0800" stop="20261214161000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214161000 +0800" stop="20261214162000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214162000 +0800" stop="20261214163000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -448,12 +466,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214164000 +0800" stop="20261214170000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214170000 +0800" stop="20261214171000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214171000 +0800" stop="20261214172000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214172000 +0800" stop="20261214173000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -463,12 +483,14 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214174000 +0800" stop="20261214180000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214180000 +0800" stop="20261214181000 +0800">
 <title lang="zh">新聞簡報</title>
 </programme>
 <programme channel="香港電台32" start="20261214181000 +0800" stop="20261214182000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214182000 +0800" stop="20261214183000 +0800">
 <title lang="zh">國寶時刻 – 精裝版</title>
@@ -478,6 +500,7 @@ RTHK tv35 20261215: 45 programmes
 </programme>
 <programme channel="香港電台32" start="20261214184000 +0800" stop="20261214190000 +0800">
 <title lang="zh">生活．健康．資訊</title>
+<desc lang="zh">生活．健康．資訊</desc>
 </programme>
 <programme channel="香港電台32" start="20261214190000 +0800" stop="20261214193000 +0800">
 <title lang="zh">新聞天地</title>
