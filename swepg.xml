@@ -5958,6 +5958,12 @@
   <programme start="20261215000500 +0800" stop="20261215010500 +0800" channel="澳视葡文 92台">
     <title lang="zh">RTPi Directo</title>
   </programme>
+  <programme start="20261215103000 +0800" stop="20261215110500 +0800" channel="澳视葡文 92台">
+    <title lang="zh">Conferência de Imprensa do Conselho Executivo (Directo)</title>
+  </programme>
+  <programme start="20261215110500 +0800" stop="20261215133000 +0800" channel="澳视葡文 92台">
+    <title lang="zh">RTPi Directo</title>
+  </programme>
   <programme start="20261215133000 +0800" stop="20261215143000 +0800" channel="澳视葡文 92台">
     <title lang="zh">Telejornal RTPi (Diferido)</title>
   </programme>
@@ -7152,6 +7158,7 @@
   </programme>
   <programme start="20261214183000 +0800" stop="20261214190000 +0800" channel="香港电台31">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261214190000 +0800" stop="20261214193000 +0800" channel="香港电台31">
     <title lang="zh">新闻天地</title>
@@ -7189,6 +7196,7 @@
   </programme>
   <programme start="20261214233000 +0800" stop="20261215000000 +0800" channel="香港电台31">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261215000000 +0800" stop="20261215003000 +0800" channel="香港电台31">
     <title lang="zh">湾区全媒睇</title>
@@ -7228,6 +7236,7 @@
   </programme>
   <programme start="20261215060000 +0800" stop="20261215063000 +0800" channel="香港电台31">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261215063000 +0800" stop="20261215065000 +0800" channel="香港电台31">
     <title lang="zh">BobieLand</title>
@@ -7292,6 +7301,7 @@
   </programme>
   <programme start="20261215160500 +0800" stop="20261215163000 +0800" channel="香港电台31">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261215163000 +0800" stop="20261215165000 +0800" channel="香港电台31">
     <title lang="zh">BobieLand</title>
@@ -7528,6 +7538,7 @@
   </programme>
   <programme start="20261214201500 +0800" stop="20261214210000 +0800" channel="香港电台32">
     <title lang="zh">时事脉动</title>
+    <desc lang="zh">时事脉动 (英语)</desc>
   </programme>
   <programme start="20261214210000 +0800" stop="20261214213000 +0800" channel="香港电台32">
     <title lang="zh">铿锵集</title>
@@ -7543,6 +7554,7 @@
   </programme>
   <programme start="20261214220500 +0800" stop="20261214223000 +0800" channel="香港电台32">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261214223000 +0800" stop="20261214230000 +0800" channel="香港电台32">
     <title lang="zh">亚太广播联盟机械人大赛2026</title>
@@ -7554,9 +7566,11 @@
   </programme>
   <programme start="20261214233000 +0800" stop="20261215000000 +0800" channel="香港电台32">
     <title lang="zh">时事脉动</title>
+    <desc lang="zh">时事脉动 (英语)</desc>
   </programme>
   <programme start="20261215000000 +0800" stop="20261215001000 +0800" channel="香港电台32">
     <title lang="zh">时事脉动</title>
+    <desc lang="zh">时事脉动 (英语)</desc>
   </programme>
   <programme start="20261215001000 +0800" stop="20261215003500 +0800" channel="香港电台32">
     <title lang="zh">铿锵集</title>
@@ -7572,6 +7586,7 @@
   </programme>
   <programme start="20261215013000 +0800" stop="20261215020000 +0800" channel="香港电台32">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261215020000 +0800" stop="20261215073500 +0800" channel="香港电台32">
     <title lang="zh">生活．健康．资讯</title>
@@ -7599,6 +7614,7 @@
   </programme>
   <programme start="20261215103500 +0800" stop="20261215110000 +0800" channel="香港电台32">
     <title lang="zh">凝聚香港</title>
+    <desc lang="zh">第一千一百七十一集</desc>
   </programme>
   <programme start="20261215110000 +0800" stop="20261215111000 +0800" channel="香港电台32">
     <title lang="zh">新闻简报</title>

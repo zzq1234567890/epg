@@ -104,7 +104,6 @@
   </programme>
   <programme start="20261214174500 +0800" stop="20261214180000 +0800" channel="澳視澳門 91台">
     <title lang="zh">詩詞有故事</title>
-    <live/>
   </programme>
   <programme start="20261214180000 +0800" stop="20261214184300 +0800" channel="澳視澳門 91台">
     <title lang="zh">動感教菁</title>
@@ -117,6 +116,7 @@
   </programme>
   <programme start="20261214190000 +0800" stop="20261214195500 +0800" channel="澳視澳門 91台">
     <title lang="zh">澳視新聞</title>
+    <live/>
   </programme>
   <programme start="20261214195500 +0800" stop="20261214200000 +0800" channel="澳視澳門 91台">
     <title lang="zh">天氣報告</title>
@@ -354,7 +354,6 @@
   </programme>
   <programme start="20261214174000 +0800" stop="20261214181500 +0800" channel="澳視葡文 92台">
     <title lang="zh">Solteira e Boa Rapariga - Fim</title>
-    <live/>
   </programme>
   <programme start="20261214181500 +0800" stop="20261214184500 +0800" channel="澳視葡文 92台">
     <title lang="zh">Passado em Foco: A Cultura da Cidade - Música Cantonense em Macau</title>
@@ -364,6 +363,7 @@
   </programme>
   <programme start="20261214191500 +0800" stop="20261214200000 +0800" channel="澳視葡文 92台">
     <title lang="zh">A Fazenda</title>
+    <live/>
   </programme>
   <programme start="20261214200000 +0800" stop="20261214205000 +0800" channel="澳視葡文 92台">
     <title lang="zh">Telejornal</title>
@@ -381,6 +381,12 @@
     <title lang="zh">Trio D'Ataque</title>
   </programme>
   <programme start="20261215000500 +0800" stop="20261215010500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">RTPi Directo</title>
+  </programme>
+  <programme start="20261215103000 +0800" stop="20261215110500 +0800" channel="澳視葡文 92台">
+    <title lang="zh">Conferência de Imprensa do Conselho Executivo (Directo)</title>
+  </programme>
+  <programme start="20261215110500 +0800" stop="20261215133000 +0800" channel="澳視葡文 92台">
     <title lang="zh">RTPi Directo</title>
   </programme>
   <programme start="20261215133000 +0800" stop="20261215143000 +0800" channel="澳視葡文 92台">
@@ -511,7 +517,6 @@
   </programme>
   <programme start="20261214173000 +0800" stop="20261214175000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
-    <live/>
   </programme>
   <programme start="20261214175000 +0800" stop="20261214180000 +0800" channel="澳門資訊 94台">
     <title lang="zh">2026世界大事記</title>
@@ -533,6 +538,7 @@
   </programme>
   <programme start="20261214190000 +0800" stop="20261214195500 +0800" channel="澳門資訊 94台">
     <title lang="zh">澳視新聞</title>
+    <live/>
   </programme>
   <programme start="20261214195500 +0800" stop="20261214195800 +0800" channel="澳門資訊 94台">
     <title lang="zh">天氣報告</title>
@@ -734,13 +740,13 @@
   </programme>
   <programme start="20261214173000 +0800" stop="20261214183000 +0800" channel="澳門體育 93台">
     <title lang="zh">2026年超級跑車錦標賽精華：第四集 - 墨爾本站</title>
-    <live/>
   </programme>
   <programme start="20261214183000 +0800" stop="20261214190000 +0800" channel="澳門體育 93台">
     <title lang="zh">2026勒芒盃雜誌：第六集 波爾堤莫站</title>
   </programme>
   <programme start="20261214190000 +0800" stop="20261214200000 +0800" channel="澳門體育 93台">
     <title lang="zh">2026 國際單車聯盟世界錦標賽精華</title>
+    <live/>
   </programme>
   <programme start="20261214200000 +0800" stop="20261214205000 +0800" channel="澳門體育 93台">
     <title lang="zh">環球體育</title>
@@ -813,7 +819,6 @@
   </programme>
   <programme start="20261214173000 +0800" stop="20261214175800 +0800" channel="澳門綜藝 95台">
     <title lang="zh">澳門早晨精華錄</title>
-    <live/>
   </programme>
   <programme start="20261214175800 +0800" stop="20261214180000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">TDM 新視點</title>
@@ -823,6 +828,7 @@
   </programme>
   <programme start="20261214182500 +0800" stop="20261214200000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">遇見你，真香</title>
+    <live/>
   </programme>
   <programme start="20261214200000 +0800" stop="20261214210500 +0800" channel="澳門綜藝 95台">
     <title lang="zh">小小少年</title>
@@ -982,7 +988,6 @@
   </programme>
   <programme start="20261214165500 +0800" stop="20261214175500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">莫桑比克的魅力</title>
-    <live/>
   </programme>
   <programme start="20261214175500 +0800" stop="20261214182500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">拳心</title>
@@ -998,6 +1003,7 @@
   </programme>
   <programme start="20261214192200 +0800" stop="20261214200000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">中國城市動態</title>
+    <live/>
   </programme>
   <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">粵語新聞</title>
