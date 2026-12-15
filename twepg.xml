@@ -1,7 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
+  <channel id="東森亞洲衛視台">
+    <display-name lang="">東森亞洲衛視台</display-name>
+  </channel>
   <channel id="看看新聞直播">
     <display-name lang="zh">看看新聞直播</display-name>
+  </channel>
+  <channel id="北京衛視">
+    <display-name lang="zh">北京衛視</display-name>
+  </channel>
+  <channel id="北京文藝">
+    <display-name lang="zh">北京文藝</display-name>
+  </channel>
+  <channel id="北京紀實科教">
+    <display-name lang="zh">北京紀實科教</display-name>
+  </channel>
+  <channel id="北京影視">
+    <display-name lang="zh">北京影視</display-name>
+  </channel>
+  <channel id="北京財經">
+    <display-name lang="zh">北京財經</display-name>
+  </channel>
+  <channel id="北京體育休閒">
+    <display-name lang="zh">北京體育休閒</display-name>
+  </channel>
+  <channel id="北京生活">
+    <display-name lang="zh">北京生活</display-name>
+  </channel>
+  <channel id="北京新聞">
+    <display-name lang="zh">北京新聞</display-name>
+  </channel>
+  <channel id="北京卡酷少兒">
+    <display-name lang="zh">北京卡酷少兒</display-name>
   </channel>
   <channel id="上海東方衛視">
     <display-name lang="">上海東方衛視</display-name>
@@ -872,9 +902,6 @@
   </channel>
   <channel id="cgtn英文記錄片">
     <display-name lang="zh">cgtn英文記錄片</display-name>
-  </channel>
-  <channel id="北京衛視">
-    <display-name lang="zh">北京衛視</display-name>
   </channel>
   <channel id="東方衛視">
     <display-name lang="zh">東方衛視</display-name>
@@ -4632,6 +4659,366 @@
   <channel id="GOLF CHANNEL">
     <display-name lang="">GOLF CHANNEL</display-name>
   </channel>
+  <programme start="20261214060000 +0800" stop="20261214070000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261214070000 +0800" stop="20261214080000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261214080000 +0800" stop="20261214090000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261214090000 +0800" stop="20261214100000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261214100000 +0800" stop="20261214110000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261214110000 +0800" stop="20261214120000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261214120000 +0800" stop="20261214130000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261214130000 +0800" stop="20261214140000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261214140000 +0800" stop="20261214150000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261214150000 +0800" stop="20261214160000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261214160000 +0800" stop="20261214170000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261214170000 +0800" stop="20261214180000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261214180000 +0800" stop="20261214190000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261214190000 +0800" stop="20261214200000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261214210000 +0800" stop="20261214220000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261214220000 +0800" stop="20261214230000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261214230000 +0800" stop="20261215000000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261215000000 +0800" stop="20261215010000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261215010000 +0800" stop="20261215020000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261215020000 +0800" stop="20261215030000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261215030000 +0800" stop="20261215040000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261215040000 +0800" stop="20261215050000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261215050000 +0800" stop="20261215060000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261215060000 +0800" stop="20261215070000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261215070000 +0800" stop="20261215080000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261215080000 +0800" stop="20261215090000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261215090000 +0800" stop="20261215100000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261215100000 +0800" stop="20261215110000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261215110000 +0800" stop="20261215120000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215130000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215140000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261215140000 +0800" stop="20261215150000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261215150000 +0800" stop="20261215160000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261215160000 +0800" stop="20261215170000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261215170000 +0800" stop="20261215180000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261215180000 +0800" stop="20261215190000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215200000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261215210000 +0800" stop="20261215220000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261215220000 +0800" stop="20261215230000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261215230000 +0800" stop="20261216000000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261216000000 +0800" stop="20261216010000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261216010000 +0800" stop="20261216020000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261216020000 +0800" stop="20261216030000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261216030000 +0800" stop="20261216040000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261216040000 +0800" stop="20261216050000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261216050000 +0800" stop="20261216060000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216070000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261216070000 +0800" stop="20261216080000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261216080000 +0800" stop="20261216090000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261216090000 +0800" stop="20261216100000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261216100000 +0800" stop="20261216110000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261216110000 +0800" stop="20261216120000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261216120000 +0800" stop="20261216130000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261216130000 +0800" stop="20261216140000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261216140000 +0800" stop="20261216150000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261216150000 +0800" stop="20261216160000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261216160000 +0800" stop="20261216170000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261216170000 +0800" stop="20261216180000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261216180000 +0800" stop="20261216190000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261216190000 +0800" stop="20261216200000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261216200000 +0800" stop="20261216210000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261216210000 +0800" stop="20261216220000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261216220000 +0800" stop="20261216230000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261216230000 +0800" stop="20261217000000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261217000000 +0800" stop="20261217010000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261217010000 +0800" stop="20261217020000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261217020000 +0800" stop="20261217030000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261217030000 +0800" stop="20261217040000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261217040000 +0800" stop="20261217050000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261217050000 +0800" stop="20261217060000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261217070000 +0800" stop="20261217080000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261217080000 +0800" stop="20261217090000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261217090000 +0800" stop="20261217100000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261217100000 +0800" stop="20261217110000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261217110000 +0800" stop="20261217120000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217130000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217140000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217150000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217160000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217170000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217190000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217220000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217230000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261218000000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261218000000 +0800" stop="20261218010000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261218010000 +0800" stop="20261218020000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261218020000 +0800" stop="20261218030000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261218030000 +0800" stop="20261218040000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261218040000 +0800" stop="20261218050000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261218050000 +0800" stop="20261218060000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261218060000 +0800" stop="20261218070000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261218080000 +0800" stop="20261218090000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261218090000 +0800" stop="20261218100000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261218100000 +0800" stop="20261218110000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261218110000 +0800" stop="20261218120000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261218120000 +0800" stop="20261218130000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261218130000 +0800" stop="20261218140000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261218150000 +0800" stop="20261218160000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261218160000 +0800" stop="20261218170000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261218170000 +0800" stop="20261218180000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261218180000 +0800" stop="20261218190000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261218190000 +0800" stop="20261218200000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261218210000 +0800" stop="20261218220000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261218220000 +0800" stop="20261218230000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261218230000 +0800" stop="20261219000000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261219000000 +0800" stop="20261219010000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261219010000 +0800" stop="20261219020000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261219020000 +0800" stop="20261219030000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261219030000 +0800" stop="20261219040000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261219040000 +0800" stop="20261219050000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261219050000 +0800" stop="20261219060000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
   <programme start="20261215100000 +0800" stop="20261215120000 +0800" channel="看看新聞直播">
     <title lang="zh">國新辦｜介紹2026年11月份國民經濟執行情況</title>
     <desc lang="zh">國新辦｜介紹2026年11月份國民經濟執行情況</desc>
@@ -4643,6 +5030,1947 @@
   <programme start="20261216140000 +0800" stop="20261216160000 +0800" channel="看看新聞直播">
     <title lang="zh">原創海外路路通 | 寒假"開箱"計劃：從微科研到牛劍申請</title>
     <desc lang="zh">原創海外路路通 | 寒假"開箱"計劃：從微科研到牛劍申請</desc>
+  </programme>
+  <programme start="20261215000900 +0800" stop="20261215011100 +0800" channel="北京衛視">
+    <title lang="zh">養生堂（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215011200 +0800" stop="20261215014030 +0800" channel="北京衛視">
+    <title lang="zh">紀錄片《不期而玉》（一）</title>
+  </programme>
+  <programme start="20261215014100 +0800" stop="20261215021930 +0800" channel="北京衛視">
+    <title lang="zh">檔案</title>
+  </programme>
+  <programme start="20261215021900 +0800" stop="20261215025400 +0800" channel="北京衛視">
+    <title lang="zh">檔案</title>
+  </programme>
+  <programme start="20261215025400 +0800" stop="20261215033637 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》30集劇：今生有你（18）</title>
+  </programme>
+  <programme start="20261215033700 +0800" stop="20261215041937 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》30集劇：今生有你（19）</title>
+  </programme>
+  <programme start="20261215041900 +0800" stop="20261215050137 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》30集劇：今生有你（20）</title>
+  </programme>
+  <programme start="20261215050200 +0800" stop="20261215050625 +0800" channel="北京衛視">
+    <title lang="zh">最美北京我的家</title>
+  </programme>
+  <programme start="20261215050500 +0800" stop="20261215052500 +0800" channel="北京衛視">
+    <title lang="zh">法治進行時（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215052500 +0800" stop="20261215053000 +0800" channel="北京衛視">
+    <title lang="zh">最美北京我的家</title>
+  </programme>
+  <programme start="20261215053300 +0800" stop="20261215055300 +0800" channel="北京衛視">
+    <title lang="zh">法治進行時（2026-12-15）</title>
+  </programme>
+  <programme start="20261215055500 +0800" stop="20261215065700 +0800" channel="北京衛視">
+    <title lang="zh">養生堂（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215070000 +0800" stop="20261215090000 +0800" channel="北京衛視">
+    <title lang="zh">北京您早（直播）</title>
+  </programme>
+  <programme start="20261215090300 +0800" stop="20261215094607 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》46集劇：康熙王朝（7）</title>
+  </programme>
+  <programme start="20261215094800 +0800" stop="20261215103113 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》46集劇：康熙王朝（8）</title>
+  </programme>
+  <programme start="20261215103500 +0800" stop="20261215111800 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》46集劇：康熙王朝（9）</title>
+  </programme>
+  <programme start="20261215111800 +0800" stop="20261215114800 +0800" channel="北京衛視">
+    <title lang="zh">大國醫者（247）（2026-12-15）</title>
+  </programme>
+  <programme start="20261215114800 +0800" stop="20261215115700 +0800" channel="北京衛視">
+    <title lang="zh">《康熙王朝》預告</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215130000 +0800" channel="北京衛視">
+    <title lang="zh">特別關注（直播）</title>
+  </programme>
+  <programme start="20261215130400 +0800" stop="20261215134740 +0800" channel="北京衛視">
+    <title lang="zh">《午茶劇場》41集劇：偽裝者（24）</title>
+  </programme>
+  <programme start="20261215135100 +0800" stop="20261215143325 +0800" channel="北京衛視">
+    <title lang="zh">《午茶劇場》41集劇：偽裝者（25）</title>
+  </programme>
+  <programme start="20261215143600 +0800" stop="20261215151935 +0800" channel="北京衛視">
+    <title lang="zh">《午茶劇場》41集劇：偽裝者（26）</title>
+  </programme>
+  <programme start="20261215152300 +0800" stop="20261215160515 +0800" channel="北京衛視">
+    <title lang="zh">《午茶劇場》41集劇：偽裝者（27）</title>
+  </programme>
+  <programme start="20261215160900 +0800" stop="20261215165120 +0800" channel="北京衛視">
+    <title lang="zh">《午茶劇場》41集劇：偽裝者（28）</title>
+  </programme>
+  <programme start="20261215165200 +0800" stop="20261215171000 +0800" channel="北京衛視">
+    <title lang="zh">《偽裝者》預告</title>
+  </programme>
+  <programme start="20261215171000 +0800" stop="20261215172400 +0800" channel="北京衛視">
+    <title lang="zh">暖暖的味道（2026-12-15）</title>
+  </programme>
+  <programme start="20261215172500 +0800" stop="20261215182700 +0800" channel="北京衛視">
+    <title lang="zh">養生堂（2026-12-15）</title>
+  </programme>
+  <programme start="20261215183000 +0800" stop="20261215185502 +0800" channel="北京衛視">
+    <title lang="zh">北京新聞（直播）</title>
+  </programme>
+  <programme start="20261215185500 +0800" stop="20261215185812 +0800" channel="北京衛視">
+    <title lang="zh">天氣預報</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215193000 +0800" channel="北京衛視">
+    <title lang="zh">轉播CCTV新聞聯播（直播）</title>
+  </programme>
+  <programme start="20261215193000 +0800" stop="20261215201525 +0800" channel="北京衛視">
+    <title lang="zh">《品質劇場》60集劇：偉大的長征（52）</title>
+  </programme>
+  <programme start="20261215201700 +0800" stop="20261215210000 +0800" channel="北京衛視">
+    <title lang="zh">《品質劇場》60集劇：偉大的長征（53）</title>
+  </programme>
+  <programme start="20261215210000 +0800" stop="20261215210725 +0800" channel="北京衛視">
+    <title lang="zh">《偉大的長征》預告</title>
+  </programme>
+  <programme start="20261215210900 +0800" stop="20261215213900 +0800" channel="北京衛視">
+    <title lang="zh">2026生命緣（2026-12-15）</title>
+  </programme>
+  <programme start="20261215213900 +0800" stop="20261215222000 +0800" channel="北京衛視">
+    <title lang="zh">引擎 創新的力量（四）</title>
+  </programme>
+  <programme start="20261215222100 +0800" stop="20261215223100 +0800" channel="北京衛視">
+    <title lang="zh">我在現場：水岸“煥新”記 他為65輛車找車位</title>
+  </programme>
+  <programme start="20261215223100 +0800" stop="20261215231400 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》60集劇：偉大的長征（17）</title>
+  </programme>
+  <programme start="20261215231400 +0800" stop="20261215235925 +0800" channel="北京衛視">
+    <title lang="zh">《劇場》60集劇：偉大的長征（18）</title>
+  </programme>
+  <programme start="20261215235900 +0800" stop="20261216003240 +0800" channel="北京衛視">
+    <title lang="zh">中國經濟圓桌會（2026-12-15）</title>
+  </programme>
+  <programme start="20261216003400 +0800" stop="20261216013600 +0800" channel="北京衛視">
+    <title lang="zh">養生堂（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216013600 +0800" stop="20261216015800 +0800" channel="北京衛視">
+    <title lang="zh">紀錄片《不期而玉》（二）</title>
+  </programme>
+  <programme start="20261216015800 +0800" stop="20261216015936 +0800" channel="北京衛視">
+    <title lang="zh">最美北京我的家</title>
+  </programme>
+  <programme start="20261215002000 +0800" stop="20261215003500 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215003700 +0800" stop="20261215012400 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》40集劇：星漢燦爛（36）</title>
+  </programme>
+  <programme start="20261215012400 +0800" stop="20261215021100 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》40集劇：星漢燦爛（37）</title>
+  </programme>
+  <programme start="20261215021100 +0800" stop="20261215025800 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》40集劇：星漢燦爛（38）</title>
+  </programme>
+  <programme start="20261215025800 +0800" stop="20261215035800 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215035800 +0800" stop="20261215041300 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215041300 +0800" stop="20261215044300 +0800" channel="北京文藝">
+    <title lang="zh">選擇（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215044300 +0800" stop="20261215054300 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215054300 +0800" stop="20261215055800 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215060000 +0800" stop="20261215061000 +0800" channel="北京文藝">
+    <title lang="zh">笑動歡樂秀</title>
+  </programme>
+  <programme start="20261215061200 +0800" stop="20261215071200 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215071200 +0800" stop="20261215080130 +0800" channel="北京文藝">
+    <title lang="zh">長征的長征（二）</title>
+  </programme>
+  <programme start="20261215080100 +0800" stop="20261215083100 +0800" channel="北京文藝">
+    <title lang="zh">京城尋寶</title>
+  </programme>
+  <programme start="20261215083200 +0800" stop="20261215090200 +0800" channel="北京文藝">
+    <title lang="zh">京城尋寶</title>
+  </programme>
+  <programme start="20261215090400 +0800" stop="20261215094700 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（5）</title>
+  </programme>
+  <programme start="20261215094800 +0800" stop="20261215103100 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（6）</title>
+  </programme>
+  <programme start="20261215103100 +0800" stop="20261215104100 +0800" channel="北京文藝">
+    <title lang="zh">家裝驛站（57）</title>
+  </programme>
+  <programme start="20261215104100 +0800" stop="20261215112400 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（7）</title>
+  </programme>
+  <programme start="20261215112400 +0800" stop="20261215115400 +0800" channel="北京文藝">
+    <title lang="zh">都市新生活精編版（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215115400 +0800" stop="20261215120900 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215121100 +0800" stop="20261215131100 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215131100 +0800" stop="20261215132600 +0800" channel="北京文藝">
+    <title lang="zh">居家衛士（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215132600 +0800" stop="20261215133600 +0800" channel="北京文藝">
+    <title lang="zh">笑動歡樂秀</title>
+  </programme>
+  <programme start="20261215133600 +0800" stop="20261215140600 +0800" channel="北京文藝">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215140600 +0800" stop="20261215145300 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》40集劇：星漢燦爛（39）</title>
+  </programme>
+  <programme start="20261215145300 +0800" stop="20261215152300 +0800" channel="北京文藝">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215152500 +0800" stop="20261215161200 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》40集劇：星漢燦爛（40）</title>
+  </programme>
+  <programme start="20261215161200 +0800" stop="20261215162200 +0800" channel="北京文藝">
+    <title lang="zh">家裝驛站（57）</title>
+  </programme>
+  <programme start="20261215162200 +0800" stop="20261215170730 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》36集劇：故鄉，別來無恙（1）</title>
+  </programme>
+  <programme start="20261215170800 +0800" stop="20261215175300 +0800" channel="北京文藝">
+    <title lang="zh">都市新生活（2026-12-15）</title>
+  </programme>
+  <programme start="20261215175300 +0800" stop="20261215180000 +0800" channel="北京文藝">
+    <title lang="zh">我在現場：王尚廣“讓衛星成為帶翅膀的計算機”</title>
+  </programme>
+  <programme start="20261215180000 +0800" stop="20261215190000 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-15）</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215193000 +0800" channel="北京文藝">
+    <title lang="zh">選擇（2026-12-15）</title>
+  </programme>
+  <programme start="20261215193300 +0800" stop="20261215194800 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-15）</title>
+  </programme>
+  <programme start="20261215194800 +0800" stop="20261215200300 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215200500 +0800" stop="20261215203500 +0800" channel="北京文藝">
+    <title lang="zh">文化之約（2026-12-15）</title>
+  </programme>
+  <programme start="20261215203700 +0800" stop="20261215212000 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（8）</title>
+  </programme>
+  <programme start="20261215212000 +0800" stop="20261215215000 +0800" channel="北京文藝">
+    <title lang="zh">都市新生活精編版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215215200 +0800" stop="20261215223330 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（9）</title>
+  </programme>
+  <programme start="20261215223500 +0800" stop="20261215231800 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（10）</title>
+  </programme>
+  <programme start="20261215231800 +0800" stop="20261216001800 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216001800 +0800" stop="20261216003300 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216003300 +0800" stop="20261216004300 +0800" channel="北京文藝">
+    <title lang="zh">笑動歡樂秀</title>
+  </programme>
+  <programme start="20261216004300 +0800" stop="20261216014300 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216014300 +0800" stop="20261216015800 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216060000 +0800" channel="北京文藝">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216062000 +0800" channel="北京文藝">
+    <title lang="zh">喜樂匯（30）</title>
+  </programme>
+  <programme start="20261216062000 +0800" stop="20261216072000 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216072000 +0800" stop="20261216073500 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216073500 +0800" stop="20261216081800 +0800" channel="北京文藝">
+    <title lang="zh">長征的長征（三）</title>
+  </programme>
+  <programme start="20261216082100 +0800" stop="20261216092100 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216092200 +0800" stop="20261216100500 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（8）</title>
+  </programme>
+  <programme start="20261216100600 +0800" stop="20261216104730 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（9）</title>
+  </programme>
+  <programme start="20261216104700 +0800" stop="20261216105700 +0800" channel="北京文藝">
+    <title lang="zh">家裝驛站（57）</title>
+  </programme>
+  <programme start="20261216105900 +0800" stop="20261216114200 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（10）</title>
+  </programme>
+  <programme start="20261216114200 +0800" stop="20261216121200 +0800" channel="北京文藝">
+    <title lang="zh">都市新生活精編版（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216121200 +0800" stop="20261216122700 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216122700 +0800" stop="20261216124200 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216124400 +0800" stop="20261216134400 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216134400 +0800" stop="20261216135900 +0800" channel="北京文藝">
+    <title lang="zh">居家衛士（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216135900 +0800" stop="20261216142900 +0800" channel="北京文藝">
+    <title lang="zh">文化之約（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216143200 +0800" stop="20261216151930 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》36集劇：故鄉，別來無恙（2）</title>
+  </programme>
+  <programme start="20261216152100 +0800" stop="20261216160730 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》36集劇：故鄉，別來無恙（3）</title>
+  </programme>
+  <programme start="20261216160800 +0800" stop="20261216161800 +0800" channel="北京文藝">
+    <title lang="zh">家裝驛站（57）</title>
+  </programme>
+  <programme start="20261216162000 +0800" stop="20261216170530 +0800" channel="北京文藝">
+    <title lang="zh">《下午劇場》36集劇：故鄉，別來無恙（4）</title>
+  </programme>
+  <programme start="20261216170500 +0800" stop="20261216175000 +0800" channel="北京文藝">
+    <title lang="zh">都市新生活（2026-12-16）</title>
+  </programme>
+  <programme start="20261216175000 +0800" stop="20261216175930 +0800" channel="北京文藝">
+    <title lang="zh">我在現場：門頭溝的“00後”修車老師傅</title>
+  </programme>
+  <programme start="20261216180000 +0800" stop="20261216190000 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-16）</title>
+  </programme>
+  <programme start="20261216190000 +0800" stop="20261216193000 +0800" channel="北京文藝">
+    <title lang="zh">選擇（2026-12-16）</title>
+  </programme>
+  <programme start="20261216193300 +0800" stop="20261216194800 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-16）</title>
+  </programme>
+  <programme start="20261216194800 +0800" stop="20261216200300 +0800" channel="北京文藝">
+    <title lang="zh">每日文藝播報（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216200500 +0800" stop="20261216203500 +0800" channel="北京文藝">
+    <title lang="zh">文化之約（2026-12-16）</title>
+  </programme>
+  <programme start="20261216203700 +0800" stop="20261216211900 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（11）</title>
+  </programme>
+  <programme start="20261216211900 +0800" stop="20261216214900 +0800" channel="北京文藝">
+    <title lang="zh">都市新生活精編版（2026-12-16）</title>
+  </programme>
+  <programme start="20261216215100 +0800" stop="20261216223400 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（12）</title>
+  </programme>
+  <programme start="20261216223600 +0800" stop="20261216231930 +0800" channel="北京文藝">
+    <title lang="zh">《炫劇場》37集劇：乘風踏浪（13）</title>
+  </programme>
+  <programme start="20261216231900 +0800" stop="20261217001900 +0800" channel="北京文藝">
+    <title lang="zh">笑動劇場（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261215000300 +0800" stop="20261215004800 +0800" channel="北京紀實科教">
+    <title lang="zh">探索（2026-12-14）</title>
+  </programme>
+  <programme start="20261215004800 +0800" stop="20261215013300 +0800" channel="北京紀實科教">
+    <title lang="zh">記憶（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215013500 +0800" stop="20261215020500 +0800" channel="北京紀實科教">
+    <title lang="zh">現場說法（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215020500 +0800" stop="20261215030500 +0800" channel="北京紀實科教">
+    <title lang="zh">法治中國60分（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215030500 +0800" stop="20261215033500 +0800" channel="北京紀實科教">
+    <title lang="zh">法治進行時（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215033800 +0800" stop="20261215042800 +0800" channel="北京紀實科教">
+    <title lang="zh">第三調解室（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215042800 +0800" stop="20261215051800 +0800" channel="北京紀實科教">
+    <title lang="zh">第三調解室（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215052100 +0800" stop="20261215055100 +0800" channel="北京紀實科教">
+    <title lang="zh">健康北京（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215055400 +0800" stop="20261215055910 +0800" channel="北京紀實科教">
+    <title lang="zh">《夢想北京》城市形象片</title>
+  </programme>
+  <programme start="20261215060300 +0800" stop="20261215070300 +0800" channel="北京紀實科教">
+    <title lang="zh">法治中國60分（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215070300 +0800" stop="20261215072800 +0800" channel="北京紀實科教">
+    <title lang="zh">紀錄時間（2026-12-15）</title>
+  </programme>
+  <programme start="20261215072800 +0800" stop="20261215075800 +0800" channel="北京紀實科教">
+    <title lang="zh">法治進行時（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215080000 +0800" stop="20261215083000 +0800" channel="北京紀實科教">
+    <title lang="zh">現場說法（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215083000 +0800" stop="20261215090000 +0800" channel="北京紀實科教">
+    <title lang="zh">樂在美食（2026-12-15）</title>
+  </programme>
+  <programme start="20261215090000 +0800" stop="20261215093000 +0800" channel="北京紀實科教">
+    <title lang="zh">健康北京BRTV名醫來了（2026-12-12）重播</title>
+  </programme>
+  <programme start="20261215093000 +0800" stop="20261215100000 +0800" channel="北京紀實科教">
+    <title lang="zh">職場健康說（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215100200 +0800" stop="20261215101700 +0800" channel="北京紀實科教">
+    <title lang="zh">時間的禮物</title>
+  </programme>
+  <programme start="20261215101700 +0800" stop="20261215102900 +0800" channel="北京紀實科教">
+    <title lang="zh">家裝驛站</title>
+  </programme>
+  <programme start="20261215102900 +0800" stop="20261215105900 +0800" channel="北京紀實科教">
+    <title lang="zh">樂在美食（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215110000 +0800" stop="20261215113000 +0800" channel="北京紀實科教">
+    <title lang="zh">品質生活（2026-12-15）</title>
+  </programme>
+  <programme start="20261215113000 +0800" stop="20261215120000 +0800" channel="北京紀實科教">
+    <title lang="zh">現場說法（2026-12-15）</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215123000 +0800" channel="北京紀實科教">
+    <title lang="zh">法治進行時（2026-12-15）</title>
+  </programme>
+  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="北京紀實科教">
+    <title lang="zh">第三調解室（2026-12-15）</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215140000 +0800" channel="北京紀實科教">
+    <title lang="zh">法治中國60分（2026-12-15）</title>
+  </programme>
+  <programme start="20261215140000 +0800" stop="20261215145000 +0800" channel="北京紀實科教">
+    <title lang="zh">第三調解室（2026-12-15）</title>
+  </programme>
+  <programme start="20261215145000 +0800" stop="20261215154000 +0800" channel="北京紀實科教">
+    <title lang="zh">第三調解室（2026-12-15）</title>
+  </programme>
+  <programme start="20261215154000 +0800" stop="20261215154200 +0800" channel="北京紀實科教">
+    <title lang="zh">氣象觀天下之氣象預報（2026-12-15）</title>
+  </programme>
+  <programme start="20261215154200 +0800" stop="20261215155200 +0800" channel="北京紀實科教">
+    <title lang="zh">氣象觀天下（2026-12-15）</title>
+  </programme>
+  <programme start="20261215155200 +0800" stop="20261215162200 +0800" channel="北京紀實科教">
+    <title lang="zh">職場健康說（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215162200 +0800" stop="20261215164645 +0800" channel="北京紀實科教">
+    <title lang="zh">背影（2026-4-4）重播</title>
+  </programme>
+  <programme start="20261215164700 +0800" stop="20261215171700 +0800" channel="北京紀實科教">
+    <title lang="zh">樂在美食（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215172000 +0800" stop="20261215173500 +0800" channel="北京紀實科教">
+    <title lang="zh">時間的禮物</title>
+  </programme>
+  <programme start="20261215173500 +0800" stop="20261215173715 +0800" channel="北京紀實科教">
+    <title lang="zh">味道掌門</title>
+  </programme>
+  <programme start="20261215173800 +0800" stop="20261215182300 +0800" channel="北京紀實科教">
+    <title lang="zh">品質生活（2026-12-15）</title>
+  </programme>
+  <programme start="20261215182500 +0800" stop="20261215185000 +0800" channel="北京紀實科教">
+    <title lang="zh">中國故事（2026-12-15）</title>
+  </programme>
+  <programme start="20261215185000 +0800" stop="20261215192000 +0800" channel="北京紀實科教">
+    <title lang="zh">健康北京（2026-12-15）</title>
+  </programme>
+  <programme start="20261215192000 +0800" stop="20261215195000 +0800" channel="北京紀實科教">
+    <title lang="zh">職場健康說（2026-12-15）</title>
+  </programme>
+  <programme start="20261215195000 +0800" stop="20261215200000 +0800" channel="北京紀實科教">
+    <title lang="zh">職場健康說精編版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215200100 +0800" stop="20261215204600 +0800" channel="北京紀實科教">
+    <title lang="zh">記憶（2026-12-15）</title>
+  </programme>
+  <programme start="20261215204600 +0800" stop="20261215205300 +0800" channel="北京紀實科教">
+    <title lang="zh">我在現場：王尚廣 讓衛星成為帶翅膀的計算機</title>
+  </programme>
+  <programme start="20261215205300 +0800" stop="20261215213300 +0800" channel="北京紀實科教">
+    <title lang="zh">紅綠燈（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215213600 +0800" stop="20261215220600 +0800" channel="北京紀實科教">
+    <title lang="zh">第三調解室精編版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215220800 +0800" stop="20261215223800 +0800" channel="北京紀實科教">
+    <title lang="zh">記憶精編版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215223800 +0800" stop="20261215232325 +0800" channel="北京紀實科教">
+    <title lang="zh">六姊妹（6）</title>
+  </programme>
+  <programme start="20261215232300 +0800" stop="20261216000825 +0800" channel="北京紀實科教">
+    <title lang="zh">六姊妹（7）</title>
+  </programme>
+  <programme start="20261216001000 +0800" stop="20261216005500 +0800" channel="北京紀實科教">
+    <title lang="zh">探索（2026-12-15）</title>
+  </programme>
+  <programme start="20261216005500 +0800" stop="20261216014000 +0800" channel="北京紀實科教">
+    <title lang="zh">記憶（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216014200 +0800" stop="20261216015200 +0800" channel="北京紀實科教">
+    <title lang="zh">氣象觀天下（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216015200 +0800" stop="20261216015710 +0800" channel="北京紀實科教">
+    <title lang="zh">《夢想北京》城市形象片</title>
+  </programme>
+  <programme start="20261215000000 +0800" stop="20261215004500 +0800" channel="北京影視">
+    <title lang="zh">《經典劇場》32集劇：前夜（29）</title>
+  </programme>
+  <programme start="20261215004700 +0800" stop="20261215012217 +0800" channel="北京影視">
+    <title lang="zh">《星光劇場》24集劇：塵封十三載（19）</title>
+  </programme>
+  <programme start="20261215012300 +0800" stop="20261215020036 +0800" channel="北京影視">
+    <title lang="zh">《星光劇場》24集劇：塵封十三載（20）</title>
+  </programme>
+  <programme start="20261215020000 +0800" stop="20261215023532 +0800" channel="北京影視">
+    <title lang="zh">《星光劇場》24集劇：塵封十三載（21）</title>
+  </programme>
+  <programme start="20261215023600 +0800" stop="20261215032213 +0800" channel="北京影視">
+    <title lang="zh">《星光劇場》24集劇：塵封十三載（22）</title>
+  </programme>
+  <programme start="20261215032400 +0800" stop="20261215035600 +0800" channel="北京影視">
+    <title lang="zh">《劇場》62集劇：北國英雄（12）</title>
+  </programme>
+  <programme start="20261215040000 +0800" stop="20261215043310 +0800" channel="北京影視">
+    <title lang="zh">《劇場》62集劇：北國英雄（13）</title>
+  </programme>
+  <programme start="20261215043800 +0800" stop="20261215052200 +0800" channel="北京影視">
+    <title lang="zh">《早安劇場》24集劇：上甘嶺（8）</title>
+  </programme>
+  <programme start="20261215052400 +0800" stop="20261215060800 +0800" channel="北京影視">
+    <title lang="zh">《早安劇場》24集劇：上甘嶺（9）</title>
+  </programme>
+  <programme start="20261215061000 +0800" stop="20261215064340 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（5）</title>
+  </programme>
+  <programme start="20261215064400 +0800" stop="20261215071740 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（6）</title>
+  </programme>
+  <programme start="20261215071800 +0800" stop="20261215081800 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261215082100 +0800" stop="20261215085440 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（7）</title>
+  </programme>
+  <programme start="20261215085800 +0800" stop="20261215092800 +0800" channel="北京影視">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215093100 +0800" stop="20261215100440 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（8）</title>
+  </programme>
+  <programme start="20261215100400 +0800" stop="20261215101400 +0800" channel="北京影視">
+    <title lang="zh">家裝驛站</title>
+  </programme>
+  <programme start="20261215101900 +0800" stop="20261215105240 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（9）</title>
+  </programme>
+  <programme start="20261215105300 +0800" stop="20261215112300 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261215112700 +0800" stop="20261215120040 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（10）</title>
+  </programme>
+  <programme start="20261215120200 +0800" stop="20261215123200 +0800" channel="北京影視">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215123400 +0800" stop="20261215131600 +0800" channel="北京影視">
+    <title lang="zh">《休閒劇場》30集劇：殺狼（5）</title>
+  </programme>
+  <programme start="20261215131600 +0800" stop="20261215140100 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261215140600 +0800" stop="20261215143930 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（37）</title>
+  </programme>
+  <programme start="20261215144100 +0800" stop="20261215151100 +0800" channel="北京影視">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215151400 +0800" stop="20261215154700 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（38）</title>
+  </programme>
+  <programme start="20261215154700 +0800" stop="20261215155700 +0800" channel="北京影視">
+    <title lang="zh">家裝驛站</title>
+  </programme>
+  <programme start="20261215160100 +0800" stop="20261215163430 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（39）</title>
+  </programme>
+  <programme start="20261215163500 +0800" stop="20261215170500 +0800" channel="北京影視">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215170600 +0800" stop="20261215174030 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（40）</title>
+  </programme>
+  <programme start="20261215174100 +0800" stop="20261215181100 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261215181200 +0800" stop="20261215184630 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（41）</title>
+  </programme>
+  <programme start="20261215185700 +0800" stop="20261215193020 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（11）</title>
+  </programme>
+  <programme start="20261215193400 +0800" stop="20261215200735 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（12）</title>
+  </programme>
+  <programme start="20261215201200 +0800" stop="20261215204520 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（13）</title>
+  </programme>
+  <programme start="20261215205300 +0800" stop="20261215212700 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（14）</title>
+  </programme>
+  <programme start="20261215213300 +0800" stop="20261215220615 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（15）</title>
+  </programme>
+  <programme start="20261215220700 +0800" stop="20261215224035 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（16）</title>
+  </programme>
+  <programme start="20261215224100 +0800" stop="20261215231100 +0800" channel="北京影視">
+    <title lang="zh">京城尋寶</title>
+  </programme>
+  <programme start="20261215231300 +0800" stop="20261215235900 +0800" channel="北京影視">
+    <title lang="zh">《經典劇場》32集劇：前夜（30）</title>
+  </programme>
+  <programme start="20261215235900 +0800" stop="20261216004600 +0800" channel="北京影視">
+    <title lang="zh">《經典劇場》32集劇：前夜（31）</title>
+  </programme>
+  <programme start="20261216004600 +0800" stop="20261216012026 +0800" channel="北京影視">
+    <title lang="zh">《星光劇場》24集劇：塵封十三載（23）</title>
+  </programme>
+  <programme start="20261216012000 +0800" stop="20261216015732 +0800" channel="北京影視">
+    <title lang="zh">《星光劇場》24集劇：塵封十三載（24）</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216060000 +0800" channel="北京影視">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261216062600 +0800" stop="20261216065920 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（11）</title>
+  </programme>
+  <programme start="20261216070300 +0800" stop="20261216073635 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（12）</title>
+  </programme>
+  <programme start="20261216073700 +0800" stop="20261216083700 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261216084000 +0800" stop="20261216091320 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（13）</title>
+  </programme>
+  <programme start="20261216092000 +0800" stop="20261216095400 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（14）</title>
+  </programme>
+  <programme start="20261216095400 +0800" stop="20261216100400 +0800" channel="北京影視">
+    <title lang="zh">家裝驛站</title>
+  </programme>
+  <programme start="20261216100800 +0800" stop="20261216104115 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（15）</title>
+  </programme>
+  <programme start="20261216104100 +0800" stop="20261216111100 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261216111500 +0800" stop="20261216114835 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（16）</title>
+  </programme>
+  <programme start="20261216115000 +0800" stop="20261216122000 +0800" channel="北京影視">
+    <title lang="zh">京城樂享購（25）</title>
+  </programme>
+  <programme start="20261216122100 +0800" stop="20261216130230 +0800" channel="北京影視">
+    <title lang="zh">《休閒劇場》30集劇：殺狼（6）</title>
+  </programme>
+  <programme start="20261216130200 +0800" stop="20261216134700 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261216135000 +0800" stop="20261216142330 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（42）</title>
+  </programme>
+  <programme start="20261216142500 +0800" stop="20261216145930 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（43）</title>
+  </programme>
+  <programme start="20261216150100 +0800" stop="20261216153300 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（44）</title>
+  </programme>
+  <programme start="20261216154100 +0800" stop="20261216161500 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（45）</title>
+  </programme>
+  <programme start="20261216161500 +0800" stop="20261216162500 +0800" channel="北京影視">
+    <title lang="zh">家裝驛站</title>
+  </programme>
+  <programme start="20261216162600 +0800" stop="20261216170100 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（46）</title>
+  </programme>
+  <programme start="20261216170600 +0800" stop="20261216173900 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（47）</title>
+  </programme>
+  <programme start="20261216173900 +0800" stop="20261216180900 +0800" channel="北京影視">
+    <title lang="zh">京城好生活</title>
+  </programme>
+  <programme start="20261216181000 +0800" stop="20261216184430 +0800" channel="北京影視">
+    <title lang="zh">《家和劇場》58集劇：我把忠誠獻給你（48）</title>
+  </programme>
+  <programme start="20261216185500 +0800" stop="20261216192805 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（17）</title>
+  </programme>
+  <programme start="20261216193200 +0800" stop="20261216200525 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（18）</title>
+  </programme>
+  <programme start="20261216201000 +0800" stop="20261216204325 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（19）</title>
+  </programme>
+  <programme start="20261216204900 +0800" stop="20261216212300 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（20）</title>
+  </programme>
+  <programme start="20261216212800 +0800" stop="20261216220150 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（21）</title>
+  </programme>
+  <programme start="20261216220300 +0800" stop="20261216223650 +0800" channel="北京影視">
+    <title lang="zh">《首都劇場》45集劇：與狼共舞2（22）</title>
+  </programme>
+  <programme start="20261216223800 +0800" stop="20261216232200 +0800" channel="北京影視">
+    <title lang="zh">《經典劇場》32集劇：前夜（32）</title>
+  </programme>
+  <programme start="20261216232200 +0800" stop="20261217000725 +0800" channel="北京影視">
+    <title lang="zh">《經典劇場》48集劇：主角（1）</title>
+  </programme>
+  <programme start="20261215002900 +0800" stop="20261215005900 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215005900 +0800" stop="20261215011900 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215011900 +0800" stop="20261215014900 +0800" channel="北京財經">
+    <title lang="zh">財富劇場（2026-12-4）重播</title>
+  </programme>
+  <programme start="20261215014900 +0800" stop="20261215021900 +0800" channel="北京財經">
+    <title lang="zh">精彩待續</title>
+  </programme>
+  <programme start="20261215054500 +0800" stop="20261215060000 +0800" channel="北京財經">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261215060000 +0800" stop="20261215063000 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215063200 +0800" stop="20261215070000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-紀錄（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215070000 +0800" stop="20261215072000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215072000 +0800" stop="20261215075000 +0800" channel="北京財經">
+    <title lang="zh">天下財經（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215075000 +0800" stop="20261215082000 +0800" channel="北京財經">
+    <title lang="zh">蜜蜂計劃（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215082500 +0800" stop="20261215085500 +0800" channel="北京財經">
+    <title lang="zh">京城尋寶</title>
+  </programme>
+  <programme start="20261215090000 +0800" stop="20261215091000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-7）重播</title>
+  </programme>
+  <programme start="20261215091000 +0800" stop="20261215094000 +0800" channel="北京財經">
+    <title lang="zh">京城尋寶</title>
+  </programme>
+  <programme start="20261215094000 +0800" stop="20261215100000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-8）重播</title>
+  </programme>
+  <programme start="20261215100000 +0800" stop="20261215101000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-8）重播</title>
+  </programme>
+  <programme start="20261215101000 +0800" stop="20261215103000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215103000 +0800" stop="20261215110000 +0800" channel="北京財經">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215110000 +0800" stop="20261215111000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-9）重播</title>
+  </programme>
+  <programme start="20261215111000 +0800" stop="20261215113000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-8）重播</title>
+  </programme>
+  <programme start="20261215113000 +0800" stop="20261215120000 +0800" channel="北京財經">
+    <title lang="zh">消費新主張（2026-12-15）</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215123000 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="北京財經">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215131000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-10）重播</title>
+  </programme>
+  <programme start="20261215131000 +0800" stop="20261215134000 +0800" channel="北京財經">
+    <title lang="zh">蜜蜂計劃（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215134000 +0800" stop="20261215140000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-15）</title>
+  </programme>
+  <programme start="20261215140000 +0800" stop="20261215141000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-11）重播</title>
+  </programme>
+  <programme start="20261215141500 +0800" stop="20261215145806 +0800" channel="北京財經">
+    <title lang="zh">《下午劇場》36集劇：促醒者（32）</title>
+  </programme>
+  <programme start="20261215145800 +0800" stop="20261215154041 +0800" channel="北京財經">
+    <title lang="zh">《下午劇場》36集劇：促醒者（33）</title>
+  </programme>
+  <programme start="20261215154000 +0800" stop="20261215161000 +0800" channel="北京財經">
+    <title lang="zh">京城樂享購（24）</title>
+  </programme>
+  <programme start="20261215161000 +0800" stop="20261215165500 +0800" channel="北京財經">
+    <title lang="zh">消費新主張（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215165900 +0800" stop="20261215170900 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-7）重播</title>
+  </programme>
+  <programme start="20261215170900 +0800" stop="20261215175400 +0800" channel="北京財經">
+    <title lang="zh">消費新主張（2026-12-15）</title>
+  </programme>
+  <programme start="20261215175900 +0800" stop="20261215180900 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215181400 +0800" stop="20261215183400 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215183900 +0800" stop="20261215185900 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215185900 +0800" stop="20261215192900 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-15）</title>
+  </programme>
+  <programme start="20261215192900 +0800" stop="20261215195900 +0800" channel="北京財經">
+    <title lang="zh">天下財經（2026-12-15）</title>
+  </programme>
+  <programme start="20261215195900 +0800" stop="20261215202900 +0800" channel="北京財經">
+    <title lang="zh">數說北京（2026-12-15）</title>
+  </programme>
+  <programme start="20261215203000 +0800" stop="20261215205800 +0800" channel="北京財經">
+    <title lang="zh">財經有約-紀錄（2026-12-15）</title>
+  </programme>
+  <programme start="20261215205900 +0800" stop="20261215212900 +0800" channel="北京財經">
+    <title lang="zh">蜜蜂計劃（2026-12-7）重播</title>
+  </programme>
+  <programme start="20261215212900 +0800" stop="20261215215900 +0800" channel="北京財經">
+    <title lang="zh">天下財經（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215215900 +0800" stop="20261215220900 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-15）</title>
+  </programme>
+  <programme start="20261215221200 +0800" stop="20261215225710 +0800" channel="北京財經">
+    <title lang="zh">《晚間劇場》29集劇：不完美受害人（7）</title>
+  </programme>
+  <programme start="20261215225700 +0800" stop="20261215234210 +0800" channel="北京財經">
+    <title lang="zh">《晚間劇場》29集劇：不完美受害人（8）</title>
+  </programme>
+  <programme start="20261215234300 +0800" stop="20261216002806 +0800" channel="北京財經">
+    <title lang="zh">《晚間劇場》29集劇：不完美受害人（9）</title>
+  </programme>
+  <programme start="20261216002800 +0800" stop="20261216005800 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216005800 +0800" stop="20261216011800 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216011800 +0800" stop="20261216014800 +0800" channel="北京財經">
+    <title lang="zh">誠信北京（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216014800 +0800" stop="20261216021800 +0800" channel="北京財經">
+    <title lang="zh">精彩待續</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216060000 +0800" channel="北京財經">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216063000 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216063200 +0800" stop="20261216070000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-紀錄（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216070000 +0800" stop="20261216072000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216072000 +0800" stop="20261216075000 +0800" channel="北京財經">
+    <title lang="zh">天下財經（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216075000 +0800" stop="20261216082000 +0800" channel="北京財經">
+    <title lang="zh">數說北京（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216082500 +0800" stop="20261216085500 +0800" channel="北京財經">
+    <title lang="zh">誠信北京（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216090000 +0800" stop="20261216091000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-7）重播</title>
+  </programme>
+  <programme start="20261216091200 +0800" stop="20261216094000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-紀錄（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216094000 +0800" stop="20261216100000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-9）重播</title>
+  </programme>
+  <programme start="20261216100000 +0800" stop="20261216101000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-8）重播</title>
+  </programme>
+  <programme start="20261216101000 +0800" stop="20261216103000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216103000 +0800" stop="20261216110000 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216110000 +0800" stop="20261216111000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-9）重播</title>
+  </programme>
+  <programme start="20261216111000 +0800" stop="20261216113000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-9）重播</title>
+  </programme>
+  <programme start="20261216113000 +0800" stop="20261216120000 +0800" channel="北京財經">
+    <title lang="zh">消費新主張（2026-12-16）</title>
+  </programme>
+  <programme start="20261216120000 +0800" stop="20261216123000 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216123000 +0800" stop="20261216130000 +0800" channel="北京財經">
+    <title lang="zh">京城樂享購（25）</title>
+  </programme>
+  <programme start="20261216130000 +0800" stop="20261216131000 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-10）重播</title>
+  </programme>
+  <programme start="20261216131000 +0800" stop="20261216134000 +0800" channel="北京財經">
+    <title lang="zh">數說北京（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216134000 +0800" stop="20261216140000 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-16）</title>
+  </programme>
+  <programme start="20261216140000 +0800" stop="20261216144328 +0800" channel="北京財經">
+    <title lang="zh">《下午劇場》36集劇：促醒者（34）</title>
+  </programme>
+  <programme start="20261216144300 +0800" stop="20261216152531 +0800" channel="北京財經">
+    <title lang="zh">《下午劇場》36集劇：促醒者（35）</title>
+  </programme>
+  <programme start="20261216152500 +0800" stop="20261216160849 +0800" channel="北京財經">
+    <title lang="zh">《下午劇場》36集劇：促醒者（36）</title>
+  </programme>
+  <programme start="20261216161000 +0800" stop="20261216165500 +0800" channel="北京財經">
+    <title lang="zh">消費新主張（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216165900 +0800" stop="20261216170600 +0800" channel="北京財經">
+    <title lang="zh">我在現場：王尚廣 讓衛星成為帶翅膀的計算機</title>
+  </programme>
+  <programme start="20261216170900 +0800" stop="20261216175400 +0800" channel="北京財經">
+    <title lang="zh">消費新主張（2026-12-16）</title>
+  </programme>
+  <programme start="20261216175900 +0800" stop="20261216180900 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216181400 +0800" stop="20261216183400 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216183900 +0800" stop="20261216185900 +0800" channel="北京財經">
+    <title lang="zh">財經有約-至味（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216185900 +0800" stop="20261216192900 +0800" channel="北京財經">
+    <title lang="zh">首都經濟報道（2026-12-16）</title>
+  </programme>
+  <programme start="20261216192900 +0800" stop="20261216195900 +0800" channel="北京財經">
+    <title lang="zh">天下財經（2026-12-16）</title>
+  </programme>
+  <programme start="20261216195900 +0800" stop="20261216202900 +0800" channel="北京財經">
+    <title lang="zh">京津冀大格局（2026-12-16）</title>
+  </programme>
+  <programme start="20261216203000 +0800" stop="20261216205800 +0800" channel="北京財經">
+    <title lang="zh">財經有約-紀錄（2026-12-16）</title>
+  </programme>
+  <programme start="20261216205900 +0800" stop="20261216212900 +0800" channel="北京財經">
+    <title lang="zh">蜜蜂計劃（2026-12-16）</title>
+  </programme>
+  <programme start="20261216212900 +0800" stop="20261216215900 +0800" channel="北京財經">
+    <title lang="zh">天下財經（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261216215900 +0800" stop="20261216220900 +0800" channel="北京財經">
+    <title lang="zh">財言財語（2026-12-16）</title>
+  </programme>
+  <programme start="20261216221200 +0800" stop="20261216225713 +0800" channel="北京財經">
+    <title lang="zh">《晚間劇場》29集劇：不完美受害人（10）</title>
+  </programme>
+  <programme start="20261216225800 +0800" stop="20261216234330 +0800" channel="北京財經">
+    <title lang="zh">《晚間劇場》29集劇：不完美受害人（11）</title>
+  </programme>
+  <programme start="20261216234300 +0800" stop="20261217002759 +0800" channel="北京財經">
+    <title lang="zh">《晚間劇場》29集劇：不完美受害人（12）</title>
+  </programme>
+  <programme start="20261215010200 +0800" stop="20261215013200 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215013200 +0800" stop="20261215023000 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215080000 +0800" stop="20261215083000 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215083000 +0800" stop="20261215092800 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215092800 +0800" stop="20261215111000 +0800" channel="北京體育休閒">
+    <title lang="zh">2026-2027中國女子排球超級聯賽（北京-福建）</title>
+  </programme>
+  <programme start="20261215111000 +0800" stop="20261215114000 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215114000 +0800" stop="20261215122500 +0800" channel="北京體育休閒">
+    <title lang="zh">樂活北京</title>
+  </programme>
+  <programme start="20261215122500 +0800" stop="20261215132300 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215170700 +0800" stop="20261215175200 +0800" channel="北京體育休閒">
+    <title lang="zh">樂活北京</title>
+  </programme>
+  <programme start="20261215175200 +0800" stop="20261215185000 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-15）</title>
+  </programme>
+  <programme start="20261215185000 +0800" stop="20261215195600 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-15）</title>
+  </programme>
+  <programme start="20261215214500 +0800" stop="20261215223000 +0800" channel="北京體育休閒">
+    <title lang="zh">樂活北京</title>
+  </programme>
+  <programme start="20261215223000 +0800" stop="20261215232800 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216005200 +0800" stop="20261216015200 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216083000 +0800" stop="20261216092800 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216104000 +0800" stop="20261216114000 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216114000 +0800" stop="20261216122500 +0800" channel="北京體育休閒">
+    <title lang="zh">樂活北京</title>
+  </programme>
+  <programme start="20261216122500 +0800" stop="20261216132300 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216170700 +0800" stop="20261216175200 +0800" channel="北京體育休閒">
+    <title lang="zh">樂活北京</title>
+  </programme>
+  <programme start="20261216175200 +0800" stop="20261216185000 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-16）</title>
+  </programme>
+  <programme start="20261216185000 +0800" stop="20261216192600 +0800" channel="北京體育休閒">
+    <title lang="zh">天天體育（2026-12-16）</title>
+  </programme>
+  <programme start="20261216213500 +0800" stop="20261216222000 +0800" channel="北京體育休閒">
+    <title lang="zh">樂活北京</title>
+  </programme>
+  <programme start="20261216222000 +0800" stop="20261216231800 +0800" channel="北京體育休閒">
+    <title lang="zh">歡樂二打一（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261215001700 +0800" stop="20261215004700 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215004700 +0800" stop="20261215011700 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215011900 +0800" stop="20261215014900 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-12）重播</title>
+  </programme>
+  <programme start="20261215014900 +0800" stop="20261215021900 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215021900 +0800" stop="20261215024900 +0800" channel="北京生活">
+    <title lang="zh">京城美食地圖（2026-12-6）重播</title>
+  </programme>
+  <programme start="20261215024900 +0800" stop="20261215031900 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215031900 +0800" stop="20261215034900 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215034900 +0800" stop="20261215041900 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215041900 +0800" stop="20261215042600 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215042600 +0800" stop="20261215045600 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-12）重播</title>
+  </programme>
+  <programme start="20261215045600 +0800" stop="20261215052600 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215052600 +0800" stop="20261215052901 +0800" channel="北京生活">
+    <title lang="zh">錦繡山河</title>
+  </programme>
+  <programme start="20261215053000 +0800" stop="20261215060000 +0800" channel="北京生活">
+    <title lang="zh">味道掌門（2026-12-11）重播</title>
+  </programme>
+  <programme start="20261215060200 +0800" stop="20261215060900 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215060900 +0800" stop="20261215063900 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215063900 +0800" stop="20261215070900 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215071000 +0800" stop="20261215074000 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院（2026-12-8）重播</title>
+  </programme>
+  <programme start="20261215074000 +0800" stop="20261215075500 +0800" channel="北京生活">
+    <title lang="zh">京城美食地圖精編版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215075700 +0800" stop="20261215082700 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215083000 +0800" stop="20261215083700 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215083700 +0800" stop="20261215090700 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215090700 +0800" stop="20261215093700 +0800" channel="北京生活">
+    <title lang="zh">生活好物（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215093700 +0800" stop="20261215094400 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215094400 +0800" stop="20261215095400 +0800" channel="北京生活">
+    <title lang="zh">生活+家裝攻略（2026-12-15）</title>
+  </programme>
+  <programme start="20261215095400 +0800" stop="20261215100900 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261215100900 +0800" stop="20261215103900 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215104200 +0800" stop="20261215105700 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-15）</title>
+  </programme>
+  <programme start="20261215110000 +0800" stop="20261215110700 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215110700 +0800" stop="20261215113700 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-15）</title>
+  </programme>
+  <programme start="20261215114000 +0800" stop="20261215121000 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215121000 +0800" stop="20261215124000 +0800" channel="北京生活">
+    <title lang="zh">快樂生活一點通（2026-12-15）</title>
+  </programme>
+  <programme start="20261215124300 +0800" stop="20261215125000 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215125000 +0800" stop="20261215132000 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215132000 +0800" stop="20261215135000 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215135100 +0800" stop="20261215142100 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215142200 +0800" stop="20261215145200 +0800" channel="北京生活">
+    <title lang="zh">醫者（2026-12-10）重播</title>
+  </programme>
+  <programme start="20261215145500 +0800" stop="20261215152500 +0800" channel="北京生活">
+    <title lang="zh">味道掌門（2026-12-11）重播</title>
+  </programme>
+  <programme start="20261215152800 +0800" stop="20261215154300 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院精編版（2026-12-12）重播</title>
+  </programme>
+  <programme start="20261215154300 +0800" stop="20261215155300 +0800" channel="北京生活">
+    <title lang="zh">生活+家裝攻略（2026-12-15）</title>
+  </programme>
+  <programme start="20261215155600 +0800" stop="20261215160300 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215160300 +0800" stop="20261215162300 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻精編版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215162300 +0800" stop="20261215165300 +0800" channel="北京生活">
+    <title lang="zh">快樂生活一點通（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215165500 +0800" stop="20261215172500 +0800" channel="北京生活">
+    <title lang="zh">快樂生活一點通（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215172800 +0800" stop="20261215174300 +0800" channel="北京生活">
+    <title lang="zh">京城美食地圖精編版（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215174300 +0800" stop="20261215181300 +0800" channel="北京生活">
+    <title lang="zh">生活好物（2026-12-15）</title>
+  </programme>
+  <programme start="20261215181300 +0800" stop="20261215184300 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-15）</title>
+  </programme>
+  <programme start="20261215184500 +0800" stop="20261215191500 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-15）</title>
+  </programme>
+  <programme start="20261215191500 +0800" stop="20261215194500 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-15）</title>
+  </programme>
+  <programme start="20261215194500 +0800" stop="20261215201500 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院（2026-12-15）</title>
+  </programme>
+  <programme start="20261215202000 +0800" stop="20261215205000 +0800" channel="北京生活">
+    <title lang="zh">生活+家裝攻略（2026-12-15）</title>
+  </programme>
+  <programme start="20261215205200 +0800" stop="20261215205900 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-15）</title>
+  </programme>
+  <programme start="20261215210200 +0800" stop="20261215210900 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-15）</title>
+  </programme>
+  <programme start="20261215210900 +0800" stop="20261215213900 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-15）</title>
+  </programme>
+  <programme start="20261215214200 +0800" stop="20261215221200 +0800" channel="北京生活">
+    <title lang="zh">生活好物（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215221200 +0800" stop="20261215224200 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215224500 +0800" stop="20261215233000 +0800" channel="北京生活">
+    <title lang="zh">我的阿勒泰（2）</title>
+  </programme>
+  <programme start="20261215233000 +0800" stop="20261216001500 +0800" channel="北京生活">
+    <title lang="zh">我的阿勒泰（3）</title>
+  </programme>
+  <programme start="20261216001800 +0800" stop="20261216004800 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216004800 +0800" stop="20261216011800 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216012000 +0800" stop="20261216015000 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216015000 +0800" stop="20261216015700 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216060000 +0800" channel="北京生活">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261216060200 +0800" stop="20261216060900 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216060900 +0800" stop="20261216063900 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216063900 +0800" stop="20261216070900 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216071000 +0800" stop="20261216074000 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院（2026-12-9）重播</title>
+  </programme>
+  <programme start="20261216074000 +0800" stop="20261216075500 +0800" channel="北京生活">
+    <title lang="zh">味道掌門精編版（2026-12-16）</title>
+  </programme>
+  <programme start="20261216075700 +0800" stop="20261216082700 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216083000 +0800" stop="20261216083700 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216083700 +0800" stop="20261216090700 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216090700 +0800" stop="20261216093700 +0800" channel="北京生活">
+    <title lang="zh">生活好物（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216093700 +0800" stop="20261216094400 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216094400 +0800" stop="20261216095400 +0800" channel="北京生活">
+    <title lang="zh">生活+家裝攻略（2026-12-16）</title>
+  </programme>
+  <programme start="20261216095400 +0800" stop="20261216100900 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261216100900 +0800" stop="20261216103900 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216104200 +0800" stop="20261216105700 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-16）</title>
+  </programme>
+  <programme start="20261216110000 +0800" stop="20261216110700 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216110700 +0800" stop="20261216113700 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-16）</title>
+  </programme>
+  <programme start="20261216114000 +0800" stop="20261216121000 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216121000 +0800" stop="20261216124000 +0800" channel="北京生活">
+    <title lang="zh">快樂生活一點通（2026-12-16）</title>
+  </programme>
+  <programme start="20261216124300 +0800" stop="20261216125000 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216125000 +0800" stop="20261216132000 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216132000 +0800" stop="20261216135000 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216135100 +0800" stop="20261216142100 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216142200 +0800" stop="20261216145200 +0800" channel="北京生活">
+    <title lang="zh">第一房產（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261216145500 +0800" stop="20261216152500 +0800" channel="北京生活">
+    <title lang="zh">京城美食地圖（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261216152800 +0800" stop="20261216154300 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院精編版（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261216154300 +0800" stop="20261216155300 +0800" channel="北京生活">
+    <title lang="zh">生活+家裝攻略（2026-12-16）</title>
+  </programme>
+  <programme start="20261216155600 +0800" stop="20261216160300 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216160300 +0800" stop="20261216162300 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻精編版（2026-12-16）</title>
+  </programme>
+  <programme start="20261216162300 +0800" stop="20261216165300 +0800" channel="北京生活">
+    <title lang="zh">快樂生活一點通（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216165500 +0800" stop="20261216172500 +0800" channel="北京生活">
+    <title lang="zh">快樂生活一點通（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261216172800 +0800" stop="20261216174300 +0800" channel="北京生活">
+    <title lang="zh">味道掌門精編版（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261216174300 +0800" stop="20261216181300 +0800" channel="北京生活">
+    <title lang="zh">生活好物（2026-12-16）</title>
+  </programme>
+  <programme start="20261216181300 +0800" stop="20261216184300 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-16）</title>
+  </programme>
+  <programme start="20261216184500 +0800" stop="20261216191500 +0800" channel="北京生活">
+    <title lang="zh">生活這一刻（2026-12-16）</title>
+  </programme>
+  <programme start="20261216191500 +0800" stop="20261216194500 +0800" channel="北京生活">
+    <title lang="zh">生活幫幫忙（2026-12-16）</title>
+  </programme>
+  <programme start="20261216194500 +0800" stop="20261216201500 +0800" channel="北京生活">
+    <title lang="zh">全民健康學院（2026-12-16）</title>
+  </programme>
+  <programme start="20261216202000 +0800" stop="20261216205000 +0800" channel="北京生活">
+    <title lang="zh">京城美食地圖（2026-12-13）重播</title>
+  </programme>
+  <programme start="20261216205200 +0800" stop="20261216205900 +0800" channel="北京生活">
+    <title lang="zh">養生廚房（2026-12-16）</title>
+  </programme>
+  <programme start="20261216210200 +0800" stop="20261216210900 +0800" channel="北京生活">
+    <title lang="zh">生活特供（2026-12-16）</title>
+  </programme>
+  <programme start="20261216210900 +0800" stop="20261216213900 +0800" channel="北京生活">
+    <title lang="zh">選擇（2026-12-16）</title>
+  </programme>
+  <programme start="20261216214200 +0800" stop="20261216221200 +0800" channel="北京生活">
+    <title lang="zh">生活好物（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261216221200 +0800" stop="20261216224200 +0800" channel="北京生活">
+    <title lang="zh">生活指南（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261216224500 +0800" stop="20261216233000 +0800" channel="北京生活">
+    <title lang="zh">我的阿勒泰（4）</title>
+  </programme>
+  <programme start="20261216233000 +0800" stop="20261217001500 +0800" channel="北京生活">
+    <title lang="zh">我的阿勒泰（5）</title>
+  </programme>
+  <programme start="20261215002000 +0800" stop="20261215010000 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215010300 +0800" stop="20261215011800 +0800" channel="北京新聞">
+    <title lang="zh">每日文藝播報（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215012100 +0800" stop="20261215014100 +0800" channel="北京新聞">
+    <title lang="zh">這裡是北京（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215014100 +0800" stop="20261215021100 +0800" channel="北京新聞">
+    <title lang="zh">精彩待續</title>
+  </programme>
+  <programme start="20261215054500 +0800" stop="20261215060000 +0800" channel="北京新聞">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261215060000 +0800" stop="20261215070000 +0800" channel="北京新聞">
+    <title lang="zh">特別關注（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215070000 +0800" stop="20261215090000 +0800" channel="北京新聞">
+    <title lang="zh">北京您早（與北京衛視並機直播）</title>
+  </programme>
+  <programme start="20261215090300 +0800" stop="20261215094525 +0800" channel="北京新聞">
+    <title lang="zh">《劇場》39集劇：鼓樓外（33）</title>
+  </programme>
+  <programme start="20261215094800 +0800" stop="20261215103036 +0800" channel="北京新聞">
+    <title lang="zh">《劇場》39集劇：鼓樓外（34）</title>
+  </programme>
+  <programme start="20261215103400 +0800" stop="20261215111639 +0800" channel="北京新聞">
+    <title lang="zh">《劇場》39集劇：鼓樓外（35）</title>
+  </programme>
+  <programme start="20261215112000 +0800" stop="20261215120000 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215130000 +0800" channel="北京新聞">
+    <title lang="zh">特別關注（與北京衛視並機直播）</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215131000 +0800" channel="北京新聞">
+    <title lang="zh">都市陽光（2026-12-15）</title>
+  </programme>
+  <programme start="20261215131200 +0800" stop="20261215133200 +0800" channel="北京新聞">
+    <title lang="zh">這裡是北京（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215133400 +0800" stop="20261215140400 +0800" channel="北京新聞">
+    <title lang="zh">生活幫幫忙（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215140700 +0800" stop="20261215152700 +0800" channel="北京新聞">
+    <title lang="zh">新聞紀即時間（2026-12-15）</title>
+  </programme>
+  <programme start="20261215152900 +0800" stop="20261215160900 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-14）重播</title>
+  </programme>
+  <programme start="20261215161000 +0800" stop="20261215165519 +0800" channel="北京新聞">
+    <title lang="zh">《下午劇場》40集劇：公訴（8）</title>
+  </programme>
+  <programme start="20261215165700 +0800" stop="20261215174015 +0800" channel="北京新聞">
+    <title lang="zh">《下午劇場》40集劇：公訴（9）</title>
+  </programme>
+  <programme start="20261215174200 +0800" stop="20261215182723 +0800" channel="北京新聞">
+    <title lang="zh">《下午劇場》40集劇：公訴（10）</title>
+  </programme>
+  <programme start="20261215183000 +0800" stop="20261215185500 +0800" channel="北京新聞">
+    <title lang="zh">北京新聞（與北京衛視並機直播）</title>
+  </programme>
+  <programme start="20261215185500 +0800" stop="20261215185812 +0800" channel="北京新聞">
+    <title lang="zh">天氣預報</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215192000 +0800" channel="北京新聞">
+    <title lang="zh">這裡是北京（2026-12-15）</title>
+  </programme>
+  <programme start="20261215192000 +0800" stop="20261215195600 +0800" channel="北京新聞">
+    <title lang="zh">都市晚高峰（2026-12-15）直播</title>
+  </programme>
+  <programme start="20261215195600 +0800" stop="20261215200600 +0800" channel="北京新聞">
+    <title lang="zh">科技新視點（2026-12-15）</title>
+  </programme>
+  <programme start="20261215200600 +0800" stop="20261215203600 +0800" channel="北京新聞">
+    <title lang="zh">法治進行時精華版（2026-12-15）</title>
+  </programme>
+  <programme start="20261215203600 +0800" stop="20261215211500 +0800" channel="北京新聞">
+    <title lang="zh">引擎 創新的力量（二）</title>
+  </programme>
+  <programme start="20261215211500 +0800" stop="20261215215500 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-15）直播</title>
+  </programme>
+  <programme start="20261215215500 +0800" stop="20261215220000 +0800" channel="北京新聞">
+    <title lang="zh">交通警示錄（2026-12-15）</title>
+  </programme>
+  <programme start="20261215220000 +0800" stop="20261215223000 +0800" channel="北京新聞">
+    <title lang="zh">首都晚間報道（2026-12-15）直播</title>
+  </programme>
+  <programme start="20261215223000 +0800" stop="20261215225500 +0800" channel="北京新聞">
+    <title lang="zh">北京新聞（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261215230000 +0800" stop="20261216002000 +0800" channel="北京新聞">
+    <title lang="zh">新聞紀即時間（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216002500 +0800" stop="20261216010500 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216010800 +0800" stop="20261216012300 +0800" channel="北京新聞">
+    <title lang="zh">每日文藝播報（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216012600 +0800" stop="20261216015600 +0800" channel="北京新聞">
+    <title lang="zh">首都晚間報道（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216060000 +0800" channel="北京新聞">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216070000 +0800" channel="北京新聞">
+    <title lang="zh">特別關注（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216070000 +0800" stop="20261216090000 +0800" channel="北京新聞">
+    <title lang="zh">北京您早（與北京衛視並機直播）</title>
+  </programme>
+  <programme start="20261216090200 +0800" stop="20261216094436 +0800" channel="北京新聞">
+    <title lang="zh">《劇場》39集劇：鼓樓外（36）</title>
+  </programme>
+  <programme start="20261216094700 +0800" stop="20261216102751 +0800" channel="北京新聞">
+    <title lang="zh">《劇場》39集劇：鼓樓外（37）</title>
+  </programme>
+  <programme start="20261216103000 +0800" stop="20261216111258 +0800" channel="北京新聞">
+    <title lang="zh">《劇場》39集劇：鼓樓外（38）</title>
+  </programme>
+  <programme start="20261216111500 +0800" stop="20261216112000 +0800" channel="北京新聞">
+    <title lang="zh">交通警示錄（2026-12-15）</title>
+  </programme>
+  <programme start="20261216112000 +0800" stop="20261216120000 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216120000 +0800" stop="20261216130000 +0800" channel="北京新聞">
+    <title lang="zh">特別關注（與北京衛視並機直播）</title>
+  </programme>
+  <programme start="20261216130000 +0800" stop="20261216131000 +0800" channel="北京新聞">
+    <title lang="zh">都市陽光（2026-12-16）</title>
+  </programme>
+  <programme start="20261216131300 +0800" stop="20261216133300 +0800" channel="北京新聞">
+    <title lang="zh">這裡是北京（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216133500 +0800" stop="20261216140500 +0800" channel="北京新聞">
+    <title lang="zh">生活幫幫忙（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216140800 +0800" stop="20261216152800 +0800" channel="北京新聞">
+    <title lang="zh">新聞紀即時間（2026-12-16）</title>
+  </programme>
+  <programme start="20261216152800 +0800" stop="20261216160800 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-15）重播</title>
+  </programme>
+  <programme start="20261216160900 +0800" stop="20261216165404 +0800" channel="北京新聞">
+    <title lang="zh">《下午劇場》40集劇：公訴（11）</title>
+  </programme>
+  <programme start="20261216165600 +0800" stop="20261216174111 +0800" channel="北京新聞">
+    <title lang="zh">《下午劇場》40集劇：公訴（12）</title>
+  </programme>
+  <programme start="20261216174300 +0800" stop="20261216182732 +0800" channel="北京新聞">
+    <title lang="zh">《下午劇場》40集劇：公訴（13）</title>
+  </programme>
+  <programme start="20261216183000 +0800" stop="20261216185500 +0800" channel="北京新聞">
+    <title lang="zh">北京新聞（與北京衛視並機直播）</title>
+  </programme>
+  <programme start="20261216185500 +0800" stop="20261216185812 +0800" channel="北京新聞">
+    <title lang="zh">天氣預報</title>
+  </programme>
+  <programme start="20261216190000 +0800" stop="20261216192000 +0800" channel="北京新聞">
+    <title lang="zh">這裡是北京（2026-12-16）</title>
+  </programme>
+  <programme start="20261216192000 +0800" stop="20261216195230 +0800" channel="北京新聞">
+    <title lang="zh">都市晚高峰（2026-12-16）直播</title>
+  </programme>
+  <programme start="20261216195200 +0800" stop="20261216200200 +0800" channel="北京新聞">
+    <title lang="zh">科技新視點（2026-12-16）</title>
+  </programme>
+  <programme start="20261216200200 +0800" stop="20261216203200 +0800" channel="北京新聞">
+    <title lang="zh">法治進行時精華版（2026-12-16）</title>
+  </programme>
+  <programme start="20261216203200 +0800" stop="20261216211430 +0800" channel="北京新聞">
+    <title lang="zh">引擎 創新的力量（三）</title>
+  </programme>
+  <programme start="20261216211500 +0800" stop="20261216215500 +0800" channel="北京新聞">
+    <title lang="zh">紅綠燈（2026-12-16）直播</title>
+  </programme>
+  <programme start="20261216215500 +0800" stop="20261216220000 +0800" channel="北京新聞">
+    <title lang="zh">交通警示錄（2026-12-16）</title>
+  </programme>
+  <programme start="20261216220000 +0800" stop="20261216223000 +0800" channel="北京新聞">
+    <title lang="zh">首都晚間報道（2026-12-16）直播</title>
+  </programme>
+  <programme start="20261216223000 +0800" stop="20261216225500 +0800" channel="北京新聞">
+    <title lang="zh">北京新聞（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261216230000 +0800" stop="20261217002000 +0800" channel="北京新聞">
+    <title lang="zh">新聞紀即時間（2026-12-16）重播</title>
+  </programme>
+  <programme start="20261215000400 +0800" stop="20261215002400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">音樂公主愛美莉第二季（8）</title>
+  </programme>
+  <programme start="20261215002400 +0800" stop="20261215004400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">音樂公主愛美莉第二季（9）</title>
+  </programme>
+  <programme start="20261215004400 +0800" stop="20261215010400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">音樂公主愛美莉第二季（10）</title>
+  </programme>
+  <programme start="20261215010400 +0800" stop="20261215012400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">音樂公主愛美莉第二季（11）</title>
+  </programme>
+  <programme start="20261215012400 +0800" stop="20261215014400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">音樂公主愛美莉第二季（12）</title>
+  </programme>
+  <programme start="20261215014400 +0800" stop="20261215020400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">音樂公主愛美莉第二季（13）</title>
+  </programme>
+  <programme start="20261215020400 +0800" stop="20261215022400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（7）</title>
+  </programme>
+  <programme start="20261215022400 +0800" stop="20261215024400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（8）</title>
+  </programme>
+  <programme start="20261215024400 +0800" stop="20261215030400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（9）</title>
+  </programme>
+  <programme start="20261215030400 +0800" stop="20261215032400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（10）</title>
+  </programme>
+  <programme start="20261215032400 +0800" stop="20261215034400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（11）</title>
+  </programme>
+  <programme start="20261215034400 +0800" stop="20261215040400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（12）</title>
+  </programme>
+  <programme start="20261215040400 +0800" stop="20261215042400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">豬豬俠之超星五靈俠第七季（13）</title>
+  </programme>
+  <programme start="20261215043200 +0800" stop="20261215045200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（1）</title>
+  </programme>
+  <programme start="20261215045200 +0800" stop="20261215051200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（2）</title>
+  </programme>
+  <programme start="20261215051200 +0800" stop="20261215053200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（3）</title>
+  </programme>
+  <programme start="20261215053600 +0800" stop="20261215055600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（4）</title>
+  </programme>
+  <programme start="20261215060000 +0800" stop="20261215062000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：霸王龍雷奇第二季（6）</title>
+  </programme>
+  <programme start="20261215062000 +0800" stop="20261215064000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（5）</title>
+  </programme>
+  <programme start="20261215064100 +0800" stop="20261215070100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（6）</title>
+  </programme>
+  <programme start="20261215070100 +0800" stop="20261215072100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（7）</title>
+  </programme>
+  <programme start="20261215072200 +0800" stop="20261215074200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（8）</title>
+  </programme>
+  <programme start="20261215074200 +0800" stop="20261215080200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（9）</title>
+  </programme>
+  <programme start="20261215080300 +0800" stop="20261215082300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：豬豬俠之競速小英雄第11季（11）</title>
+  </programme>
+  <programme start="20261215082300 +0800" stop="20261215084300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：豬豬俠之競速小英雄第11季（12）</title>
+  </programme>
+  <programme start="20261215084300 +0800" stop="20261215090300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（4）</title>
+  </programme>
+  <programme start="20261215090400 +0800" stop="20261215092400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（5）</title>
+  </programme>
+  <programme start="20261215092400 +0800" stop="20261215094400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（6）</title>
+  </programme>
+  <programme start="20261215094500 +0800" stop="20261215100500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（7）</title>
+  </programme>
+  <programme start="20261215100500 +0800" stop="20261215102500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（17）</title>
+  </programme>
+  <programme start="20261215102500 +0800" stop="20261215104500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（18）</title>
+  </programme>
+  <programme start="20261215104600 +0800" stop="20261215110600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（19）</title>
+  </programme>
+  <programme start="20261215110600 +0800" stop="20261215112600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（20）</title>
+  </programme>
+  <programme start="20261215112700 +0800" stop="20261215114700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（21）</title>
+  </programme>
+  <programme start="20261215114800 +0800" stop="20261215120800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（22）</title>
+  </programme>
+  <programme start="20261215120900 +0800" stop="20261215122900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（23）</title>
+  </programme>
+  <programme start="20261215122900 +0800" stop="20261215125200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（25）</title>
+  </programme>
+  <programme start="20261215125400 +0800" stop="20261215131700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（26）</title>
+  </programme>
+  <programme start="20261215131700 +0800" stop="20261215134000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（27）</title>
+  </programme>
+  <programme start="20261215134000 +0800" stop="20261215140300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（28）</title>
+  </programme>
+  <programme start="20261215140300 +0800" stop="20261215142600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（29）</title>
+  </programme>
+  <programme start="20261215142600 +0800" stop="20261215144900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（30）</title>
+  </programme>
+  <programme start="20261215145000 +0800" stop="20261215151300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（31）</title>
+  </programme>
+  <programme start="20261215151300 +0800" stop="20261215153300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（5）</title>
+  </programme>
+  <programme start="20261215153300 +0800" stop="20261215155300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（6）</title>
+  </programme>
+  <programme start="20261215155300 +0800" stop="20261215161300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（7）</title>
+  </programme>
+  <programme start="20261215161400 +0800" stop="20261215163400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（8）</title>
+  </programme>
+  <programme start="20261215163400 +0800" stop="20261215165400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（7）</title>
+  </programme>
+  <programme start="20261215165500 +0800" stop="20261215171500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（8）</title>
+  </programme>
+  <programme start="20261215171600 +0800" stop="20261215173600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（9）</title>
+  </programme>
+  <programme start="20261215173700 +0800" stop="20261215175700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（10）</title>
+  </programme>
+  <programme start="20261215175900 +0800" stop="20261215181900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（11）</title>
+  </programme>
+  <programme start="20261215182000 +0800" stop="20261215184000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：奇妙萌可之奇蹟公主（3）</title>
+  </programme>
+  <programme start="20261215184000 +0800" stop="20261215190000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：奇妙萌可之奇蹟公主（4）</title>
+  </programme>
+  <programme start="20261215190100 +0800" stop="20261215194100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場（上）（2026-12-15）</title>
+  </programme>
+  <programme start="20261215194300 +0800" stop="20261215202300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場（下）（2026-12-15）</title>
+  </programme>
+  <programme start="20261215202600 +0800" stop="20261215204600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界第二季（21）</title>
+  </programme>
+  <programme start="20261215204600 +0800" stop="20261215210600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界第二季（22）</title>
+  </programme>
+  <programme start="20261215210700 +0800" stop="20261215212700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界第二季（23）</title>
+  </programme>
+  <programme start="20261215212700 +0800" stop="20261215214700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界第二季（24）</title>
+  </programme>
+  <programme start="20261215214800 +0800" stop="20261215220800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：熊出沒之小小世界第二季（25）</title>
+  </programme>
+  <programme start="20261215220800 +0800" stop="20261215222800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：熊出沒之小小世界第二季（26）</title>
+  </programme>
+  <programme start="20261215222800 +0800" stop="20261215223200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：天線寶寶出來玩（81）</title>
+  </programme>
+  <programme start="20261215223200 +0800" stop="20261215223600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：天線寶寶出來玩（82）</title>
+  </programme>
+  <programme start="20261215224000 +0800" stop="20261215230000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：海爾兄弟20週年紀念版（17）</title>
+  </programme>
+  <programme start="20261215230100 +0800" stop="20261215232100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：海爾兄弟20週年紀念版（18）</title>
+  </programme>
+  <programme start="20261215232500 +0800" stop="20261215234500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：哪吒鬧海（1）</title>
+  </programme>
+  <programme start="20261215234500 +0800" stop="20261216000500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：哪吒鬧海（2）</title>
+  </programme>
+  <programme start="20261216001400 +0800" stop="20261216003400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（4）</title>
+  </programme>
+  <programme start="20261216003400 +0800" stop="20261216005400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（5）</title>
+  </programme>
+  <programme start="20261216005400 +0800" stop="20261216011400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（6）</title>
+  </programme>
+  <programme start="20261216011400 +0800" stop="20261216013400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（7）</title>
+  </programme>
+  <programme start="20261216013400 +0800" stop="20261216015400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">熊出沒之小小世界（8）</title>
+  </programme>
+  <programme start="20261216054500 +0800" stop="20261216060000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">播前樂</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216062000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：霸王龍雷奇第二季（7）</title>
+  </programme>
+  <programme start="20261216062000 +0800" stop="20261216064000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（9）</title>
+  </programme>
+  <programme start="20261216064100 +0800" stop="20261216070100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（10）</title>
+  </programme>
+  <programme start="20261216070100 +0800" stop="20261216072100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（11）</title>
+  </programme>
+  <programme start="20261216072200 +0800" stop="20261216074200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（12）</title>
+  </programme>
+  <programme start="20261216074200 +0800" stop="20261216080200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷起床號：熊熊幫幫團第三季（13）</title>
+  </programme>
+  <programme start="20261216080300 +0800" stop="20261216082300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：豬豬俠之競速小英雄第11季（12）</title>
+  </programme>
+  <programme start="20261216082300 +0800" stop="20261216084300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：豬豬俠之競速小英雄第11季（13）</title>
+  </programme>
+  <programme start="20261216084300 +0800" stop="20261216090300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（7）</title>
+  </programme>
+  <programme start="20261216090400 +0800" stop="20261216092400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（8）</title>
+  </programme>
+  <programme start="20261216092400 +0800" stop="20261216094400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（9）</title>
+  </programme>
+  <programme start="20261216094500 +0800" stop="20261216100500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：奶龍之奇妙冒險（10）</title>
+  </programme>
+  <programme start="20261216100500 +0800" stop="20261216102500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（24）</title>
+  </programme>
+  <programme start="20261216102500 +0800" stop="20261216104500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（25）</title>
+  </programme>
+  <programme start="20261216104600 +0800" stop="20261216110600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（26）</title>
+  </programme>
+  <programme start="20261216110600 +0800" stop="20261216112600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（1）</title>
+  </programme>
+  <programme start="20261216112700 +0800" stop="20261216114700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（2）</title>
+  </programme>
+  <programme start="20261216114800 +0800" stop="20261216120800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（3）</title>
+  </programme>
+  <programme start="20261216120900 +0800" stop="20261216122900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（4）</title>
+  </programme>
+  <programme start="20261216122900 +0800" stop="20261216125200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：小蜘蛛（32）</title>
+  </programme>
+  <programme start="20261216125400 +0800" stop="20261216131600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：汪汪隊立大功第九季（1）</title>
+  </programme>
+  <programme start="20261216131600 +0800" stop="20261216133800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：汪汪隊立大功第九季（2）</title>
+  </programme>
+  <programme start="20261216133800 +0800" stop="20261216140000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：汪汪隊立大功第九季（3）</title>
+  </programme>
+  <programme start="20261216140000 +0800" stop="20261216142200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：汪汪隊立大功第九季（4）</title>
+  </programme>
+  <programme start="20261216142200 +0800" stop="20261216144400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：汪汪隊立大功第九季（5）</title>
+  </programme>
+  <programme start="20261216144500 +0800" stop="20261216150700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：汪汪隊立大功第九季（6）</title>
+  </programme>
+  <programme start="20261216150700 +0800" stop="20261216152700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（9）</title>
+  </programme>
+  <programme start="20261216152700 +0800" stop="20261216154700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（10）</title>
+  </programme>
+  <programme start="20261216154700 +0800" stop="20261216160700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（11）</title>
+  </programme>
+  <programme start="20261216160800 +0800" stop="20261216162800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物（12）</title>
+  </programme>
+  <programme start="20261216162800 +0800" stop="20261216164800 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷日間劇場：熊出沒之神奇寶物第二季（13）</title>
+  </programme>
+  <programme start="20261216164900 +0800" stop="20261216170900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（14）</title>
+  </programme>
+  <programme start="20261216171000 +0800" stop="20261216173000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（15）</title>
+  </programme>
+  <programme start="20261216173100 +0800" stop="20261216175100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（16）</title>
+  </programme>
+  <programme start="20261216175300 +0800" stop="20261216181300 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之神奇寶物第二季（17）</title>
+  </programme>
+  <programme start="20261216181400 +0800" stop="20261216183400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：奇妙萌可之奇蹟公主（4）</title>
+  </programme>
+  <programme start="20261216183400 +0800" stop="20261216185400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：奇妙萌可之奇蹟公主（5）</title>
+  </programme>
+  <programme start="20261216185500 +0800" stop="20261216193500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場（上）（2026-12-16）</title>
+  </programme>
+  <programme start="20261216193700 +0800" stop="20261216201700 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場（下）（2026-12-16）</title>
+  </programme>
+  <programme start="20261216202000 +0800" stop="20261216204000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界（1）</title>
+  </programme>
+  <programme start="20261216204000 +0800" stop="20261216210000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界（2）</title>
+  </programme>
+  <programme start="20261216210100 +0800" stop="20261216212100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界（3）</title>
+  </programme>
+  <programme start="20261216212100 +0800" stop="20261216214100 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷成長劇場：熊出沒之小小世界（4）</title>
+  </programme>
+  <programme start="20261216214200 +0800" stop="20261216220200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：熊出沒之小小世界（5）</title>
+  </programme>
+  <programme start="20261216220200 +0800" stop="20261216222200 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：熊出沒之小小世界（6）</title>
+  </programme>
+  <programme start="20261216222200 +0800" stop="20261216222600 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：天線寶寶出來玩（83）</title>
+  </programme>
+  <programme start="20261216222600 +0800" stop="20261216223000 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：天線寶寶出來玩（84）</title>
+  </programme>
+  <programme start="20261216223400 +0800" stop="20261216225400 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：海爾兄弟20週年紀念版（19）</title>
+  </programme>
+  <programme start="20261216225500 +0800" stop="20261216231500 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：海爾兄弟20週年紀念版（20）</title>
+  </programme>
+  <programme start="20261216231900 +0800" stop="20261216233900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：哪吒鬧海（3）</title>
+  </programme>
+  <programme start="20261216233900 +0800" stop="20261216235900 +0800" channel="北京卡酷少兒">
+    <title lang="zh">卡酷晚間劇場：黑貓警長（1）</title>
   </programme>
   <programme start="20261215000000 +0800" stop="20261215003500 +0800" channel="上海東方衛視">
     <title>電視連續劇：《錦繡未央》（24）</title>
