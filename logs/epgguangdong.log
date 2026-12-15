@@ -45,99 +45,6 @@
   <channel id="GRTN生活频道">
     <display-name lang="zh">GRTN生活频道</display-name>
   </channel>
-  <programme start="20261215001600 +0800" stop="20261215014500 +0800" channel="广东卫视">
-    <title lang="zh">万水千山</title>
-  </programme>
-  <programme start="20261215014500 +0800" stop="20261215050000 +0800" channel="广东卫视">
-    <title lang="zh">重播节目、纪录片</title>
-  </programme>
-  <programme start="20261215050000 +0800" stop="20261215054000 +0800" channel="广东卫视">
-    <title lang="zh">前途无量(10)</title>
-  </programme>
-  <programme start="20261215054000 +0800" stop="20261215063000 +0800" channel="广东卫视">
-    <title lang="zh">前途无量(11)</title>
-  </programme>
-  <programme start="20261215063000 +0800" stop="20261215065700 +0800" channel="广东卫视">
-    <title lang="zh">广东新闻联播重播</title>
-  </programme>
-  <programme start="20261215065700 +0800" stop="20261215070000 +0800" channel="广东卫视">
-    <title lang="zh">早间天气预报</title>
-  </programme>
-  <programme start="20261215070000 +0800" stop="20261215073000 +0800" channel="广东卫视">
-    <title lang="zh">慢直播:大美南粤</title>
-  </programme>
-  <programme start="20261215073000 +0800" stop="20261215074700 +0800" channel="广东卫视">
-    <title lang="zh">动画:海底小纵队</title>
-  </programme>
-  <programme start="20261215074700 +0800" stop="20261215085000 +0800" channel="广东卫视">
-    <title lang="zh">手枪队(6)</title>
-  </programme>
-  <programme start="20261215085000 +0800" stop="20261215094200 +0800" channel="广东卫视">
-    <title lang="zh">手枪队(7)</title>
-  </programme>
-  <programme start="20261215094200 +0800" stop="20261215103600 +0800" channel="广东卫视">
-    <title lang="zh">手枪队(8)</title>
-  </programme>
-  <programme start="20261215103600 +0800" stop="20261215112600 +0800" channel="广东卫视">
-    <title lang="zh">手枪队(9)</title>
-  </programme>
-  <programme start="20261215112600 +0800" stop="20261215120000 +0800" channel="广东卫视">
-    <title lang="zh">见多食广</title>
-  </programme>
-  <programme start="20261215120000 +0800" stop="20261215122300 +0800" channel="广东卫视">
-    <title lang="zh">午间新闻</title>
-  </programme>
-  <programme start="20261215122300 +0800" stop="20261215131600 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(7)</title>
-  </programme>
-  <programme start="20261215131600 +0800" stop="20261215140500 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(8)</title>
-  </programme>
-  <programme start="20261215140500 +0800" stop="20261215145600 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(9)</title>
-  </programme>
-  <programme start="20261215145600 +0800" stop="20261215155000 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(10)</title>
-  </programme>
-  <programme start="20261215155000 +0800" stop="20261215164500 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(11)</title>
-  </programme>
-  <programme start="20261215164500 +0800" stop="20261215174300 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(12)</title>
-  </programme>
-  <programme start="20261215174300 +0800" stop="20261215183000 +0800" channel="广东卫视">
-    <title lang="zh">铁道游击队(13)</title>
-  </programme>
-  <programme start="20261215183000 +0800" stop="20261215185600 +0800" channel="广东卫视">
-    <title lang="zh">广东新闻联播</title>
-  </programme>
-  <programme start="20261215185600 +0800" stop="20261215190000 +0800" channel="广东卫视">
-    <title lang="zh">天气预报</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215193500 +0800" channel="广东卫视">
-    <title lang="zh">转播中央台新闻联播</title>
-  </programme>
-  <programme start="20261215193500 +0800" stop="20261215202600 +0800" channel="广东卫视">
-    <title lang="zh">交锋(25)</title>
-  </programme>
-  <programme start="20261215202600 +0800" stop="20261215212000 +0800" channel="广东卫视">
-    <title lang="zh">交锋(26)</title>
-  </programme>
-  <programme start="20261215212000 +0800" stop="20261215214400 +0800" channel="广东卫视">
-    <title lang="zh">晚间新闻</title>
-  </programme>
-  <programme start="20261215214400 +0800" stop="20261215222900 +0800" channel="广东卫视">
-    <title lang="zh">醒来(9)</title>
-  </programme>
-  <programme start="20261215222900 +0800" stop="20261215231400 +0800" channel="广东卫视">
-    <title lang="zh">醒来(10)</title>
-  </programme>
-  <programme start="20261215231400 +0800" stop="20261215234500 +0800" channel="广东卫视">
-    <title lang="zh">正义之战</title>
-  </programme>
-  <programme start="20261215234500 +0800" stop="20261216003500 +0800" channel="广东卫视">
-    <title lang="zh">南粤4K画卷</title>
-  </programme>
   <programme start="20261216001600 +0800" stop="20261216014500 +0800" channel="广东卫视">
     <title lang="zh">铁道游击队</title>
   </programme>
@@ -234,47 +141,101 @@
   <programme start="20261216234500 +0800" stop="20261217001600 +0800" channel="广东卫视">
     <title lang="zh">南粤4K画卷</title>
   </programme>
-  <programme start="20261215000500 +0800" stop="20261215011500 +0800" channel="广东珠江">
-    <title lang="zh">今日关注(重播)</title>
+  <programme start="20261217001400 +0800" stop="20261217020800 +0800" channel="广东卫视">
+    <title lang="zh">林海雪原</title>
   </programme>
-  <programme start="20261215011500 +0800" stop="20261215060000 +0800" channel="广东珠江">
-    <title lang="zh">电视剧:雪鹰(12-17)</title>
+  <programme start="20261217020800 +0800" stop="20261217050000 +0800" channel="广东卫视">
+    <title lang="zh">重播节目、纪录片</title>
   </programme>
-  <programme start="20261215060000 +0800" stop="20261215070000 +0800" channel="广东珠江">
-    <title lang="zh">系列短剧:外来媳妇本地郎</title>
+  <programme start="20261217050000 +0800" stop="20261217054000 +0800" channel="广东卫视">
+    <title lang="zh">前途无量(14)</title>
   </programme>
-  <programme start="20261215070000 +0800" stop="20261215081500 +0800" channel="广东珠江">
-    <title lang="zh">今日关注(重播)</title>
+  <programme start="20261217054000 +0800" stop="20261217062400 +0800" channel="广东卫视">
+    <title lang="zh">前途无量(15)</title>
   </programme>
-  <programme start="20261215081500 +0800" stop="20261215165500 +0800" channel="广东珠江">
-    <title lang="zh">传奇剧场:地雷战(34-40)</title>
+  <programme start="20261217062400 +0800" stop="20261217063000 +0800" channel="广东卫视">
+    <title lang="zh">《国宝时刻(第二季)》第1集</title>
   </programme>
-  <programme start="20261215165500 +0800" stop="20261215171000 +0800" channel="广东珠江">
-    <title lang="zh">健康一百岁</title>
+  <programme start="20261217063000 +0800" stop="20261217065700 +0800" channel="广东卫视">
+    <title lang="zh">广东新闻联播重播</title>
   </programme>
-  <programme start="20261215171000 +0800" stop="20261215175000 +0800" channel="广东珠江">
-    <title lang="zh">粤韵风华</title>
+  <programme start="20261217065700 +0800" stop="20261217070000 +0800" channel="广东卫视">
+    <title lang="zh">早间天气预报</title>
   </programme>
-  <programme start="20261215175000 +0800" stop="20261215180000 +0800" channel="广东珠江">
-    <title lang="zh">今日财经</title>
+  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="广东卫视">
+    <title lang="zh">慢直播:大美南粤</title>
   </programme>
-  <programme start="20261215180000 +0800" stop="20261215190000 +0800" channel="广东珠江">
-    <title lang="zh">珠江新闻</title>
+  <programme start="20261217073000 +0800" stop="20261217074700 +0800" channel="广东卫视">
+    <title lang="zh">动画:海底小纵队</title>
   </programme>
-  <programme start="20261215190000 +0800" stop="20261215200000 +0800" channel="广东珠江">
-    <title lang="zh">珠江剧场:花火花红(5)</title>
+  <programme start="20261217074700 +0800" stop="20261217085000 +0800" channel="广东卫视">
+    <title lang="zh">手枪队(14)</title>
   </programme>
-  <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="广东珠江">
-    <title lang="zh">珠江剧场:花火花红(6)</title>
+  <programme start="20261217085000 +0800" stop="20261217094200 +0800" channel="广东卫视">
+    <title lang="zh">手枪队(15)</title>
   </programme>
-  <programme start="20261215210000 +0800" stop="20261215221000 +0800" channel="广东珠江">
-    <title lang="zh">今日关注</title>
+  <programme start="20261217094200 +0800" stop="20261217103600 +0800" channel="广东卫视">
+    <title lang="zh">手枪队(16)</title>
   </programme>
-  <programme start="20261215221000 +0800" stop="20261215230500 +0800" channel="广东珠江">
-    <title lang="zh">王牌剧场:义海(1)</title>
+  <programme start="20261217103600 +0800" stop="20261217120000 +0800" channel="广东卫视">
+    <title lang="zh">手枪队(17)</title>
   </programme>
-  <programme start="20261215230500 +0800" stop="20261216000500 +0800" channel="广东珠江">
-    <title lang="zh">王牌剧场:义海(2)</title>
+  <programme start="20261217120000 +0800" stop="20261217122300 +0800" channel="广东卫视">
+    <title lang="zh">午间新闻</title>
+  </programme>
+  <programme start="20261217122300 +0800" stop="20261217131200 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(21)</title>
+  </programme>
+  <programme start="20261217131200 +0800" stop="20261217140600 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(22)</title>
+  </programme>
+  <programme start="20261217140600 +0800" stop="20261217150100 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(23)</title>
+  </programme>
+  <programme start="20261217150100 +0800" stop="20261217155500 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(24)</title>
+  </programme>
+  <programme start="20261217155500 +0800" stop="20261217165200 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(25)</title>
+  </programme>
+  <programme start="20261217165200 +0800" stop="20261217175000 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(26)</title>
+  </programme>
+  <programme start="20261217175000 +0800" stop="20261217183000 +0800" channel="广东卫视">
+    <title lang="zh">铁道游击队(27)</title>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217185600 +0800" channel="广东卫视">
+    <title lang="zh">广东新闻联播</title>
+  </programme>
+  <programme start="20261217185600 +0800" stop="20261217190000 +0800" channel="广东卫视">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217193500 +0800" channel="广东卫视">
+    <title lang="zh">转播中央台新闻联播</title>
+  </programme>
+  <programme start="20261217193500 +0800" stop="20261217202600 +0800" channel="广东卫视">
+    <title lang="zh">交锋(29)</title>
+  </programme>
+  <programme start="20261217202600 +0800" stop="20261217211300 +0800" channel="广东卫视">
+    <title lang="zh">交锋(30)</title>
+  </programme>
+  <programme start="20261217211300 +0800" stop="20261217212000 +0800" channel="广东卫视">
+    <title lang="zh">《国宝时刻(第二季)》第2集</title>
+  </programme>
+  <programme start="20261217212000 +0800" stop="20261217214500 +0800" channel="广东卫视">
+    <title lang="zh">晚间新闻</title>
+  </programme>
+  <programme start="20261217214500 +0800" stop="20261217221500 +0800" channel="广东卫视">
+    <title lang="zh">健康有道</title>
+  </programme>
+  <programme start="20261217221500 +0800" stop="20261217230000 +0800" channel="广东卫视">
+    <title lang="zh">醒来(13)</title>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217234500 +0800" channel="广东卫视">
+    <title lang="zh">醒来(14)</title>
+  </programme>
+  <programme start="20261217234500 +0800" stop="20261218003500 +0800" channel="广东卫视">
+    <title lang="zh">正义之战</title>
   </programme>
   <programme start="20261216000500 +0800" stop="20261216012000 +0800" channel="广东珠江">
     <title lang="zh">今日关注(重播)</title>
@@ -324,143 +285,59 @@
   <programme start="20261216230500 +0800" stop="20261217000500 +0800" channel="广东珠江">
     <title lang="zh">王牌剧场:义海(4)</title>
   </programme>
-  <programme start="20261215000000 +0800" stop="20261215003000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
+  <programme start="20261217000500 +0800" stop="20261217012000 +0800" channel="广东珠江">
+    <title lang="zh">今日关注(重播)</title>
   </programme>
-  <programme start="20261215003000 +0800" stop="20261215005000 +0800" channel="广东新闻">
-    <title lang="zh">老广的味道</title>
+  <programme start="20261217012000 +0800" stop="20261217060000 +0800" channel="广东珠江">
+    <title lang="zh">电视剧:雪鹰(22-27)</title>
   </programme>
-  <programme start="20261215005000 +0800" stop="20261215010000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
+  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="广东珠江">
+    <title lang="zh">系列短剧:外来媳妇本地郎</title>
   </programme>
-  <programme start="20261215010000 +0800" stop="20261215014500 +0800" channel="广东新闻">
-    <title lang="zh">今日一线</title>
+  <programme start="20261217070000 +0800" stop="20261217080500 +0800" channel="广东珠江">
+    <title lang="zh">今日关注(重播)</title>
   </programme>
-  <programme start="20261215014500 +0800" stop="20261215020500 +0800" channel="广东新闻">
-    <title lang="zh">老广的味道</title>
+  <programme start="20261217080500 +0800" stop="20261217081000 +0800" channel="广东珠江">
+    <title lang="zh">幸福的家</title>
   </programme>
-  <programme start="20261215020500 +0800" stop="20261215054000 +0800" channel="广东新闻">
+  <programme start="20261217081000 +0800" stop="20261217164500 +0800" channel="广东珠江">
+    <title lang="zh">传奇剧场:侦察英雄(2-8)</title>
+  </programme>
+  <programme start="20261217164500 +0800" stop="20261217165000 +0800" channel="广东珠江">
+    <title lang="zh">幸福的家</title>
+  </programme>
+  <programme start="20261217165000 +0800" stop="20261217165500 +0800" channel="广东珠江">
+    <title lang="zh">新型婚育文化系列片</title>
+  </programme>
+  <programme start="20261217165500 +0800" stop="20261217171000 +0800" channel="广东珠江">
+    <title lang="zh">健康一百岁</title>
+  </programme>
+  <programme start="20261217171000 +0800" stop="20261217175000 +0800" channel="广东珠江">
+    <title lang="zh">粤韵风华</title>
+  </programme>
+  <programme start="20261217175000 +0800" stop="20261217180000 +0800" channel="广东珠江">
+    <title lang="zh">今日财经</title>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217190000 +0800" channel="广东珠江">
+    <title lang="zh">珠江新闻</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="广东珠江">
+    <title lang="zh">珠江剧场:花火花红(9)</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="广东珠江">
+    <title lang="zh">珠江剧场:花火花红(10)</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217220000 +0800" channel="广东珠江">
     <title lang="zh">今日关注</title>
   </programme>
-  <programme start="20261215054000 +0800" stop="20261215060000 +0800" channel="广东新闻">
-    <title lang="zh">社会纵横</title>
+  <programme start="20261217220000 +0800" stop="20261217221000 +0800" channel="广东珠江">
+    <title lang="zh">幸福的家</title>
   </programme>
-  <programme start="20261215060000 +0800" stop="20261215063000 +0800" channel="广东新闻">
-    <title lang="zh">直播广东</title>
+  <programme start="20261217221000 +0800" stop="20261217230500 +0800" channel="广东珠江">
+    <title lang="zh">王牌剧场:义海(5)</title>
   </programme>
-  <programme start="20261215063000 +0800" stop="20261215070100 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215070100 +0800" stop="20261215080000 +0800" channel="广东新闻">
-    <title lang="zh">今日关注</title>
-  </programme>
-  <programme start="20261215080000 +0800" stop="20261215083000 +0800" channel="广东新闻">
-    <title lang="zh">广东新闻联播</title>
-  </programme>
-  <programme start="20261215083000 +0800" stop="20261215090000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215090000 +0800" stop="20261215093000 +0800" channel="广东新闻">
-    <title lang="zh">直播广东</title>
-  </programme>
-  <programme start="20261215093000 +0800" stop="20261215100000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215100000 +0800" stop="20261215103000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215103000 +0800" stop="20261215110000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215110000 +0800" stop="20261215113000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215113000 +0800" stop="20261215120000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215120000 +0800" stop="20261215122000 +0800" channel="广东新闻">
-    <title lang="zh">午间新闻</title>
-  </programme>
-  <programme start="20261215122000 +0800" stop="20261215123000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215130000 +0800" stop="20261215133000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215133000 +0800" stop="20261215140000 +0800" channel="广东新闻">
-    <title lang="zh">爱了广货</title>
-  </programme>
-  <programme start="20261215140000 +0800" stop="20261215144000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215144000 +0800" stop="20261215150000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215150000 +0800" stop="20261215153000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215153000 +0800" stop="20261215160000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215160000 +0800" stop="20261215163000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215163000 +0800" stop="20261215170000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215170000 +0800" stop="20261215173000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215173000 +0800" stop="20261215180000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215180000 +0800" stop="20261215183000 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215183000 +0800" stop="20261215190000 +0800" channel="广东新闻">
-    <title lang="zh">爱了广货</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215192500 +0800" channel="广东新闻">
-    <title lang="zh">正点播报</title>
-  </programme>
-  <programme start="20261215192500 +0800" stop="20261215193000 +0800" channel="广东新闻">
-    <title lang="zh">天气预报</title>
-  </programme>
-  <programme start="20261215193000 +0800" stop="20261215200000 +0800" channel="广东新闻">
-    <title lang="zh">广东新闻联播</title>
-  </programme>
-  <programme start="20261215200000 +0800" stop="20261215203000 +0800" channel="广东新闻">
-    <title lang="zh">直播广东</title>
-  </programme>
-  <programme start="20261215203000 +0800" stop="20261215205000 +0800" channel="广东新闻">
-    <title lang="zh">老广的味道</title>
-  </programme>
-  <programme start="20261215205000 +0800" stop="20261215210000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261215211000 +0800" channel="广东新闻">
-    <title lang="zh">社会纵横</title>
-  </programme>
-  <programme start="20261215211000 +0800" stop="20261215213000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215213000 +0800" stop="20261215220500 +0800" channel="广东新闻">
-    <title lang="zh">今日一线</title>
-  </programme>
-  <programme start="20261215220500 +0800" stop="20261215222000 +0800" channel="广东新闻">
-    <title lang="zh">广粤甄选</title>
-  </programme>
-  <programme start="20261215222000 +0800" stop="20261215223000 +0800" channel="广东新闻">
-    <title lang="zh">社会纵横</title>
-  </programme>
-  <programme start="20261215223000 +0800" stop="20261215230000 +0800" channel="广东新闻">
-    <title lang="zh">新闻夜线</title>
-  </programme>
-  <programme start="20261215230000 +0800" stop="20261215235000 +0800" channel="广东新闻">
-    <title lang="zh">今日关注</title>
+  <programme start="20261217230500 +0800" stop="20261218000500 +0800" channel="广东珠江">
+    <title lang="zh">王牌剧场:义海(6)</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216003000 +0800" channel="广东新闻">
     <title lang="zh">广粤甄选</title>
@@ -600,50 +477,143 @@
   <programme start="20261216230000 +0800" stop="20261216235000 +0800" channel="广东新闻">
     <title lang="zh">今日关注</title>
   </programme>
-  <programme start="20261215070500 +0800" stop="20261215081500 +0800" channel="广东民生">
-    <title lang="zh">DV现场</title>
+  <programme start="20261217000000 +0800" stop="20261217003000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
   </programme>
-  <programme start="20261215081500 +0800" stop="20261215095000 +0800" channel="广东民生">
-    <title lang="zh">冰雨火</title>
+  <programme start="20261217003000 +0800" stop="20261217005000 +0800" channel="广东新闻">
+    <title lang="zh">老广的味道</title>
   </programme>
-  <programme start="20261215095000 +0800" stop="20261215120000 +0800" channel="广东民生">
-    <title lang="zh">民生微剧场</title>
+  <programme start="20261217005000 +0800" stop="20261217010000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
   </programme>
-  <programme start="20261215120000 +0800" stop="20261215142500 +0800" channel="广东民生">
-    <title lang="zh">DV现场</title>
+  <programme start="20261217010000 +0800" stop="20261217014500 +0800" channel="广东新闻">
+    <title lang="zh">今日一线</title>
   </programme>
-  <programme start="20261215142500 +0800" stop="20261215162000 +0800" channel="广东民生">
-    <title lang="zh">外来媳妇本地郎</title>
+  <programme start="20261217014500 +0800" stop="20261217020500 +0800" channel="广东新闻">
+    <title lang="zh">老广的味道</title>
   </programme>
-  <programme start="20261215162000 +0800" stop="20261215180000 +0800" channel="广东民生">
-    <title lang="zh">好团圆</title>
+  <programme start="20261217020500 +0800" stop="20261217054000 +0800" channel="广东新闻">
+    <title lang="zh">今日关注</title>
   </programme>
-  <programme start="20261215180000 +0800" stop="20261215184500 +0800" channel="广东民生">
-    <title lang="zh">外来媳妇本地郎</title>
+  <programme start="20261217054000 +0800" stop="20261217060000 +0800" channel="广东新闻">
+    <title lang="zh">社会纵横</title>
   </programme>
-  <programme start="20261215184500 +0800" stop="20261215190000 +0800" channel="广东民生">
-    <title lang="zh">DV严选</title>
+  <programme start="20261217060000 +0800" stop="20261217063000 +0800" channel="广东新闻">
+    <title lang="zh">直播广东</title>
   </programme>
-  <programme start="20261215190000 +0800" stop="20261215202500 +0800" channel="广东民生">
-    <title lang="zh">DV现场(5647)</title>
+  <programme start="20261217063000 +0800" stop="20261217070100 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
   </programme>
-  <programme start="20261215202500 +0800" stop="20261215204500 +0800" channel="广东民生">
-    <title lang="zh">全民帮帮忙(1430)</title>
+  <programme start="20261217070100 +0800" stop="20261217080000 +0800" channel="广东新闻">
+    <title lang="zh">今日关注</title>
   </programme>
-  <programme start="20261215204500 +0800" stop="20261215211000 +0800" channel="广东民生">
-    <title lang="zh">热搜榜中榜(790)</title>
+  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="广东新闻">
+    <title lang="zh">广东新闻联播</title>
   </programme>
-  <programme start="20261215211000 +0800" stop="20261215212000 +0800" channel="广东民生">
-    <title lang="zh">宜居大湾区平日版(412)</title>
+  <programme start="20261217083000 +0800" stop="20261217090000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
   </programme>
-  <programme start="20261215212000 +0800" stop="20261215221500 +0800" channel="广东民生">
-    <title lang="zh">民生微剧场</title>
+  <programme start="20261217090000 +0800" stop="20261217093000 +0800" channel="广东新闻">
+    <title lang="zh">直播广东</title>
   </programme>
-  <programme start="20261215221500 +0800" stop="20261215225500 +0800" channel="广东民生">
-    <title lang="zh">爱宠笑园</title>
+  <programme start="20261217093000 +0800" stop="20261217100000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
   </programme>
-  <programme start="20261215225500 +0800" stop="20261215234500 +0800" channel="广东民生">
-    <title lang="zh">DV现场</title>
+  <programme start="20261217100000 +0800" stop="20261217103000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217103000 +0800" stop="20261217110000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217110000 +0800" stop="20261217113000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217113000 +0800" stop="20261217120000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217122000 +0800" channel="广东新闻">
+    <title lang="zh">午间新闻</title>
+  </programme>
+  <programme start="20261217122000 +0800" stop="20261217123000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217123000 +0800" stop="20261217130000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217133000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217133000 +0800" stop="20261217140000 +0800" channel="广东新闻">
+    <title lang="zh">爱了广货</title>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217144000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217144000 +0800" stop="20261217150000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217153000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217153000 +0800" stop="20261217160000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217163000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217163000 +0800" stop="20261217170000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217173000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217173000 +0800" stop="20261217180000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217192500 +0800" channel="广东新闻">
+    <title lang="zh">正点播报</title>
+  </programme>
+  <programme start="20261217192500 +0800" stop="20261217193000 +0800" channel="广东新闻">
+    <title lang="zh">天气预报</title>
+  </programme>
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="广东新闻">
+    <title lang="zh">广东新闻联播</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="广东新闻">
+    <title lang="zh">直播广东</title>
+  </programme>
+  <programme start="20261217203000 +0800" stop="20261217205000 +0800" channel="广东新闻">
+    <title lang="zh">老广的味道</title>
+  </programme>
+  <programme start="20261217205000 +0800" stop="20261217210000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217211000 +0800" channel="广东新闻">
+    <title lang="zh">社会纵横</title>
+  </programme>
+  <programme start="20261217211000 +0800" stop="20261217213000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217213000 +0800" stop="20261217220500 +0800" channel="广东新闻">
+    <title lang="zh">今日一线</title>
+  </programme>
+  <programme start="20261217220500 +0800" stop="20261217222000 +0800" channel="广东新闻">
+    <title lang="zh">广粤甄选</title>
+  </programme>
+  <programme start="20261217222000 +0800" stop="20261217223000 +0800" channel="广东新闻">
+    <title lang="zh">社会纵横</title>
+  </programme>
+  <programme start="20261217223000 +0800" stop="20261217230000 +0800" channel="广东新闻">
+    <title lang="zh">新闻夜线</title>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217235000 +0800" channel="广东新闻">
+    <title lang="zh">今日关注</title>
   </programme>
   <programme start="20261216070500 +0800" stop="20261216081500 +0800" channel="广东民生">
     <title lang="zh">DV现场</title>
@@ -690,68 +660,50 @@
   <programme start="20261216225500 +0800" stop="20261216234500 +0800" channel="广东民生">
     <title lang="zh">DV现场</title>
   </programme>
-  <programme start="20261215005000 +0800" stop="20261215014200 +0800" channel="广东体育">
-    <title lang="zh">重播2027澳大利亚网球公开赛亚太区外卡赛(2)女单半决赛施晗vs朴昭炫</title>
+  <programme start="20261217070500 +0800" stop="20261217081500 +0800" channel="广东民生">
+    <title lang="zh">DV现场</title>
   </programme>
-  <programme start="20261215014200 +0800" stop="20261215024300 +0800" channel="广东体育">
-    <title lang="zh">重播2027澳大利亚网球公开赛亚太区外卡赛(3)女双决赛</title>
+  <programme start="20261217081500 +0800" stop="20261217095000 +0800" channel="广东民生">
+    <title lang="zh">冰雨火</title>
   </programme>
-  <programme start="20261215024300 +0800" stop="20261215030900 +0800" channel="广东体育">
-    <title lang="zh">重播2026中甲第7轮精编版广东广州豹vs南通支云</title>
+  <programme start="20261217095000 +0800" stop="20261217120000 +0800" channel="广东民生">
+    <title lang="zh">民生微剧场</title>
   </programme>
-  <programme start="20261215030900 +0800" stop="20261215041000 +0800" channel="广东体育">
-    <title lang="zh">重播亚运赛场:2026年亚运会选播(0920)之一女排1/4决赛中国vs越南</title>
+  <programme start="20261217120000 +0800" stop="20261217142500 +0800" channel="广东民生">
+    <title lang="zh">DV现场</title>
   </programme>
-  <programme start="20261215041000 +0800" stop="20261215054100 +0800" channel="广东体育">
-    <title lang="zh">重播2026F1第23站阿布扎比大奖赛正赛</title>
+  <programme start="20261217142500 +0800" stop="20261217162000 +0800" channel="广东民生">
+    <title lang="zh">外来媳妇本地郎</title>
   </programme>
-  <programme start="20261215054100 +0800" stop="20261215063500 +0800" channel="广东体育">
-    <title lang="zh">重播亚运赛场:2026年亚运会选播(0924)之一体操女子团体决赛中国vs日本</title>
+  <programme start="20261217162000 +0800" stop="20261217180000 +0800" channel="广东民生">
+    <title lang="zh">好团圆</title>
   </programme>
-  <programme start="20261215063500 +0800" stop="20261215073700 +0800" channel="广东体育">
-    <title lang="zh">重播亚运赛场:2026年亚运会选播(0924)之二体操男子团体决赛中国vs日本</title>
+  <programme start="20261217180000 +0800" stop="20261217184500 +0800" channel="广东民生">
+    <title lang="zh">外来媳妇本地郎</title>
   </programme>
-  <programme start="20261215073730 +0800" stop="20261215083000 +0800" channel="广东体育">
-    <title lang="zh">重播2026中甲第4轮精编版广东广州豹vs无锡吴钩</title>
+  <programme start="20261217184500 +0800" stop="20261217190000 +0800" channel="广东民生">
+    <title lang="zh">DV严选</title>
   </programme>
-  <programme start="20261215083030 +0800" stop="20261215091000 +0800" channel="广东体育">
-    <title lang="zh">重播荣耀时刻:第十五届全国运动会自由式小轮车精选(2)女子决赛</title>
+  <programme start="20261217190000 +0800" stop="20261217202500 +0800" channel="广东民生">
+    <title lang="zh">DV现场(5649)</title>
   </programme>
-  <programme start="20261215091000 +0800" stop="20261215123600 +0800" channel="广东体育">
-    <title lang="zh">直播2026NFL职业橄榄球大联盟常规赛第14周(09:15匹兹堡钢人@杰克逊维尔美洲虎)</title>
+  <programme start="20261217202500 +0800" stop="20261217204500 +0800" channel="广东民生">
+    <title lang="zh">全民帮帮忙(1432)</title>
   </programme>
-  <programme start="20261215123630 +0800" stop="20261215141000 +0800" channel="广东体育">
-    <title lang="zh">重播出奇智胜(990)</title>
+  <programme start="20261217204500 +0800" stop="20261217211000 +0800" channel="广东民生">
+    <title lang="zh">热搜榜中榜(792)</title>
   </programme>
-  <programme start="20261215141000 +0800" stop="20261215153200 +0800" channel="广东体育">
-    <title lang="zh">重播2026国际帆船大奖赛第五站阿联酋迪拜站</title>
+  <programme start="20261217211000 +0800" stop="20261217212000 +0800" channel="广东民生">
+    <title lang="zh">宜居大湾区平日版(414)</title>
   </programme>
-  <programme start="20261215153230 +0800" stop="20261215164000 +0800" channel="广东体育">
-    <title lang="zh">重播羽乐无限:2026世界羽联世界巡回赛韩国公开赛精选(1)女双1/4决赛陈樊淑湉/罗徐敏vs岩永铃/中西贵映</title>
+  <programme start="20261217212000 +0800" stop="20261217221500 +0800" channel="广东民生">
+    <title lang="zh">民生微剧场</title>
   </programme>
-  <programme start="20261215164000 +0800" stop="20261215175000 +0800" channel="广东体育">
-    <title lang="zh">重播2027澳大利亚网球公开赛亚太区外卡赛(5)男单决赛岛袋将vs苏丹诺夫-</title>
+  <programme start="20261217221500 +0800" stop="20261217225500 +0800" channel="广东民生">
+    <title lang="zh">爱宠笑园</title>
   </programme>
-  <programme start="20261215175030 +0800" stop="20261215180500 +0800" channel="广东体育">
-    <title lang="zh">重播点燃21城烟火2026粤超联赛全景回顾</title>
-  </programme>
-  <programme start="20261215180530 +0800" stop="20261215190000 +0800" channel="广东体育">
-    <title lang="zh">重播26-27德甲第13轮精编版霍芬海姆vs拜仁慕尼黑</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215192100 +0800" channel="广东体育">
-    <title lang="zh">直播体育世界</title>
-  </programme>
-  <programme start="20261215192100 +0800" stop="20261215213000 +0800" channel="广东体育">
-    <title lang="zh">直播2026-2027CBA中国男子篮球职业联赛第14轮(19:35深圳马可波罗vs山东高速</title>
-  </programme>
-  <programme start="20261215213030 +0800" stop="20261215224900 +0800" channel="广东体育">
-    <title lang="zh">首播2026世界无人机竞速锦标赛精选(1)</title>
-  </programme>
-  <programme start="20261215224900 +0800" stop="20261215233200 +0800" channel="广东体育">
-    <title lang="zh">首播劲速天地(202639)澳门大赛车-电单车</title>
-  </programme>
-  <programme start="20261215233200 +0800" stop="20261216002200 +0800" channel="广东体育">
-    <title lang="zh">首播德甲精选(262713)</title>
+  <programme start="20261217225500 +0800" stop="20261217234500 +0800" channel="广东民生">
+    <title lang="zh">DV现场</title>
   </programme>
   <programme start="20261216000200 +0800" stop="20261216005400 +0800" channel="广东体育">
     <title lang="zh">重播2026世界泳联高台跳水世界杯·肇庆站精选(1)女子20米</title>
@@ -834,59 +786,89 @@
   <programme start="20261216224900 +0800" stop="20261216233900 +0800" channel="广东体育">
     <title lang="zh">重播2026F1第23站阿布扎比大奖赛正赛</title>
   </programme>
-  <programme start="20261215003500 +0800" stop="20261215012500 +0800" channel="广东大湾区卫视">
-    <title lang="zh">湾区文化坊</title>
+  <programme start="20261217003200 +0800" stop="20261217012400 +0800" channel="广东体育">
+    <title lang="zh">首播26-27CBA赛场第14轮深圳马可波罗vs山东高速</title>
   </programme>
-  <programme start="20261215012500 +0800" stop="20261215013500 +0800" channel="广东大湾区卫视">
-    <title lang="zh">笑口组</title>
+  <programme start="20261217012400 +0800" stop="20261217022800 +0800" channel="广东体育">
+    <title lang="zh">重播26-27CBA赛场第8轮深圳马可波罗vs浙江稠州金租</title>
   </programme>
-  <programme start="20261215013500 +0800" stop="20261215020000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">我爱返寻味</title>
+  <programme start="20261217022800 +0800" stop="20261217032000 +0800" channel="广东体育">
+    <title lang="zh">重播亚运赛场:2026年亚运会选播(0928)之一跳水女子一米板决赛、男子一米板决赛</title>
   </programme>
-  <programme start="20261215020000 +0800" stop="20261215025500 +0800" channel="广东大湾区卫视">
-    <title lang="zh">湾区最新闻</title>
+  <programme start="20261217032000 +0800" stop="20261217041200 +0800" channel="广东体育">
+    <title lang="zh">重播亚运赛场:2026年亚运会选播(0928)之二乒乓球女单决赛孙颖莎vs王曼昱</title>
   </programme>
-  <programme start="20261215025500 +0800" stop="20261215034500 +0800" channel="广东大湾区卫视">
-    <title lang="zh">72家房客</title>
+  <programme start="20261217041200 +0800" stop="20261217042400 +0800" channel="广东体育">
+    <title lang="zh">重播点燃21城烟火2026粤超联赛全景回顾</title>
   </programme>
-  <programme start="20261215060000 +0800" stop="20261215065200 +0800" channel="广东大湾区卫视">
-    <title lang="zh">湾区文化坊</title>
+  <programme start="20261217042400 +0800" stop="20261217045400 +0800" channel="广东体育">
+    <title lang="zh">重播劲速天地(202639)</title>
   </programme>
-  <programme start="20261215065200 +0800" stop="20261215071500 +0800" channel="广东大湾区卫视">
-    <title lang="zh">我爱返寻味</title>
+  <programme start="20261217045400 +0800" stop="20261217053000 +0800" channel="广东体育">
+    <title lang="zh">重播德甲精选(262713)</title>
   </programme>
-  <programme start="20261215071500 +0800" stop="20261215075000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">城事特搜(重播)</title>
+  <programme start="20261217053000 +0800" stop="20261217054400 +0800" channel="广东体育">
+    <title lang="zh">重播亚运会精选10分钟版(2)田径项目</title>
   </programme>
-  <programme start="20261215075000 +0800" stop="20261215152000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">短剧连环炮:72家房客</title>
+  <programme start="20261217054430 +0800" stop="20261217063800 +0800" channel="广东体育">
+    <title lang="zh">重播第三届CBA俱乐部杯D组广东东阳光vs浙江稠州金租</title>
   </programme>
-  <programme start="20261215152000 +0800" stop="20261215153000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">每日运动派</title>
+  <programme start="20261217063830 +0800" stop="20261217071500 +0800" channel="广东体育">
+    <title lang="zh">重播2026中甲第6轮精编版长春亚泰vs广东广州豹</title>
   </programme>
-  <programme start="20261215153000 +0800" stop="20261215183000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">短剧连环炮:72家房客</title>
+  <programme start="20261217071500 +0800" stop="20261217082500 +0800" channel="广东体育">
+    <title lang="zh">重播亚运赛场:2026年亚运会选播(0922)之一女排半决赛中国vs泰国</title>
   </programme>
-  <programme start="20261215183000 +0800" stop="20261215184000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">笑口组</title>
+  <programme start="20261217082500 +0800" stop="20261217090600 +0800" channel="广东体育">
+    <title lang="zh">重播2026中甲第16轮精编版宁波俱乐部vs广东广州豹</title>
   </programme>
-  <programme start="20261215184000 +0800" stop="20261215193000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">城事特搜</title>
+  <programme start="20261217090600 +0800" stop="20261217101900 +0800" channel="广东体育">
+    <title lang="zh">重播2027澳大利亚网球公开赛亚太区外卡赛(3)女双决赛</title>
   </programme>
-  <programme start="20261215193000 +0800" stop="20261215200000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">我爱返寻味</title>
+  <programme start="20261217101930 +0800" stop="20261217110800 +0800" channel="广东体育">
+    <title lang="zh">重播德甲精选(262713)</title>
   </programme>
-  <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">湾区最新闻</title>
+  <programme start="20261217110800 +0800" stop="20261217112300 +0800" channel="广东体育">
+    <title lang="zh">重播荣耀时刻:第十五届全国运动会精选版跳水男子双人3米板决赛</title>
   </programme>
-  <programme start="20261215210000 +0800" stop="20261215231000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">72家房客</title>
+  <programme start="20261217112330 +0800" stop="20261217120000 +0800" channel="广东体育">
+    <title lang="zh">重播26-27德甲第9轮精编版帕德博恩vs法兰克福</title>
   </programme>
-  <programme start="20261215231000 +0800" stop="20261215232000 +0800" channel="广东大湾区卫视">
-    <title lang="zh">湾区文化坊</title>
+  <programme start="20261217120000 +0800" stop="20261217132400 +0800" channel="广东体育">
+    <title lang="zh">重播出奇智胜(992)</title>
   </programme>
-  <programme start="20261215232000 +0800" stop="20261216003500 +0800" channel="广东大湾区卫视">
-    <title lang="zh">72家房客</title>
+  <programme start="20261217132400 +0800" stop="20261217143300 +0800" channel="广东体育">
+    <title lang="zh">重播亚运赛场:2026年亚运会选播(0920)之二乒乓球女团小组赛中国vs尼泊尔</title>
+  </programme>
+  <programme start="20261217143330 +0800" stop="20261217152300 +0800" channel="广东体育">
+    <title lang="zh">重播26-27德甲第13轮精编版霍芬海姆vs拜仁慕尼黑</title>
+  </programme>
+  <programme start="20261217152300 +0800" stop="20261217162900 +0800" channel="广东体育">
+    <title lang="zh">重播羽乐无限:2026世界羽联世界巡回赛法国公开赛精选(2)混双半决赛冯彦哲/黄东萍vs吉凯尔/德尔吕</title>
+  </programme>
+  <programme start="20261217162900 +0800" stop="20261217165800 +0800" channel="广东体育">
+    <title lang="zh">重播第73届澳门格兰披治大赛车精选(1)四级方程式</title>
+  </programme>
+  <programme start="20261217165830 +0800" stop="20261217181300 +0800" channel="广东体育">
+    <title lang="zh">重播2027澳大利亚网球公开赛亚太区外卡赛(2)女单半决赛施晗vs朴昭炫</title>
+  </programme>
+  <programme start="20261217181330 +0800" stop="20261217190000 +0800" channel="广东体育">
+    <title lang="zh">重播2026中甲第3轮精编版广西恒宸vs广东广州豹</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217192200 +0800" channel="广东体育">
+    <title lang="zh">首播篮球大本营(202625)</title>
+  </programme>
+  <programme start="20261217192200 +0800" stop="20261217213000 +0800" channel="广东体育">
+    <title lang="zh">直播2026-2027CBA中国男子篮球职业联赛常规赛第14轮(19:35广东东阳光vs浙江稠州金租)</title>
+  </programme>
+  <programme start="20261217213030 +0800" stop="20261217225000 +0800" channel="广东体育">
+    <title lang="zh">首播2026世界无人机竞速锦标赛精选(3)</title>
+  </programme>
+  <programme start="20261217225030 +0800" stop="20261217235500 +0800" channel="广东体育">
+    <title lang="zh">重播2027澳大利亚网球公开赛亚太区外卡赛(4)女单决赛施晗vs马烨欣</title>
+  </programme>
+  <programme start="20261217235530 +0800" stop="20261218004530 +0800" channel="广东体育">
+    <title lang="zh">重播点燃21城烟火2026粤超联赛全景回顾</title>
   </programme>
   <programme start="20261216003500 +0800" stop="20261216012500 +0800" channel="广东大湾区卫视">
     <title lang="zh">湾区文化坊</title>
@@ -942,65 +924,53 @@
   <programme start="20261216232000 +0800" stop="20261217003500 +0800" channel="广东大湾区卫视">
     <title lang="zh">72家房客</title>
   </programme>
-  <programme start="20261215003000 +0800" stop="20261215013000 +0800" channel="广东大湾区卫视海外版">
+  <programme start="20261217003500 +0800" stop="20261217012500 +0800" channel="广东大湾区卫视">
     <title lang="zh">湾区文化坊</title>
   </programme>
-  <programme start="20261215013000 +0800" stop="20261215020000 +0800" channel="广东大湾区卫视海外版">
+  <programme start="20261217012500 +0800" stop="20261217013500 +0800" channel="广东大湾区卫视">
+    <title lang="zh">笑口组</title>
+  </programme>
+  <programme start="20261217013500 +0800" stop="20261217020000 +0800" channel="广东大湾区卫视">
     <title lang="zh">我爱返寻味</title>
   </programme>
-  <programme start="20261215020000 +0800" stop="20261215025500 +0800" channel="广东大湾区卫视海外版">
+  <programme start="20261217020000 +0800" stop="20261217025500 +0800" channel="广东大湾区卫视">
     <title lang="zh">湾区最新闻</title>
   </programme>
-  <programme start="20261215025500 +0800" stop="20261215060000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">午夜经典剧场</title>
+  <programme start="20261217025500 +0800" stop="20261217034500 +0800" channel="广东大湾区卫视">
+    <title lang="zh">72家房客</title>
   </programme>
-  <programme start="20261215060000 +0800" stop="20261215061000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">每日运动派</title>
-  </programme>
-  <programme start="20261215061000 +0800" stop="20261215070000 +0800" channel="广东大湾区卫视海外版">
+  <programme start="20261217060000 +0800" stop="20261217065200 +0800" channel="广东大湾区卫视">
     <title lang="zh">湾区文化坊</title>
   </programme>
-  <programme start="20261215070000 +0800" stop="20261215070100 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">国歌</title>
-  </programme>
-  <programme start="20261215070100 +0800" stop="20261215080000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">大美南粤</title>
-  </programme>
-  <programme start="20261215080000 +0800" stop="20261215081500 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">笑口组</title>
-  </programme>
-  <programme start="20261215081500 +0800" stop="20261215090500 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">城事特搜</title>
-  </programme>
-  <programme start="20261215090500 +0800" stop="20261215170000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">经典剧场</title>
-  </programme>
-  <programme start="20261215170000 +0800" stop="20261215183000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">大美南粤</title>
-  </programme>
-  <programme start="20261215183000 +0800" stop="20261215184000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">笑口组</title>
-  </programme>
-  <programme start="20261215184000 +0800" stop="20261215193000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">城事特搜</title>
-  </programme>
-  <programme start="20261215193000 +0800" stop="20261215200000 +0800" channel="广东大湾区卫视海外版">
+  <programme start="20261217065200 +0800" stop="20261217071500 +0800" channel="广东大湾区卫视">
     <title lang="zh">我爱返寻味</title>
   </programme>
-  <programme start="20261215200000 +0800" stop="20261215210500 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">直播:湾区最新闻</title>
+  <programme start="20261217071500 +0800" stop="20261217075000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">城事特搜(重播)</title>
   </programme>
-  <programme start="20261215210500 +0800" stop="20261215215500 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">晚间剧场</title>
+  <programme start="20261217075000 +0800" stop="20261217152000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">短剧连环炮:72家房客</title>
   </programme>
-  <programme start="20261215215500 +0800" stop="20261215221500 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">纪录中国</title>
+  <programme start="20261217152000 +0800" stop="20261217153000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">每日运动派</title>
   </programme>
-  <programme start="20261215221500 +0800" stop="20261215230000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">湾区生活带</title>
+  <programme start="20261217153000 +0800" stop="20261217183000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">短剧连环炮:72家房客</title>
   </programme>
-  <programme start="20261215230000 +0800" stop="20261215235000 +0800" channel="广东大湾区卫视海外版">
-    <title lang="zh">老友剧场</title>
+  <programme start="20261217183000 +0800" stop="20261217184000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">笑口组</title>
+  </programme>
+  <programme start="20261217184000 +0800" stop="20261217193000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">城事特搜</title>
+  </programme>
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">我爱返寻味</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="广东大湾区卫视">
+    <title lang="zh">湾区最新闻</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261218003500 +0800" channel="广东大湾区卫视">
+    <title lang="zh">72家房客</title>
   </programme>
   <programme start="20261216003000 +0800" stop="20261216013000 +0800" channel="广东大湾区卫视海外版">
     <title lang="zh">湾区文化坊</title>
@@ -1062,32 +1032,65 @@
   <programme start="20261216230000 +0800" stop="20261216235000 +0800" channel="广东大湾区卫视海外版">
     <title lang="zh">老友剧场</title>
   </programme>
-  <programme start="20261215002000 +0800" stop="20261215011000 +0800" channel="广东影视">
-    <title lang="zh">午夜剧场</title>
+  <programme start="20261217003000 +0800" stop="20261217013000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">湾区文化坊</title>
   </programme>
-  <programme start="20261215060500 +0800" stop="20261215080000 +0800" channel="广东影视">
-    <title lang="zh">醒晨剧场一:天怒1931(5-7)</title>
+  <programme start="20261217013000 +0800" stop="20261217020000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">我爱返寻</title>
   </programme>
-  <programme start="20261215080000 +0800" stop="20261215103500 +0800" channel="广东影视">
-    <title lang="zh">醒晨剧场二:伏击(57-59)</title>
+  <programme start="20261217020000 +0800" stop="20261217025500 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">湾区最新闻</title>
   </programme>
-  <programme start="20261215103500 +0800" stop="20261215160000 +0800" channel="广东影视">
-    <title lang="zh">午间大强档:正义之战(22-26)</title>
+  <programme start="20261217025500 +0800" stop="20261217060000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">午夜经典剧场</title>
   </programme>
-  <programme start="20261215160000 +0800" stop="20261215183000 +0800" channel="广东影视">
-    <title lang="zh">剧无霸前战剧场:战火青春(26-28)</title>
+  <programme start="20261217060000 +0800" stop="20261217061000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">每日运动派</title>
   </programme>
-  <programme start="20261215183000 +0800" stop="20261215184500 +0800" channel="广东影视">
-    <title lang="zh">有请大医生</title>
+  <programme start="20261217061000 +0800" stop="20261217070000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">湾区文化坊</title>
   </programme>
-  <programme start="20261215184500 +0800" stop="20261215223000 +0800" channel="广东影视">
-    <title lang="zh">剧无霸剧场:刀光枪影(35-39)</title>
+  <programme start="20261217070000 +0800" stop="20261217070100 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">国歌</title>
   </programme>
-  <programme start="20261215223000 +0800" stop="20261215224500 +0800" channel="广东影视">
-    <title lang="zh">广东电影报道+有请大医生</title>
+  <programme start="20261217070100 +0800" stop="20261217080000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">大美南粤</title>
   </programme>
-  <programme start="20261215224500 +0800" stop="20261216002000 +0800" channel="广东影视">
-    <title lang="zh">剧无霸经典剧场:雳剑(31-33)</title>
+  <programme start="20261217080000 +0800" stop="20261217081500 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">笑口组</title>
+  </programme>
+  <programme start="20261217081500 +0800" stop="20261217090500 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">城事特搜</title>
+  </programme>
+  <programme start="20261217090500 +0800" stop="20261217170000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">经典剧场</title>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217183000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">大美南粤</title>
+  </programme>
+  <programme start="20261217183000 +0800" stop="20261217184000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">笑口组</title>
+  </programme>
+  <programme start="20261217184000 +0800" stop="20261217193000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">城事特搜</title>
+  </programme>
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">我爱返寻味</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217210500 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">直播:湾区最新闻</title>
+  </programme>
+  <programme start="20261217210500 +0800" stop="20261217215500 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">晚间剧场</title>
+  </programme>
+  <programme start="20261217215500 +0800" stop="20261217221500 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">纪录中国</title>
+  </programme>
+  <programme start="20261217221500 +0800" stop="20261217230000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">湾区生活带</title>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217235000 +0800" channel="广东大湾区卫视海外版">
+    <title lang="zh">老友剧场</title>
   </programme>
   <programme start="20261216002000 +0800" stop="20261216011000 +0800" channel="广东影视">
     <title lang="zh">午夜剧场</title>
@@ -1116,56 +1119,32 @@
   <programme start="20261216224500 +0800" stop="20261217002000 +0800" channel="广东影视">
     <title lang="zh">剧无霸经典剧场:雳剑(34-36)</title>
   </programme>
-  <programme start="20261215032500 +0800" stop="20261215063000 +0800" channel="广东4K超高清">
-    <title lang="zh">4K深夜剧场</title>
+  <programme start="20261217002000 +0800" stop="20261217011000 +0800" channel="广东影视">
+    <title lang="zh">午夜剧场</title>
   </programme>
-  <programme start="20261215063000 +0800" stop="20261215070000 +0800" channel="广东4K超高清">
-    <title lang="zh">综艺荟</title>
+  <programme start="20261217060500 +0800" stop="20261217080000 +0800" channel="广东影视">
+    <title lang="zh">醒晨剧场一:天怒1931(11-13)</title>
   </programme>
-  <programme start="20261215070000 +0800" stop="20261215080000 +0800" channel="广东4K超高清">
-    <title lang="zh">大美南粤</title>
+  <programme start="20261217080000 +0800" stop="20261217103500 +0800" channel="广东影视">
+    <title lang="zh">醒晨剧场二:尖刀之风雷决(1-3)</title>
   </programme>
-  <programme start="20261215080000 +0800" stop="20261215113000 +0800" channel="广东4K超高清">
-    <title lang="zh">晨早剧场</title>
+  <programme start="20261217103500 +0800" stop="20261217160000 +0800" channel="广东影视">
+    <title lang="zh">午间大强档:正义之战(32-36)</title>
   </programme>
-  <programme start="20261215113000 +0800" stop="20261215121000 +0800" channel="广东4K超高清">
-    <title lang="zh">律师有嘢讲</title>
+  <programme start="20261217160000 +0800" stop="20261217183000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸前战剧场:战火青春(32-34)</title>
   </programme>
-  <programme start="20261215121000 +0800" stop="20261215124500 +0800" channel="广东4K超高清">
-    <title lang="zh">从农场到餐桌</title>
+  <programme start="20261217183000 +0800" stop="20261217184500 +0800" channel="广东影视">
+    <title lang="zh">微短剧</title>
   </programme>
-  <programme start="20261215124500 +0800" stop="20261215130500 +0800" channel="广东4K超高清">
-    <title lang="zh">乐享生活荟</title>
+  <programme start="20261217184500 +0800" stop="20261217223000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸剧场:刀光枪影(45-49)</title>
   </programme>
-  <programme start="20261215130500 +0800" stop="20261215134000 +0800" channel="广东4K超高清">
-    <title lang="zh">举案说法</title>
+  <programme start="20261217223000 +0800" stop="20261217224500 +0800" channel="广东影视">
+    <title lang="zh">广东电影报道</title>
   </programme>
-  <programme start="20261215134000 +0800" stop="20261215170000 +0800" channel="广东4K超高清">
-    <title lang="zh">下午茶剧场</title>
-  </programme>
-  <programme start="20261215170000 +0800" stop="20261215180000 +0800" channel="广东4K超高清">
-    <title lang="zh">大美南粤</title>
-  </programme>
-  <programme start="20261215180000 +0800" stop="20261215182000 +0800" channel="广东4K超高清">
-    <title lang="zh">新鲜驾到</title>
-  </programme>
-  <programme start="20261215182000 +0800" stop="20261215184000 +0800" channel="广东4K超高清">
-    <title lang="zh">一起旅游吧</title>
-  </programme>
-  <programme start="20261215184000 +0800" stop="20261215190000 +0800" channel="广东4K超高清">
-    <title lang="zh">最紧要健康</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215212000 +0800" channel="广东4K超高清">
-    <title lang="zh">4K经典剧场</title>
-  </programme>
-  <programme start="20261215212000 +0800" stop="20261215220000 +0800" channel="广东4K超高清">
-    <title lang="zh">律师有嘢讲</title>
-  </programme>
-  <programme start="20261215220000 +0800" stop="20261215225000 +0800" channel="广东4K超高清">
-    <title lang="zh">纪录片</title>
-  </programme>
-  <programme start="20261215225000 +0800" stop="20261215234000 +0800" channel="广东4K超高清">
-    <title lang="zh">深夜剧场</title>
+  <programme start="20261217224500 +0800" stop="20261218002000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸经典剧场:雳剑(37-39)</title>
   </programme>
   <programme start="20261216032500 +0800" stop="20261216063000 +0800" channel="广东4K超高清">
     <title lang="zh">4K深夜剧场</title>
@@ -1218,23 +1197,56 @@
   <programme start="20261216225000 +0800" stop="20261216234000 +0800" channel="广东4K超高清">
     <title lang="zh">深夜剧场</title>
   </programme>
-  <programme start="20261215000000 +0800" stop="20261215005000 +0800" channel="广东少儿">
-    <title lang="zh">午夜剧场</title>
+  <programme start="20261217032500 +0800" stop="20261217063000 +0800" channel="广东4K超高清">
+    <title lang="zh">4K深夜剧场</title>
   </programme>
-  <programme start="20261215060000 +0800" stop="20261215080000 +0800" channel="广东少儿">
-    <title lang="zh">早间卡通剧场《嘿！托玛》《小厨喵餐车》</title>
+  <programme start="20261217063000 +0800" stop="20261217070000 +0800" channel="广东4K超高清">
+    <title lang="zh">综艺荟</title>
   </programme>
-  <programme start="20261215080000 +0800" stop="20261215120000 +0800" channel="广东少儿">
-    <title lang="zh">《海底小纵队》</title>
+  <programme start="20261217070000 +0800" stop="20261217080000 +0800" channel="广东4K超高清">
+    <title lang="zh">大美南粤</title>
   </programme>
-  <programme start="20261215120000 +0800" stop="20261215140000 +0800" channel="广东少儿">
-    <title lang="zh">《薇薇猫的日常》</title>
+  <programme start="20261217080000 +0800" stop="20261217113000 +0800" channel="广东4K超高清">
+    <title lang="zh">晨早剧场</title>
   </programme>
-  <programme start="20261215140000 +0800" stop="20261215173000 +0800" channel="广东少儿">
-    <title lang="zh">《猪猪侠》</title>
+  <programme start="20261217113000 +0800" stop="20261217121000 +0800" channel="广东4K超高清">
+    <title lang="zh">律师有嘢讲</title>
   </programme>
-  <programme start="20261215173000 +0800" stop="20261216000000 +0800" channel="广东少儿">
-    <title lang="zh">《熊出没》</title>
+  <programme start="20261217121000 +0800" stop="20261217124500 +0800" channel="广东4K超高清">
+    <title lang="zh">南粤警视</title>
+  </programme>
+  <programme start="20261217124500 +0800" stop="20261217130500 +0800" channel="广东4K超高清">
+    <title lang="zh">乐享生活荟</title>
+  </programme>
+  <programme start="20261217130500 +0800" stop="20261217134000 +0800" channel="广东4K超高清">
+    <title lang="zh">举案说法</title>
+  </programme>
+  <programme start="20261217134000 +0800" stop="20261217170000 +0800" channel="广东4K超高清">
+    <title lang="zh">下午茶剧场</title>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217180000 +0800" channel="广东4K超高清">
+    <title lang="zh">大美南粤</title>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217182000 +0800" channel="广东4K超高清">
+    <title lang="zh">新鲜驾到</title>
+  </programme>
+  <programme start="20261217182000 +0800" stop="20261217184000 +0800" channel="广东4K超高清">
+    <title lang="zh">一起旅游吧</title>
+  </programme>
+  <programme start="20261217184000 +0800" stop="20261217190000 +0800" channel="广东4K超高清">
+    <title lang="zh">最紧要健康</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217212000 +0800" channel="广东4K超高清">
+    <title lang="zh">4K经典剧场</title>
+  </programme>
+  <programme start="20261217212000 +0800" stop="20261217220000 +0800" channel="广东4K超高清">
+    <title lang="zh">律师有嘢讲</title>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217225000 +0800" channel="广东4K超高清">
+    <title lang="zh">纪录片</title>
+  </programme>
+  <programme start="20261217225000 +0800" stop="20261217234000 +0800" channel="广东4K超高清">
+    <title lang="zh">深夜剧场</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216005000 +0800" channel="广东少儿">
     <title lang="zh">午夜剧场</title>
@@ -1260,50 +1272,20 @@
   <programme start="20261216191000 +0800" stop="20261217000000 +0800" channel="广东少儿">
     <title lang="zh">《熊出没》</title>
   </programme>
-  <programme start="20261215000000 +0800" stop="20261215060000 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">喜羊羊与灰太狼</title>
+  <programme start="20261217000000 +0800" stop="20261217005000 +0800" channel="广东少儿">
+    <title lang="zh">午夜剧场</title>
   </programme>
-  <programme start="20261215060000 +0800" stop="20261215080900 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">猪猪侠之竞速小英雄</title>
+  <programme start="20261217060000 +0800" stop="20261217080000 +0800" channel="广东少儿">
+    <title lang="zh">早间卡通剧场《小厨喵餐车》</title>
   </programme>
-  <programme start="20261215080900 +0800" stop="20261215101800 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">超级飞侠(二十)</title>
+  <programme start="20261217080000 +0800" stop="20261217120000 +0800" channel="广东少儿">
+    <title lang="zh">《海底小纵队》</title>
   </programme>
-  <programme start="20261215101800 +0800" stop="20261215120100 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">薇薇猫的日常</title>
+  <programme start="20261217120000 +0800" stop="20261217170000 +0800" channel="广东少儿">
+    <title lang="zh">《猪猪侠》</title>
   </programme>
-  <programme start="20261215120100 +0800" stop="20261215130000 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">猪猪侠之竞速小英雄(十一)</title>
-  </programme>
-  <programme start="20261215130000 +0800" stop="20261215141000 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">奶龙之奇妙冒险</title>
-  </programme>
-  <programme start="20261215141000 +0800" stop="20261215155000 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">奇妙萌可之闪耀流星</title>
-  </programme>
-  <programme start="20261215155000 +0800" stop="20261215170200 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">薇薇猫的日常</title>
-  </programme>
-  <programme start="20261215170200 +0800" stop="20261215172700 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">猪猪侠之竞速小英雄(十一)</title>
-  </programme>
-  <programme start="20261215172700 +0800" stop="20261215190300 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">飞狗莫柯之家有小短腿</title>
-  </programme>
-  <programme start="20261215190300 +0800" stop="20261215192900 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">奇妙萌可之奇迹公主</title>
-  </programme>
-  <programme start="20261215192900 +0800" stop="20261215194100 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">机神战队</title>
-  </programme>
-  <programme start="20261215194100 +0800" stop="20261215203400 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">爆笑虫子</title>
-  </programme>
-  <programme start="20261215203400 +0800" stop="20261215210000 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">嗨!嘟嘟(三)</title>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261216000000 +0800" channel="广东嘉佳卡通">
-    <title lang="zh">喜羊羊与灰太狼</title>
+  <programme start="20261217170000 +0800" stop="20261218000000 +0800" channel="广东少儿">
+    <title lang="zh">《熊出没》</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216060000 +0800" channel="广东嘉佳卡通">
     <title lang="zh">喜羊羊与灰太狼</title>
@@ -1349,114 +1331,6 @@
   </programme>
   <programme start="20261216211800 +0800" stop="20261217000000 +0800" channel="广东嘉佳卡通">
     <title lang="zh">喜羊羊与灰太狼之狂野新宇宙</title>
-  </programme>
-  <programme start="20261215010000 +0800" stop="20261215060000 +0800" channel="广东岭南戏曲">
-    <title lang="zh">风雅潮韵:狸猫换太子(2)</title>
-  </programme>
-  <programme start="20261215060000 +0800" stop="20261215075000 +0800" channel="广东岭南戏曲">
-    <title lang="zh">剧场连线:南唐悲歌(2)</title>
-  </programme>
-  <programme start="20261215075000 +0800" stop="20261215075400 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215075400 +0800" stop="20261215075900 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(968)</title>
-  </programme>
-  <programme start="20261215075900 +0800" stop="20261215080200 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215080200 +0800" stop="20261215090500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">风雅潮韵:狸猫换太子(2)</title>
-  </programme>
-  <programme start="20261215090500 +0800" stop="20261215094500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">第三季粤剧有我地:晓毅</title>
-  </programme>
-  <programme start="20261215094500 +0800" stop="20261215112500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">剧场连线:南唐悲歌(2)</title>
-  </programme>
-  <programme start="20261215112500 +0800" stop="20261215121800 +0800" channel="广东岭南戏曲">
-    <title lang="zh">老倌学堂:麦玉清《七月七日长生殿》(下)</title>
-  </programme>
-  <programme start="20261215121800 +0800" stop="20261215122200 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215122200 +0800" stop="20261215122700 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(968)</title>
-  </programme>
-  <programme start="20261215122700 +0800" stop="20261215123300 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215123300 +0800" stop="20261215133500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">锦绣梨园:金奖粤剧折子戏展演</title>
-  </programme>
-  <programme start="20261215133500 +0800" stop="20261215133900 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215133900 +0800" stop="20261215134400 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(968)</title>
-  </programme>
-  <programme start="20261215134400 +0800" stop="20261215134800 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215134800 +0800" stop="20261215152600 +0800" channel="广东岭南戏曲">
-    <title lang="zh">剧场连线:南唐悲歌(2)</title>
-  </programme>
-  <programme start="20261215152600 +0800" stop="20261215153000 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215153000 +0800" stop="20261215153500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(968)</title>
-  </programme>
-  <programme start="20261215153500 +0800" stop="20261215153800 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215153800 +0800" stop="20261215163400 +0800" channel="广东岭南戏曲">
-    <title lang="zh">老倌学堂:麦玉清《七月七日长生殿》(下)</title>
-  </programme>
-  <programme start="20261215163400 +0800" stop="20261215174300 +0800" channel="广东岭南戏曲">
-    <title lang="zh">锦绣梨园:金奖粤剧折子戏展演</title>
-  </programme>
-  <programme start="20261215174300 +0800" stop="20261215184700 +0800" channel="广东岭南戏曲">
-    <title lang="zh">风雅潮韵:狸猫换太子(3)</title>
-  </programme>
-  <programme start="20261215184700 +0800" stop="20261215185100 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215185100 +0800" stop="20261215185600 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(969)</title>
-  </programme>
-  <programme start="20261215185600 +0800" stop="20261215190000 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215203900 +0800" channel="广东岭南戏曲">
-    <title lang="zh">剧场连线:花江恩情未了缘(1)</title>
-  </programme>
-  <programme start="20261215203900 +0800" stop="20261215204300 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215204300 +0800" stop="20261215204800 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(969)</title>
-  </programme>
-  <programme start="20261215204800 +0800" stop="20261215205200 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215205200 +0800" stop="20261215220000 +0800" channel="广东岭南戏曲">
-    <title lang="zh">锦绣梨园:金奖粤剧折子戏展演</title>
-  </programme>
-  <programme start="20261215220000 +0800" stop="20261215230200 +0800" channel="广东岭南戏曲">
-    <title lang="zh">老倌学堂:麦玉清《七月七日长生殿》(下)</title>
-  </programme>
-  <programme start="20261215230200 +0800" stop="20261215230600 +0800" channel="广东岭南戏曲">
-    <title lang="zh">戏人戏语(306)</title>
-  </programme>
-  <programme start="20261215230600 +0800" stop="20261215231100 +0800" channel="广东岭南戏曲">
-    <title lang="zh">岭南大舞台:资讯(969)</title>
-  </programme>
-  <programme start="20261215231100 +0800" stop="20261215231500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">趣谈广州话(953)</title>
-  </programme>
-  <programme start="20261215231500 +0800" stop="20261216000500 +0800" channel="广东岭南戏曲">
-    <title lang="zh">剧场连线:花江恩情未了缘(1)</title>
   </programme>
   <programme start="20261216010000 +0800" stop="20261216060000 +0800" channel="广东岭南戏曲">
     <title lang="zh">风雅潮韵:狸猫换太子(3)</title>
@@ -1565,162 +1439,6 @@
   </programme>
   <programme start="20261216232000 +0800" stop="20261217001000 +0800" channel="广东岭南戏曲">
     <title lang="zh">剧场连线:花江恩情未了缘(2)</title>
-  </programme>
-  <programme start="20261215001000 +0800" stop="20261215010000 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215060000 +0800" stop="20261215062600 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215062600 +0800" stop="20261215062900 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215062900 +0800" stop="20261215072100 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215072100 +0800" stop="20261215073700 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215073700 +0800" stop="20261215075300 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215075300 +0800" stop="20261215080100 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215080100 +0800" stop="20261215083100 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215083100 +0800" stop="20261215092200 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215092200 +0800" stop="20261215093900 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215093900 +0800" stop="20261215095000 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215095000 +0800" stop="20261215095400 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215095400 +0800" stop="20261215100200 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215100200 +0800" stop="20261215103200 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215103200 +0800" stop="20261215105100 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215105100 +0800" stop="20261215114000 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215114000 +0800" stop="20261215115500 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215115500 +0800" stop="20261215120300 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215120300 +0800" stop="20261215122900 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215122900 +0800" stop="20261215123300 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215123300 +0800" stop="20261215132400 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215132400 +0800" stop="20261215134100 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215134100 +0800" stop="20261215135600 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215135600 +0800" stop="20261215140400 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215140400 +0800" stop="20261215143000 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215143000 +0800" stop="20261215143400 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215143400 +0800" stop="20261215152600 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215152600 +0800" stop="20261215154200 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215154200 +0800" stop="20261215155700 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215155700 +0800" stop="20261215160400 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215160400 +0800" stop="20261215161200 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215161200 +0800" stop="20261215164200 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215164200 +0800" stop="20261215173400 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215173400 +0800" stop="20261215175000 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215175000 +0800" stop="20261215180600 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215180600 +0800" stop="20261215182000 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215182000 +0800" stop="20261215185000 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215185000 +0800" stop="20261215194000 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215194000 +0800" stop="20261215195800 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215195800 +0800" stop="20261215200900 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215200900 +0800" stop="20261215201300 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215201300 +0800" stop="20261215202900 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215202900 +0800" stop="20261215210000 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261215211400 +0800" channel="广东移动">
-    <title lang="zh">潮玩迷你剧</title>
-  </programme>
-  <programme start="20261215211400 +0800" stop="20261215220300 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
-  </programme>
-  <programme start="20261215220300 +0800" stop="20261215221500 +0800" channel="广东移动">
-    <title lang="zh">超级食材</title>
-  </programme>
-  <programme start="20261215221500 +0800" stop="20261215223200 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215223200 +0800" stop="20261215223600 +0800" channel="广东移动">
-    <title lang="zh">移动创星音乐榜</title>
-  </programme>
-  <programme start="20261215223600 +0800" stop="20261215230400 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215230400 +0800" stop="20261215232500 +0800" channel="广东移动">
-    <title lang="zh">指尖上的岭南</title>
-  </programme>
-  <programme start="20261215232500 +0800" stop="20261215235600 +0800" channel="广东移动">
-    <title lang="zh">民俗百千万</title>
-  </programme>
-  <programme start="20261215235600 +0800" stop="20261216004400 +0800" channel="广东移动">
-    <title lang="zh">童唱岭南</title>
   </programme>
   <programme start="20261216004400 +0800" stop="20261216013400 +0800" channel="广东移动">
     <title lang="zh">超级食材</title>
@@ -1875,809 +1593,158 @@
   <programme start="20261216234300 +0800" stop="20261217003300 +0800" channel="广东移动">
     <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215000000 +0800" stop="20261215000500 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
+  <programme start="20261217003300 +0800" stop="20261217012300 +0800" channel="广东移动">
+    <title lang="zh">超级食材</title>
   </programme>
-  <programme start="20261215000500 +0800" stop="20261215001300 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
+  <programme start="20261217060000 +0800" stop="20261217062600 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215001300 +0800" stop="20261215002200 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
+  <programme start="20261217062600 +0800" stop="20261217062900 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215002200 +0800" stop="20261215003100 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
+  <programme start="20261217062900 +0800" stop="20261217072100 +0800" channel="广东移动">
+    <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215003100 +0800" stop="20261215003900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
+  <programme start="20261217072100 +0800" stop="20261217073900 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215003900 +0800" stop="20261215004700 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
+  <programme start="20261217073900 +0800" stop="20261217075400 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215004700 +0800" stop="20261215005600 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
+  <programme start="20261217075400 +0800" stop="20261217080300 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215005600 +0800" stop="20261215010000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
+  <programme start="20261217080300 +0800" stop="20261217082900 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215010000 +0800" stop="20261215010200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
+  <programme start="20261217082900 +0800" stop="20261217083300 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215010200 +0800" stop="20261215010300 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
+  <programme start="20261217083300 +0800" stop="20261217092500 +0800" channel="广东移动">
+    <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215010300 +0800" stop="20261215010500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
+  <programme start="20261217092500 +0800" stop="20261217094300 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215010500 +0800" stop="20261215010900 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
+  <programme start="20261217094300 +0800" stop="20261217095800 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215010900 +0800" stop="20261215011500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
+  <programme start="20261217095800 +0800" stop="20261217100700 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215011500 +0800" stop="20261215012400 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
+  <programme start="20261217100700 +0800" stop="20261217103700 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215012400 +0800" stop="20261215012800 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
+  <programme start="20261217103700 +0800" stop="20261217105700 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215012800 +0800" stop="20261215013500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
+  <programme start="20261217105700 +0800" stop="20261217114600 +0800" channel="广东移动">
+    <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215013500 +0800" stop="20261215014200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
+  <programme start="20261217114600 +0800" stop="20261217120100 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215014200 +0800" stop="20261215014700 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
+  <programme start="20261217120100 +0800" stop="20261217121000 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215014700 +0800" stop="20261215015500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
+  <programme start="20261217121000 +0800" stop="20261217124000 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215015500 +0800" stop="20261215020000 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
+  <programme start="20261217124000 +0800" stop="20261217133200 +0800" channel="广东移动">
+    <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215020000 +0800" stop="20261215020300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  <programme start="20261217133200 +0800" stop="20261217135000 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215020300 +0800" stop="20261215020700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  <programme start="20261217135000 +0800" stop="20261217140100 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215020700 +0800" stop="20261215021900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  <programme start="20261217140100 +0800" stop="20261217140500 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215021900 +0800" stop="20261215022600 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  <programme start="20261217140500 +0800" stop="20261217141400 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215022600 +0800" stop="20261215023300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  <programme start="20261217141400 +0800" stop="20261217144400 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215023300 +0800" stop="20261215023900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  <programme start="20261217144400 +0800" stop="20261217153500 +0800" channel="广东移动">
+    <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215023900 +0800" stop="20261215024500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  <programme start="20261217153500 +0800" stop="20261217155300 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215024500 +0800" stop="20261215024900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  <programme start="20261217155300 +0800" stop="20261217160400 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215024900 +0800" stop="20261215025200 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  <programme start="20261217160400 +0800" stop="20261217160800 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215025200 +0800" stop="20261215025600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  <programme start="20261217160800 +0800" stop="20261217162400 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215025600 +0800" stop="20261215030000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  <programme start="20261217162400 +0800" stop="20261217165400 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215030000 +0800" stop="20261215030700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
+  <programme start="20261217165400 +0800" stop="20261217174600 +0800" channel="广东移动">
+    <title lang="zh">童唱岭南</title>
   </programme>
-  <programme start="20261215030700 +0800" stop="20261215031700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
+  <programme start="20261217174600 +0800" stop="20261217180400 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215031700 +0800" stop="20261215032900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
+  <programme start="20261217180400 +0800" stop="20261217181900 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215032900 +0800" stop="20261215033900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
+  <programme start="20261217181900 +0800" stop="20261217183500 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215033900 +0800" stop="20261215034200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
+  <programme start="20261217183500 +0800" stop="20261217190500 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215034200 +0800" stop="20261215034500 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
+  <programme start="20261217190500 +0800" stop="20261217195500 +0800" channel="广东移动">
+    <title lang="zh">国乐大师</title>
   </programme>
-  <programme start="20261215034500 +0800" stop="20261215034700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
+  <programme start="20261217195500 +0800" stop="20261217201500 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215034700 +0800" stop="20261215035000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：简试iCAR V23</title>
+  <programme start="20261217201500 +0800" stop="20261217202600 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215035000 +0800" stop="20261215035200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
+  <programme start="20261217202600 +0800" stop="20261217203000 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215035200 +0800" stop="20261215035600 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
+  <programme start="20261217203000 +0800" stop="20261217204200 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215035600 +0800" stop="20261215040000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
+  <programme start="20261217204200 +0800" stop="20261217211300 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215040000 +0800" stop="20261215040300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  <programme start="20261217211300 +0800" stop="20261217212100 +0800" channel="广东移动">
+    <title lang="zh">潮玩迷你剧</title>
   </programme>
-  <programme start="20261215040300 +0800" stop="20261215040700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  <programme start="20261217212100 +0800" stop="20261217221100 +0800" channel="广东移动">
+    <title lang="zh">国乐大师</title>
   </programme>
-  <programme start="20261215040700 +0800" stop="20261215042000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  <programme start="20261217221100 +0800" stop="20261217223100 +0800" channel="广东移动">
+    <title lang="zh">可爱香港</title>
   </programme>
-  <programme start="20261215042000 +0800" stop="20261215042700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  <programme start="20261217223100 +0800" stop="20261217224700 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215042700 +0800" stop="20261215043300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  <programme start="20261217224700 +0800" stop="20261217225100 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215043300 +0800" stop="20261215043900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  <programme start="20261217225100 +0800" stop="20261217232300 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
-  <programme start="20261215043900 +0800" stop="20261215044500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  <programme start="20261217232300 +0800" stop="20261217233400 +0800" channel="广东移动">
+    <title lang="zh">指尖上的岭南</title>
   </programme>
-  <programme start="20261215044500 +0800" stop="20261215044900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  <programme start="20261217233400 +0800" stop="20261217233800 +0800" channel="广东移动">
+    <title lang="zh">移动创星音乐榜</title>
   </programme>
-  <programme start="20261215044900 +0800" stop="20261215045300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215045300 +0800" stop="20261215045600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215045600 +0800" stop="20261215050000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215050000 +0800" stop="20261215050500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
-  </programme>
-  <programme start="20261215050500 +0800" stop="20261215051200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
-  </programme>
-  <programme start="20261215051200 +0800" stop="20261215051500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
-  </programme>
-  <programme start="20261215051500 +0800" stop="20261215051800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
-  </programme>
-  <programme start="20261215051800 +0800" stop="20261215052300 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
-  </programme>
-  <programme start="20261215052300 +0800" stop="20261215052500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
-  </programme>
-  <programme start="20261215052500 +0800" stop="20261215053000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
-  </programme>
-  <programme start="20261215053000 +0800" stop="20261215053700 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
-  </programme>
-  <programme start="20261215053700 +0800" stop="20261215054200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
-  </programme>
-  <programme start="20261215054200 +0800" stop="20261215054800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215054800 +0800" stop="20261215055000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
-  </programme>
-  <programme start="20261215055000 +0800" stop="20261215055200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
-  </programme>
-  <programme start="20261215055200 +0800" stop="20261215055400 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
-  </programme>
-  <programme start="20261215055400 +0800" stop="20261215060000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215060000 +0800" stop="20261215060500 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
-  </programme>
-  <programme start="20261215060500 +0800" stop="20261215061300 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
-  </programme>
-  <programme start="20261215061300 +0800" stop="20261215062200 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
-  </programme>
-  <programme start="20261215062200 +0800" stop="20261215063100 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
-  </programme>
-  <programme start="20261215063100 +0800" stop="20261215063900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
-  </programme>
-  <programme start="20261215063900 +0800" stop="20261215064700 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
-  </programme>
-  <programme start="20261215064700 +0800" stop="20261215065600 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
-  </programme>
-  <programme start="20261215065600 +0800" stop="20261215070000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
-  </programme>
-  <programme start="20261215070000 +0800" stop="20261215070200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
-  </programme>
-  <programme start="20261215070200 +0800" stop="20261215070300 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
-  </programme>
-  <programme start="20261215070300 +0800" stop="20261215070500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
-  </programme>
-  <programme start="20261215070500 +0800" stop="20261215070900 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
-  </programme>
-  <programme start="20261215070900 +0800" stop="20261215071500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
-  </programme>
-  <programme start="20261215071500 +0800" stop="20261215072400 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
-  </programme>
-  <programme start="20261215072400 +0800" stop="20261215072800 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
-  </programme>
-  <programme start="20261215072800 +0800" stop="20261215073500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
-  </programme>
-  <programme start="20261215073500 +0800" stop="20261215074200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
-  </programme>
-  <programme start="20261215074200 +0800" stop="20261215074700 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
-  </programme>
-  <programme start="20261215074700 +0800" stop="20261215075500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
-  </programme>
-  <programme start="20261215075500 +0800" stop="20261215080000 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
-  </programme>
-  <programme start="20261215080000 +0800" stop="20261215080300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
-  </programme>
-  <programme start="20261215080300 +0800" stop="20261215080700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
-  </programme>
-  <programme start="20261215080700 +0800" stop="20261215081900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
-  </programme>
-  <programme start="20261215081900 +0800" stop="20261215082600 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
-  </programme>
-  <programme start="20261215082600 +0800" stop="20261215083300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
-  </programme>
-  <programme start="20261215083300 +0800" stop="20261215083900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
-  </programme>
-  <programme start="20261215083900 +0800" stop="20261215084500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
-  </programme>
-  <programme start="20261215084500 +0800" stop="20261215084900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
-  </programme>
-  <programme start="20261215084900 +0800" stop="20261215085200 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215085200 +0800" stop="20261215085600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215085600 +0800" stop="20261215090000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215090000 +0800" stop="20261215090700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
-  </programme>
-  <programme start="20261215090700 +0800" stop="20261215091700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
-  </programme>
-  <programme start="20261215091700 +0800" stop="20261215092900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
-  </programme>
-  <programme start="20261215092900 +0800" stop="20261215093900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
-  </programme>
-  <programme start="20261215093900 +0800" stop="20261215094200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
-  </programme>
-  <programme start="20261215094200 +0800" stop="20261215094500 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
-  </programme>
-  <programme start="20261215094500 +0800" stop="20261215094700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
-  </programme>
-  <programme start="20261215094700 +0800" stop="20261215095000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：简试iCAR V23</title>
-  </programme>
-  <programme start="20261215095000 +0800" stop="20261215095200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
-  </programme>
-  <programme start="20261215095200 +0800" stop="20261215095600 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
-  </programme>
-  <programme start="20261215095600 +0800" stop="20261215100000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
-  </programme>
-  <programme start="20261215100000 +0800" stop="20261215100300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
-  </programme>
-  <programme start="20261215100300 +0800" stop="20261215100700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
-  </programme>
-  <programme start="20261215100700 +0800" stop="20261215101900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
-  </programme>
-  <programme start="20261215101900 +0800" stop="20261215102600 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
-  </programme>
-  <programme start="20261215102600 +0800" stop="20261215103300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
-  </programme>
-  <programme start="20261215103300 +0800" stop="20261215103900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
-  </programme>
-  <programme start="20261215103900 +0800" stop="20261215104500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
-  </programme>
-  <programme start="20261215104500 +0800" stop="20261215104900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
-  </programme>
-  <programme start="20261215104900 +0800" stop="20261215105300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215105300 +0800" stop="20261215105600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215105600 +0800" stop="20261215110000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215110000 +0800" stop="20261215110500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
-  </programme>
-  <programme start="20261215110500 +0800" stop="20261215111200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
-  </programme>
-  <programme start="20261215111200 +0800" stop="20261215111500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
-  </programme>
-  <programme start="20261215111500 +0800" stop="20261215111800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
-  </programme>
-  <programme start="20261215111800 +0800" stop="20261215112300 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
-  </programme>
-  <programme start="20261215112300 +0800" stop="20261215112500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
-  </programme>
-  <programme start="20261215112500 +0800" stop="20261215113000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
-  </programme>
-  <programme start="20261215113000 +0800" stop="20261215113700 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
-  </programme>
-  <programme start="20261215113700 +0800" stop="20261215114200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
-  </programme>
-  <programme start="20261215114200 +0800" stop="20261215114800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215114800 +0800" stop="20261215115000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
-  </programme>
-  <programme start="20261215115000 +0800" stop="20261215115200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
-  </programme>
-  <programme start="20261215115200 +0800" stop="20261215115400 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
-  </programme>
-  <programme start="20261215115400 +0800" stop="20261215120000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215120000 +0800" stop="20261215120300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
-  </programme>
-  <programme start="20261215120300 +0800" stop="20261215120700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
-  </programme>
-  <programme start="20261215120700 +0800" stop="20261215121900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
-  </programme>
-  <programme start="20261215121900 +0800" stop="20261215122600 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
-  </programme>
-  <programme start="20261215122600 +0800" stop="20261215123300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
-  </programme>
-  <programme start="20261215123300 +0800" stop="20261215123900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
-  </programme>
-  <programme start="20261215123900 +0800" stop="20261215124500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
-  </programme>
-  <programme start="20261215124500 +0800" stop="20261215124800 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
-  </programme>
-  <programme start="20261215124800 +0800" stop="20261215125200 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215125200 +0800" stop="20261215125600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215125600 +0800" stop="20261215130000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215130000 +0800" stop="20261215130500 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
-  </programme>
-  <programme start="20261215130500 +0800" stop="20261215131300 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
-  </programme>
-  <programme start="20261215131300 +0800" stop="20261215132200 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
-  </programme>
-  <programme start="20261215132200 +0800" stop="20261215133100 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
-  </programme>
-  <programme start="20261215133100 +0800" stop="20261215133900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
-  </programme>
-  <programme start="20261215133900 +0800" stop="20261215134700 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
-  </programme>
-  <programme start="20261215134700 +0800" stop="20261215135600 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
-  </programme>
-  <programme start="20261215135600 +0800" stop="20261215140000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
-  </programme>
-  <programme start="20261215140000 +0800" stop="20261215140200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
-  </programme>
-  <programme start="20261215140200 +0800" stop="20261215140300 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
-  </programme>
-  <programme start="20261215140300 +0800" stop="20261215140500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
-  </programme>
-  <programme start="20261215140500 +0800" stop="20261215140900 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
-  </programme>
-  <programme start="20261215140900 +0800" stop="20261215141500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
-  </programme>
-  <programme start="20261215141500 +0800" stop="20261215142400 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
-  </programme>
-  <programme start="20261215142400 +0800" stop="20261215142800 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
-  </programme>
-  <programme start="20261215142800 +0800" stop="20261215143500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
-  </programme>
-  <programme start="20261215143500 +0800" stop="20261215144200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
-  </programme>
-  <programme start="20261215144200 +0800" stop="20261215144700 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
-  </programme>
-  <programme start="20261215144700 +0800" stop="20261215145500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
-  </programme>
-  <programme start="20261215145500 +0800" stop="20261215150000 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
-  </programme>
-  <programme start="20261215150000 +0800" stop="20261215150700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
-  </programme>
-  <programme start="20261215150700 +0800" stop="20261215151700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
-  </programme>
-  <programme start="20261215151700 +0800" stop="20261215152900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
-  </programme>
-  <programme start="20261215152900 +0800" stop="20261215153900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
-  </programme>
-  <programme start="20261215153900 +0800" stop="20261215154200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
-  </programme>
-  <programme start="20261215154200 +0800" stop="20261215154500 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
-  </programme>
-  <programme start="20261215154500 +0800" stop="20261215154700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
-  </programme>
-  <programme start="20261215154700 +0800" stop="20261215155000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏G9</title>
-  </programme>
-  <programme start="20261215155000 +0800" stop="20261215155200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
-  </programme>
-  <programme start="20261215155200 +0800" stop="20261215155600 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
-  </programme>
-  <programme start="20261215155600 +0800" stop="20261215160000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
-  </programme>
-  <programme start="20261215160000 +0800" stop="20261215160300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
-  </programme>
-  <programme start="20261215160300 +0800" stop="20261215160700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
-  </programme>
-  <programme start="20261215160700 +0800" stop="20261215162000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
-  </programme>
-  <programme start="20261215162000 +0800" stop="20261215162700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
-  </programme>
-  <programme start="20261215162700 +0800" stop="20261215163300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
-  </programme>
-  <programme start="20261215163300 +0800" stop="20261215163900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
-  </programme>
-  <programme start="20261215163900 +0800" stop="20261215164500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
-  </programme>
-  <programme start="20261215164500 +0800" stop="20261215164900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
-  </programme>
-  <programme start="20261215164900 +0800" stop="20261215165300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215165300 +0800" stop="20261215165600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215165600 +0800" stop="20261215170000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215170000 +0800" stop="20261215170500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
-  </programme>
-  <programme start="20261215170500 +0800" stop="20261215171200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
-  </programme>
-  <programme start="20261215171200 +0800" stop="20261215171500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
-  </programme>
-  <programme start="20261215171500 +0800" stop="20261215171800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
-  </programme>
-  <programme start="20261215171800 +0800" stop="20261215172300 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
-  </programme>
-  <programme start="20261215172300 +0800" stop="20261215172500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
-  </programme>
-  <programme start="20261215172500 +0800" stop="20261215173000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
-  </programme>
-  <programme start="20261215173000 +0800" stop="20261215173700 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
-  </programme>
-  <programme start="20261215173700 +0800" stop="20261215174200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
-  </programme>
-  <programme start="20261215174200 +0800" stop="20261215174800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215174800 +0800" stop="20261215175000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
-  </programme>
-  <programme start="20261215175000 +0800" stop="20261215175200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
-  </programme>
-  <programme start="20261215175200 +0800" stop="20261215175400 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
-  </programme>
-  <programme start="20261215175400 +0800" stop="20261215180000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215180000 +0800" stop="20261215180500 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
-  </programme>
-  <programme start="20261215180500 +0800" stop="20261215181300 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
-  </programme>
-  <programme start="20261215181300 +0800" stop="20261215182200 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
-  </programme>
-  <programme start="20261215182200 +0800" stop="20261215183100 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
-  </programme>
-  <programme start="20261215183100 +0800" stop="20261215183900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
-  </programme>
-  <programme start="20261215183900 +0800" stop="20261215184700 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
-  </programme>
-  <programme start="20261215184700 +0800" stop="20261215185600 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
-  </programme>
-  <programme start="20261215185600 +0800" stop="20261215190000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215190200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
-  </programme>
-  <programme start="20261215190200 +0800" stop="20261215190300 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
-  </programme>
-  <programme start="20261215190300 +0800" stop="20261215190500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
-  </programme>
-  <programme start="20261215190500 +0800" stop="20261215190900 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
-  </programme>
-  <programme start="20261215190900 +0800" stop="20261215191500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
-  </programme>
-  <programme start="20261215191500 +0800" stop="20261215192400 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
-  </programme>
-  <programme start="20261215192400 +0800" stop="20261215192800 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
-  </programme>
-  <programme start="20261215192800 +0800" stop="20261215193500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
-  </programme>
-  <programme start="20261215193500 +0800" stop="20261215194200 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
-  </programme>
-  <programme start="20261215194200 +0800" stop="20261215194700 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
-  </programme>
-  <programme start="20261215194700 +0800" stop="20261215195500 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
-  </programme>
-  <programme start="20261215195500 +0800" stop="20261215200000 +0800" channel="GRTN生活频道">
-    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
-  </programme>
-  <programme start="20261215200000 +0800" stop="20261215200300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
-  </programme>
-  <programme start="20261215200300 +0800" stop="20261215200700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
-  </programme>
-  <programme start="20261215200700 +0800" stop="20261215201900 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
-  </programme>
-  <programme start="20261215201900 +0800" stop="20261215202600 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
-  </programme>
-  <programme start="20261215202600 +0800" stop="20261215203300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
-  </programme>
-  <programme start="20261215203300 +0800" stop="20261215203900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
-  </programme>
-  <programme start="20261215203900 +0800" stop="20261215204500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
-  </programme>
-  <programme start="20261215204500 +0800" stop="20261215204900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
-  </programme>
-  <programme start="20261215204900 +0800" stop="20261215205300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215205300 +0800" stop="20261215205600 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215205600 +0800" stop="20261215210000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261215210700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
-  </programme>
-  <programme start="20261215210700 +0800" stop="20261215211700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
-  </programme>
-  <programme start="20261215211700 +0800" stop="20261215212900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
-  </programme>
-  <programme start="20261215212900 +0800" stop="20261215213900 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
-  </programme>
-  <programme start="20261215213900 +0800" stop="20261215214200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
-  </programme>
-  <programme start="20261215214200 +0800" stop="20261215214500 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
-  </programme>
-  <programme start="20261215214500 +0800" stop="20261215214700 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
-  </programme>
-  <programme start="20261215214700 +0800" stop="20261215215000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏G9</title>
-  </programme>
-  <programme start="20261215215000 +0800" stop="20261215215200 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
-  </programme>
-  <programme start="20261215215200 +0800" stop="20261215215600 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
-  </programme>
-  <programme start="20261215215600 +0800" stop="20261215220000 +0800" channel="GRTN生活频道">
-    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
-  </programme>
-  <programme start="20261215220000 +0800" stop="20261215220300 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
-  </programme>
-  <programme start="20261215220300 +0800" stop="20261215220700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
-  </programme>
-  <programme start="20261215220700 +0800" stop="20261215222000 +0800" channel="GRTN生活频道">
-    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
-  </programme>
-  <programme start="20261215222000 +0800" stop="20261215222700 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
-  </programme>
-  <programme start="20261215222700 +0800" stop="20261215223300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
-  </programme>
-  <programme start="20261215223300 +0800" stop="20261215223900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
-  </programme>
-  <programme start="20261215223900 +0800" stop="20261215224500 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
-  </programme>
-  <programme start="20261215224500 +0800" stop="20261215224900 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
-  </programme>
-  <programme start="20261215224900 +0800" stop="20261215225300 +0800" channel="GRTN生活频道">
-    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
-  </programme>
-  <programme start="20261215225300 +0800" stop="20261215225700 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
-  </programme>
-  <programme start="20261215225700 +0800" stop="20261215230000 +0800" channel="GRTN生活频道">
-    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
-  </programme>
-  <programme start="20261215230000 +0800" stop="20261215230500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
-  </programme>
-  <programme start="20261215230500 +0800" stop="20261215231200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
-  </programme>
-  <programme start="20261215231200 +0800" stop="20261215231500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
-  </programme>
-  <programme start="20261215231500 +0800" stop="20261215231800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
-  </programme>
-  <programme start="20261215231800 +0800" stop="20261215232400 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
-  </programme>
-  <programme start="20261215232400 +0800" stop="20261215232500 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
-  </programme>
-  <programme start="20261215232500 +0800" stop="20261215233000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
-  </programme>
-  <programme start="20261215233000 +0800" stop="20261215233700 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
-  </programme>
-  <programme start="20261215233700 +0800" stop="20261215234200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
-  </programme>
-  <programme start="20261215234200 +0800" stop="20261215234800 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
-  </programme>
-  <programme start="20261215234800 +0800" stop="20261215235000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
-  </programme>
-  <programme start="20261215235000 +0800" stop="20261215235200 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
-  </programme>
-  <programme start="20261215235200 +0800" stop="20261215235400 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
-  </programme>
-  <programme start="20261215235400 +0800" stop="20261216000000 +0800" channel="GRTN生活频道">
-    <title lang="zh">艺术生活-非遗：凉茶</title>
+  <programme start="20261217233800 +0800" stop="20261218000400 +0800" channel="广东移动">
+    <title lang="zh">民俗百千万</title>
   </programme>
   <programme start="20261216000000 +0800" stop="20261216000500 +0800" channel="GRTN生活频道">
     <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
@@ -3481,6 +2548,810 @@
     <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
   </programme>
   <programme start="20261216235400 +0800" stop="20261217000000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217000000 +0800" stop="20261217000500 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
+  </programme>
+  <programme start="20261217000500 +0800" stop="20261217001300 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
+  </programme>
+  <programme start="20261217001300 +0800" stop="20261217002200 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
+  </programme>
+  <programme start="20261217002200 +0800" stop="20261217003100 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
+  </programme>
+  <programme start="20261217003100 +0800" stop="20261217003900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
+  </programme>
+  <programme start="20261217003900 +0800" stop="20261217004700 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
+  </programme>
+  <programme start="20261217004700 +0800" stop="20261217005600 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
+  </programme>
+  <programme start="20261217005600 +0800" stop="20261217010000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
+  </programme>
+  <programme start="20261217010000 +0800" stop="20261217010200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
+  </programme>
+  <programme start="20261217010200 +0800" stop="20261217010300 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
+  </programme>
+  <programme start="20261217010300 +0800" stop="20261217010500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
+  </programme>
+  <programme start="20261217010500 +0800" stop="20261217010900 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
+  </programme>
+  <programme start="20261217010900 +0800" stop="20261217011500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
+  </programme>
+  <programme start="20261217011500 +0800" stop="20261217012400 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
+  </programme>
+  <programme start="20261217012400 +0800" stop="20261217012800 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
+  </programme>
+  <programme start="20261217012800 +0800" stop="20261217013500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
+  </programme>
+  <programme start="20261217013500 +0800" stop="20261217014200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
+  </programme>
+  <programme start="20261217014200 +0800" stop="20261217014700 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
+  </programme>
+  <programme start="20261217014700 +0800" stop="20261217015500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
+  </programme>
+  <programme start="20261217015500 +0800" stop="20261217020000 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
+  </programme>
+  <programme start="20261217020000 +0800" stop="20261217020300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217020300 +0800" stop="20261217020700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217020700 +0800" stop="20261217021900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217021900 +0800" stop="20261217022600 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217022600 +0800" stop="20261217023300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217023300 +0800" stop="20261217023900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217023900 +0800" stop="20261217024500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217024500 +0800" stop="20261217024900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217024900 +0800" stop="20261217025200 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217025200 +0800" stop="20261217025600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217025600 +0800" stop="20261217030000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217030000 +0800" stop="20261217030700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
+  </programme>
+  <programme start="20261217030700 +0800" stop="20261217031700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
+  </programme>
+  <programme start="20261217031700 +0800" stop="20261217032900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
+  </programme>
+  <programme start="20261217032900 +0800" stop="20261217033900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
+  </programme>
+  <programme start="20261217033900 +0800" stop="20261217034200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
+  </programme>
+  <programme start="20261217034200 +0800" stop="20261217034500 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
+  </programme>
+  <programme start="20261217034500 +0800" stop="20261217034700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
+  </programme>
+  <programme start="20261217034700 +0800" stop="20261217035000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：简试iCAR V23</title>
+  </programme>
+  <programme start="20261217035000 +0800" stop="20261217035200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
+  </programme>
+  <programme start="20261217035200 +0800" stop="20261217035600 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
+  </programme>
+  <programme start="20261217035600 +0800" stop="20261217040000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
+  </programme>
+  <programme start="20261217040000 +0800" stop="20261217040300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217040300 +0800" stop="20261217040700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217040700 +0800" stop="20261217042000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217042000 +0800" stop="20261217042700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217042700 +0800" stop="20261217043300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217043300 +0800" stop="20261217043900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217043900 +0800" stop="20261217044500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217044500 +0800" stop="20261217044900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217044900 +0800" stop="20261217045300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217045300 +0800" stop="20261217045600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217045600 +0800" stop="20261217050000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217050000 +0800" stop="20261217050500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
+  </programme>
+  <programme start="20261217050500 +0800" stop="20261217051200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
+  </programme>
+  <programme start="20261217051200 +0800" stop="20261217051500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
+  </programme>
+  <programme start="20261217051500 +0800" stop="20261217051800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
+  </programme>
+  <programme start="20261217051800 +0800" stop="20261217052300 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
+  </programme>
+  <programme start="20261217052300 +0800" stop="20261217052500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
+  </programme>
+  <programme start="20261217052500 +0800" stop="20261217053000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
+  </programme>
+  <programme start="20261217053000 +0800" stop="20261217053700 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
+  </programme>
+  <programme start="20261217053700 +0800" stop="20261217054200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
+  </programme>
+  <programme start="20261217054200 +0800" stop="20261217054800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217054800 +0800" stop="20261217055000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
+  </programme>
+  <programme start="20261217055000 +0800" stop="20261217055200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
+  </programme>
+  <programme start="20261217055200 +0800" stop="20261217055400 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
+  </programme>
+  <programme start="20261217055400 +0800" stop="20261217060000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217060000 +0800" stop="20261217060500 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
+  </programme>
+  <programme start="20261217060500 +0800" stop="20261217061300 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
+  </programme>
+  <programme start="20261217061300 +0800" stop="20261217062200 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
+  </programme>
+  <programme start="20261217062200 +0800" stop="20261217063100 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
+  </programme>
+  <programme start="20261217063100 +0800" stop="20261217063900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
+  </programme>
+  <programme start="20261217063900 +0800" stop="20261217064700 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
+  </programme>
+  <programme start="20261217064700 +0800" stop="20261217065600 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
+  </programme>
+  <programme start="20261217065600 +0800" stop="20261217070000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
+  </programme>
+  <programme start="20261217070000 +0800" stop="20261217070200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
+  </programme>
+  <programme start="20261217070200 +0800" stop="20261217070300 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
+  </programme>
+  <programme start="20261217070300 +0800" stop="20261217070500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
+  </programme>
+  <programme start="20261217070500 +0800" stop="20261217070900 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
+  </programme>
+  <programme start="20261217070900 +0800" stop="20261217071500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
+  </programme>
+  <programme start="20261217071500 +0800" stop="20261217072400 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
+  </programme>
+  <programme start="20261217072400 +0800" stop="20261217072800 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
+  </programme>
+  <programme start="20261217072800 +0800" stop="20261217073500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
+  </programme>
+  <programme start="20261217073500 +0800" stop="20261217074200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
+  </programme>
+  <programme start="20261217074200 +0800" stop="20261217074700 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
+  </programme>
+  <programme start="20261217074700 +0800" stop="20261217075500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
+  </programme>
+  <programme start="20261217075500 +0800" stop="20261217080000 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
+  </programme>
+  <programme start="20261217080000 +0800" stop="20261217080300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217080300 +0800" stop="20261217080700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217080700 +0800" stop="20261217081900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217081900 +0800" stop="20261217082600 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217082600 +0800" stop="20261217083300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217083300 +0800" stop="20261217083900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217083900 +0800" stop="20261217084500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217084500 +0800" stop="20261217084900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217084900 +0800" stop="20261217085200 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217085200 +0800" stop="20261217085600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217085600 +0800" stop="20261217090000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217090000 +0800" stop="20261217090700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
+  </programme>
+  <programme start="20261217090700 +0800" stop="20261217091700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
+  </programme>
+  <programme start="20261217091700 +0800" stop="20261217092900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
+  </programme>
+  <programme start="20261217092900 +0800" stop="20261217093900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
+  </programme>
+  <programme start="20261217093900 +0800" stop="20261217094200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
+  </programme>
+  <programme start="20261217094200 +0800" stop="20261217094500 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
+  </programme>
+  <programme start="20261217094500 +0800" stop="20261217094700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
+  </programme>
+  <programme start="20261217094700 +0800" stop="20261217095000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：简试iCAR V23</title>
+  </programme>
+  <programme start="20261217095000 +0800" stop="20261217095200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
+  </programme>
+  <programme start="20261217095200 +0800" stop="20261217095600 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
+  </programme>
+  <programme start="20261217095600 +0800" stop="20261217100000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
+  </programme>
+  <programme start="20261217100000 +0800" stop="20261217100300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217100300 +0800" stop="20261217100700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217100700 +0800" stop="20261217101900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217101900 +0800" stop="20261217102600 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217102600 +0800" stop="20261217103300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217103300 +0800" stop="20261217103900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217103900 +0800" stop="20261217104500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217104500 +0800" stop="20261217104900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217104900 +0800" stop="20261217105300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217105300 +0800" stop="20261217105600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217105600 +0800" stop="20261217110000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217110000 +0800" stop="20261217110500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
+  </programme>
+  <programme start="20261217110500 +0800" stop="20261217111200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
+  </programme>
+  <programme start="20261217111200 +0800" stop="20261217111500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
+  </programme>
+  <programme start="20261217111500 +0800" stop="20261217111800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
+  </programme>
+  <programme start="20261217111800 +0800" stop="20261217112300 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
+  </programme>
+  <programme start="20261217112300 +0800" stop="20261217112500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
+  </programme>
+  <programme start="20261217112500 +0800" stop="20261217113000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
+  </programme>
+  <programme start="20261217113000 +0800" stop="20261217113700 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
+  </programme>
+  <programme start="20261217113700 +0800" stop="20261217114200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
+  </programme>
+  <programme start="20261217114200 +0800" stop="20261217114800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217114800 +0800" stop="20261217115000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
+  </programme>
+  <programme start="20261217115000 +0800" stop="20261217115200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
+  </programme>
+  <programme start="20261217115200 +0800" stop="20261217115400 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
+  </programme>
+  <programme start="20261217115400 +0800" stop="20261217120000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217120000 +0800" stop="20261217120300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217120300 +0800" stop="20261217120700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217120700 +0800" stop="20261217121900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217121900 +0800" stop="20261217122600 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217122600 +0800" stop="20261217123300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217123300 +0800" stop="20261217123900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217123900 +0800" stop="20261217124500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217124500 +0800" stop="20261217124800 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217124800 +0800" stop="20261217125200 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217125200 +0800" stop="20261217125600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217125600 +0800" stop="20261217130000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217130000 +0800" stop="20261217130500 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
+  </programme>
+  <programme start="20261217130500 +0800" stop="20261217131300 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
+  </programme>
+  <programme start="20261217131300 +0800" stop="20261217132200 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
+  </programme>
+  <programme start="20261217132200 +0800" stop="20261217133100 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
+  </programme>
+  <programme start="20261217133100 +0800" stop="20261217133900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
+  </programme>
+  <programme start="20261217133900 +0800" stop="20261217134700 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
+  </programme>
+  <programme start="20261217134700 +0800" stop="20261217135600 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
+  </programme>
+  <programme start="20261217135600 +0800" stop="20261217140000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
+  </programme>
+  <programme start="20261217140000 +0800" stop="20261217140200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
+  </programme>
+  <programme start="20261217140200 +0800" stop="20261217140300 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
+  </programme>
+  <programme start="20261217140300 +0800" stop="20261217140500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
+  </programme>
+  <programme start="20261217140500 +0800" stop="20261217140900 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
+  </programme>
+  <programme start="20261217140900 +0800" stop="20261217141500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
+  </programme>
+  <programme start="20261217141500 +0800" stop="20261217142400 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
+  </programme>
+  <programme start="20261217142400 +0800" stop="20261217142800 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
+  </programme>
+  <programme start="20261217142800 +0800" stop="20261217143500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
+  </programme>
+  <programme start="20261217143500 +0800" stop="20261217144200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
+  </programme>
+  <programme start="20261217144200 +0800" stop="20261217144700 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
+  </programme>
+  <programme start="20261217144700 +0800" stop="20261217145500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
+  </programme>
+  <programme start="20261217145500 +0800" stop="20261217150000 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
+  </programme>
+  <programme start="20261217150000 +0800" stop="20261217150700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
+  </programme>
+  <programme start="20261217150700 +0800" stop="20261217151700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
+  </programme>
+  <programme start="20261217151700 +0800" stop="20261217152900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
+  </programme>
+  <programme start="20261217152900 +0800" stop="20261217153900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
+  </programme>
+  <programme start="20261217153900 +0800" stop="20261217154200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
+  </programme>
+  <programme start="20261217154200 +0800" stop="20261217154500 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
+  </programme>
+  <programme start="20261217154500 +0800" stop="20261217154700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
+  </programme>
+  <programme start="20261217154700 +0800" stop="20261217155000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏G9</title>
+  </programme>
+  <programme start="20261217155000 +0800" stop="20261217155200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
+  </programme>
+  <programme start="20261217155200 +0800" stop="20261217155600 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
+  </programme>
+  <programme start="20261217155600 +0800" stop="20261217160000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
+  </programme>
+  <programme start="20261217160000 +0800" stop="20261217160300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217160300 +0800" stop="20261217160700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217160700 +0800" stop="20261217162000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217162000 +0800" stop="20261217162700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217162700 +0800" stop="20261217163300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217163300 +0800" stop="20261217163900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217163900 +0800" stop="20261217164500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217164500 +0800" stop="20261217164900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217164900 +0800" stop="20261217165300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217165300 +0800" stop="20261217165600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217165600 +0800" stop="20261217170000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217170000 +0800" stop="20261217170500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
+  </programme>
+  <programme start="20261217170500 +0800" stop="20261217171200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
+  </programme>
+  <programme start="20261217171200 +0800" stop="20261217171500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
+  </programme>
+  <programme start="20261217171500 +0800" stop="20261217171800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
+  </programme>
+  <programme start="20261217171800 +0800" stop="20261217172300 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
+  </programme>
+  <programme start="20261217172300 +0800" stop="20261217172500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
+  </programme>
+  <programme start="20261217172500 +0800" stop="20261217173000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
+  </programme>
+  <programme start="20261217173000 +0800" stop="20261217173700 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
+  </programme>
+  <programme start="20261217173700 +0800" stop="20261217174200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
+  </programme>
+  <programme start="20261217174200 +0800" stop="20261217174800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217174800 +0800" stop="20261217175000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
+  </programme>
+  <programme start="20261217175000 +0800" stop="20261217175200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
+  </programme>
+  <programme start="20261217175200 +0800" stop="20261217175400 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
+  </programme>
+  <programme start="20261217175400 +0800" stop="20261217180000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217180000 +0800" stop="20261217180500 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-招商青雲臺，用一座绿岛，回应佛山隐贵的生活哲学</title>
+  </programme>
+  <programme start="20261217180500 +0800" stop="20261217181300 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南  对话谢伟铎：Ai，年轻的事业交给年轻人定义</title>
+  </programme>
+  <programme start="20261217181300 +0800" stop="20261217182200 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话方洪波全纪录：伟大的企业一定要经得起长周期考验</title>
+  </programme>
+  <programme start="20261217182200 +0800" stop="20261217183100 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话何小鹏全纪录：汽车电动化是不可阻挡的大趋势</title>
+  </programme>
+  <programme start="20261217183100 +0800" stop="20261217183900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话李泽湘：当新工科教育遇上大湾区超级供应链</title>
+  </programme>
+  <programme start="20261217183900 +0800" stop="20261217184700 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话温志芬：现代农业是高科技产业</title>
+  </programme>
+  <programme start="20261217184700 +0800" stop="20261217185600 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活 - 思想耀岭南｜对话杨毅强全纪录：在科学道路上从来没有半点虚假</title>
+  </programme>
+  <programme start="20261217185600 +0800" stop="20261217190000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大湾区生活-苏一舫：改革开放让我和父亲的“石头梦”变为现实</title>
+  </programme>
+  <programme start="20261217190000 +0800" stop="20261217190200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：港岛南唯一「双会所+天际会所」！新世界「滶晨」凭什么稀缺？</title>
+  </programme>
+  <programme start="20261217190200 +0800" stop="20261217190300 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：从65分钟到12分钟！六号干线释放日出康城出行效率…</title>
+  </programme>
+  <programme start="20261217190300 +0800" stop="20261217190500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：维港海景+低密度临海生活！新地「天玺·海」最新现楼单位曝光</title>
+  </programme>
+  <programme start="20261217190500 +0800" stop="20261217190900 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：6号干线全线通车！信和「海瑅湾」打通“最后一块拼图”</title>
+  </programme>
+  <programme start="20261217190900 +0800" stop="20261217191500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：330万上车西九龙？长沙湾「高逸」开价，周六开始收票</title>
+  </programme>
+  <programme start="20261217191500 +0800" stop="20261217192400 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：顶层逾7,400呎连天台！长沙湾全新工厦「星汇」招标推售…</title>
+  </programme>
+  <programme start="20261217192400 +0800" stop="20261217192800 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：一湾双岸，香港九龙东临海生活——越秀地产THE ATLAS 擎海。 二期涵盖一至三房及矜罕特色户，坐拥港岛九龙双海岸景致；步行约6分钟达油塘站，三线交汇。双会所连园林逾7,700平方米、约30多项多元化设施，毗邻九龙东CBD。同一维港，双岸视野。</title>
+  </programme>
+  <programme start="20261217192800 +0800" stop="20261217193500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：你眼中的北都，是什么模样？新世界X招商蛇口摄影AI大赛来了…</title>
+  </programme>
+  <programme start="20261217193500 +0800" stop="20261217194200 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：仅26席！西贡全新高端住宅「181 Clearwater 澄林」正式登场…(1)</title>
+  </programme>
+  <programme start="20261217194200 +0800" stop="20261217194700 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：5座64层住宅+65万呎旗舰商场！九建东九龙新地标「33清水湾」来了</title>
+  </programme>
+  <programme start="20261217194700 +0800" stop="20261217195500 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：劲爆价！呎价13,008起！越秀香港「擎海」首张价单公布…</title>
+  </programme>
+  <programme start="20261217195500 +0800" stop="20261217200000 +0800" channel="GRTN生活频道">
+    <title lang="zh">楼量香港：东维港湾区全新地标项目——壹沐highwood！双名校网、3站到港岛！二期全新升级，对望维港及宝马山双景观</title>
+  </programme>
+  <programme start="20261217200000 +0800" stop="20261217200300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217200300 +0800" stop="20261217200700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217200700 +0800" stop="20261217201900 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217201900 +0800" stop="20261217202600 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217202600 +0800" stop="20261217203300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217203300 +0800" stop="20261217203900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217203900 +0800" stop="20261217204500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217204500 +0800" stop="20261217204900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217204900 +0800" stop="20261217205300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217205300 +0800" stop="20261217205600 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217205600 +0800" stop="20261217210000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217210000 +0800" stop="20261217210700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：技术=好开？仰望U8</title>
+  </programme>
+  <programme start="20261217210700 +0800" stop="20261217211700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：新时代超跑SUV——莲花for Me 试驾体验</title>
+  </programme>
+  <programme start="20261217211700 +0800" stop="20261217212900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：享界S9T试驾体验</title>
+  </programme>
+  <programme start="20261217212900 +0800" stop="20261217213900 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-花王辉：萤途商城，辉哥帮你试个遍</title>
+  </programme>
+  <programme start="20261217213900 +0800" stop="20261217214200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：有ET5高阶智驾，每次出行都是享受</title>
+  </programme>
+  <programme start="20261217214200 +0800" stop="20261217214500 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏X9 行走的露营车</title>
+  </programme>
+  <programme start="20261217214500 +0800" stop="20261217214700 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：法拉利4门电车LUCE华南首秀</title>
+  </programme>
+  <programme start="20261217214700 +0800" stop="20261217215000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：2025款小鹏G9</title>
+  </programme>
+  <programme start="20261217215000 +0800" stop="20261217215200 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：体验比亚迪天神之眼C</title>
+  </programme>
+  <programme start="20261217215200 +0800" stop="20261217215600 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：沉浸式豪华出行！体验蔚来ET9</title>
+  </programme>
+  <programme start="20261217215600 +0800" stop="20261217220000 +0800" channel="GRTN生活频道">
+    <title lang="zh">生活玩家-只懂车鸡爷：10万不到买B级车，试驾荣威M7 DMH</title>
+  </programme>
+  <programme start="20261217220000 +0800" stop="20261217220300 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-简爱・云柔｜解锁双人温柔好睡眠</title>
+  </programme>
+  <programme start="20261217220300 +0800" stop="20261217220700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计星语-刘斐：康养视角下，读懂适老化的舒适密码</title>
+  </programme>
+  <programme start="20261217220700 +0800" stop="20261217222000 +0800" channel="GRTN生活频道">
+    <title lang="zh">大设计-林镇：以几何筑多维空间，让艺术浸润潮流商业</title>
+  </programme>
+  <programme start="20261217222000 +0800" stop="20261217222700 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-郭为成：家，是与人一同生长的容器</title>
+  </programme>
+  <programme start="20261217222700 +0800" stop="20261217223300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计前沿-张磊：500㎡别墅的空间加减法，用设计给生活留出呼吸</title>
+  </programme>
+  <programme start="20261217223300 +0800" stop="20261217223900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁蕴：艺术为笔，空间为卷，用设计重塑生活感知</title>
+  </programme>
+  <programme start="20261217223900 +0800" stop="20261217224500 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计之窗-梁如标：家的美好，藏在日复一日的相处里</title>
+  </programme>
+  <programme start="20261217224500 +0800" stop="20261217224900 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-洪忠轩：以情景叙事，为人居空间赋予温度</title>
+  </programme>
+  <programme start="20261217224900 +0800" stop="20261217225300 +0800" channel="GRTN生活频道">
+    <title lang="zh">设计在线-杨志伟：文化兼容，低碳共生，探索未来人居设计</title>
+  </programme>
+  <programme start="20261217225300 +0800" stop="20261217225700 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚：百年重工，冷暖中国——三菱重工空调</title>
+  </programme>
+  <programme start="20261217225700 +0800" stop="20261217230000 +0800" channel="GRTN生活频道">
+    <title lang="zh">家居时尚-穗宝金维倍健尊享版床垫：解锁天然奢适睡眠新体验</title>
+  </programme>
+  <programme start="20261217230000 +0800" stop="20261217230500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：白鹅潭大湾区艺术中心</title>
+  </programme>
+  <programme start="20261217230500 +0800" stop="20261217231200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：法国东方汇理银行旧址</title>
+  </programme>
+  <programme start="20261217231200 +0800" stop="20261217231500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州设计周打卡</title>
+  </programme>
+  <programme start="20261217231500 +0800" stop="20261217231800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：带你睇沙面的另一面</title>
+  </programme>
+  <programme start="20261217231800 +0800" stop="20261217232400 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：沙面特辑第二集</title>
+  </programme>
+  <programme start="20261217232400 +0800" stop="20261217232500 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：广州文化馆</title>
+  </programme>
+  <programme start="20261217232500 +0800" stop="20261217233000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：西关大屋</title>
+  </programme>
+  <programme start="20261217233000 +0800" stop="20261217233700 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-詹sir喜楼：佛山房协</title>
+  </programme>
+  <programme start="20261217233700 +0800" stop="20261217234200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗巡礼：广彩</title>
+  </programme>
+  <programme start="20261217234200 +0800" stop="20261217234800 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-非遗：凉茶</title>
+  </programme>
+  <programme start="20261217234800 +0800" stop="20261217235000 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（上篇）</title>
+  </programme>
+  <programme start="20261217235000 +0800" stop="20261217235200 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（中篇）</title>
+  </programme>
+  <programme start="20261217235200 +0800" stop="20261217235400 +0800" channel="GRTN生活频道">
+    <title lang="zh">艺术生活-我在大唐送荔枝（下篇）</title>
+  </programme>
+  <programme start="20261217235400 +0800" stop="20261218000000 +0800" channel="GRTN生活频道">
     <title lang="zh">艺术生活-非遗：凉茶</title>
   </programme>
 </tv>
