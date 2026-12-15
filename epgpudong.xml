@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="pudong-epg" source-info-name="浦东观察">
+  <channel id="浦东电视台直播">
+    <display-name lang="zh">浦东电视台直播</display-name>
+  </channel>
+  <programme start="20261215070000 +0800" stop="20261215073000 +0800" channel="浦东电视台直播">
+    <title lang="zh">早安</title>
+  </programme>
+  <programme start="20261215073000 +0800" stop="20261215080000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261215080000 +0800" stop="20261215120000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：平凡之路（4-7）</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215123000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《食安360》《平安浦东》</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215170000 +0800" channel="浦东电视台直播">
+    <title lang="zh">设备检修</title>
+  </programme>
+  <programme start="20261215170000 +0800" stop="20261215180000 +0800" channel="浦东电视台直播">
+    <title lang="zh">动画片</title>
+  </programme>
+  <programme start="20261215180000 +0800" stop="20261215183000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《东方艺术长廊》</title>
+  </programme>
+  <programme start="20261215183000 +0800" stop="20261215190000 +0800" channel="浦东电视台直播">
+    <title lang="zh">动画片</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215193000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《新闻联播》</title>
+  </programme>
+  <programme start="20261215193000 +0800" stop="20261215200000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261215200000 +0800" stop="20261215203000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新脸谱》</title>
+  </programme>
+  <programme start="20261215203000 +0800" stop="20261216003000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：一代匠师（1-4）</title>
+  </programme>
+</tv>

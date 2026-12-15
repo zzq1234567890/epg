@@ -3,6 +3,9 @@
   <channel id="东森亚洲卫视台">
     <display-name lang="">东森亚洲卫视台</display-name>
   </channel>
+  <channel id="浦东电视台直播">
+    <display-name lang="zh">浦东电视台直播</display-name>
+  </channel>
   <channel id="看看新闻直播">
     <display-name lang="zh">看看新闻直播</display-name>
   </channel>
@@ -5019,6 +5022,45 @@
   <programme start="20261219050000 +0800" stop="20261219060000 +0800" channel="东森亚洲卫视台">
     <title>花甲少年趣旅行 吃喝玩乐全攻略</title>
   </programme>
+  <programme start="20261215070000 +0800" stop="20261215073000 +0800" channel="浦东电视台直播">
+    <title lang="zh">早安</title>
+  </programme>
+  <programme start="20261215073000 +0800" stop="20261215080000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261215080000 +0800" stop="20261215120000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：平凡之路（4-7）</title>
+  </programme>
+  <programme start="20261215120000 +0800" stop="20261215123000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《食安360》《平安浦东》</title>
+  </programme>
+  <programme start="20261215130000 +0800" stop="20261215170000 +0800" channel="浦东电视台直播">
+    <title lang="zh">设备检修</title>
+  </programme>
+  <programme start="20261215170000 +0800" stop="20261215180000 +0800" channel="浦东电视台直播">
+    <title lang="zh">动画片</title>
+  </programme>
+  <programme start="20261215180000 +0800" stop="20261215183000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《东方艺术长廊》</title>
+  </programme>
+  <programme start="20261215183000 +0800" stop="20261215190000 +0800" channel="浦东电视台直播">
+    <title lang="zh">动画片</title>
+  </programme>
+  <programme start="20261215190000 +0800" stop="20261215193000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《新闻联播》</title>
+  </programme>
+  <programme start="20261215193000 +0800" stop="20261215200000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261215200000 +0800" stop="20261215203000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新脸谱》</title>
+  </programme>
+  <programme start="20261215203000 +0800" stop="20261216003000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：一代匠师（1-4）</title>
+  </programme>
   <programme start="20261215100000 +0800" stop="20261215120000 +0800" channel="看看新闻直播">
     <title lang="zh">国新办｜介绍2026年11月份国民经济运行情况</title>
     <desc lang="zh">国新办｜介绍2026年11月份国民经济运行情况</desc>
@@ -7951,7 +7993,7 @@
     <title lang="zh">如何找到图灵</title>
   </programme>
   <programme start="20261216131700 +0800" stop="20261216132400 +0800" channel="澳视澳门 91台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216132400 +0800" stop="20261216133000 +0800" channel="澳视澳门 91台">
     <title lang="zh">午间天气报告</title>
@@ -7981,7 +8023,7 @@
     <title lang="zh">动感教菁</title>
   </programme>
   <programme start="20261216184300 +0800" stop="20261216185000 +0800" channel="澳视澳门 91台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216185000 +0800" stop="20261216190000 +0800" channel="澳视澳门 91台">
     <title lang="zh">新闻提要</title>
@@ -8017,7 +8059,7 @@
     <title lang="zh">新闻深度游</title>
   </programme>
   <programme start="20261216230000 +0800" stop="20261216231500 +0800" channel="澳视澳门 91台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216231500 +0800" stop="20261216235000 +0800" channel="澳视澳门 91台">
     <title lang="zh">晚间新闻</title>
@@ -8038,7 +8080,7 @@
     <title lang="zh">重播新闻深度游</title>
   </programme>
   <programme start="20261217011700 +0800" stop="20261217013000 +0800" channel="澳视澳门 91台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261217013000 +0800" stop="20261217022000 +0800" channel="澳视澳门 91台">
     <title lang="zh">王牌部队</title>
@@ -8068,7 +8110,7 @@
     <title lang="zh">重播新闻深度游</title>
   </programme>
   <programme start="20261217051500 +0800" stop="20261217052500 +0800" channel="澳视澳门 91台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261217052500 +0800" stop="20261217062500 +0800" channel="澳视澳门 91台">
     <title lang="zh">梦见狮子</title>
@@ -8332,7 +8374,7 @@
     <title lang="zh">新闻报道</title>
   </programme>
   <programme start="20261216111200 +0800" stop="20261216112000 +0800" channel="澳门资讯 94台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216112000 +0800" stop="20261216120000 +0800" channel="澳门资讯 94台">
     <title lang="zh">重播竞健群英 2026</title>
@@ -8341,7 +8383,7 @@
     <title lang="zh">新闻报道</title>
   </programme>
   <programme start="20261216122000 +0800" stop="20261216122700 +0800" channel="澳门资讯 94台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216122700 +0800" stop="20261216123000 +0800" channel="澳门资讯 94台">
     <title lang="zh">街市情报</title>
@@ -8356,7 +8398,7 @@
     <title lang="zh">新闻报道</title>
   </programme>
   <programme start="20261216131700 +0800" stop="20261216132400 +0800" channel="澳门资讯 94台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216132400 +0800" stop="20261216133000 +0800" channel="澳门资讯 94台">
     <title lang="zh">午间天气报告</title>
@@ -8392,7 +8434,7 @@
     <title lang="zh">新闻报道</title>
   </programme>
   <programme start="20261216175000 +0800" stop="20261216180000 +0800" channel="澳门资讯 94台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216180000 +0800" stop="20261216180500 +0800" channel="澳门资讯 94台">
     <title lang="zh">新闻报道</title>
@@ -8437,7 +8479,7 @@
     <title lang="zh">新闻深度游</title>
   </programme>
   <programme start="20261216230000 +0800" stop="20261216231500 +0800" channel="澳门资讯 94台">
-    <title lang="zh">营商创新研究所</title>
+    <title lang="zh">璀璨明珠 活力澳门 第一集 效能之门——治理提效 活力焕新</title>
   </programme>
   <programme start="20261216231500 +0800" stop="20261216235000 +0800" channel="澳门资讯 94台">
     <title lang="zh">晚间新闻</title>
@@ -17066,6 +17108,60 @@
   <programme start="20261216230000 +0800" stop="20261216235000 +0800" channel="广东大湾区卫视海外版">
     <title lang="zh">老友剧场</title>
   </programme>
+  <programme start="20261215002000 +0800" stop="20261215011000 +0800" channel="广东影视">
+    <title lang="zh">午夜剧场</title>
+  </programme>
+  <programme start="20261215060500 +0800" stop="20261215080000 +0800" channel="广东影视">
+    <title lang="zh">醒晨剧场一:天怒1931(5-7)</title>
+  </programme>
+  <programme start="20261215080000 +0800" stop="20261215103500 +0800" channel="广东影视">
+    <title lang="zh">醒晨剧场二:伏击(57-59)</title>
+  </programme>
+  <programme start="20261215103500 +0800" stop="20261215160000 +0800" channel="广东影视">
+    <title lang="zh">午间大强档:正义之战(22-26)</title>
+  </programme>
+  <programme start="20261215160000 +0800" stop="20261215183000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸前战剧场:战火青春(26-28)</title>
+  </programme>
+  <programme start="20261215183000 +0800" stop="20261215184500 +0800" channel="广东影视">
+    <title lang="zh">有请大医生</title>
+  </programme>
+  <programme start="20261215184500 +0800" stop="20261215223000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸剧场:刀光枪影(35-39)</title>
+  </programme>
+  <programme start="20261215223000 +0800" stop="20261215224500 +0800" channel="广东影视">
+    <title lang="zh">广东电影报道+有请大医生</title>
+  </programme>
+  <programme start="20261215224500 +0800" stop="20261216002000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸经典剧场:雳剑(31-33)</title>
+  </programme>
+  <programme start="20261216002000 +0800" stop="20261216011000 +0800" channel="广东影视">
+    <title lang="zh">午夜剧场</title>
+  </programme>
+  <programme start="20261216060500 +0800" stop="20261216080000 +0800" channel="广东影视">
+    <title lang="zh">醒晨剧场一:天怒1931(8-10)</title>
+  </programme>
+  <programme start="20261216080000 +0800" stop="20261216103500 +0800" channel="广东影视">
+    <title lang="zh">醒晨剧场二:伏击(60-62)</title>
+  </programme>
+  <programme start="20261216103500 +0800" stop="20261216160000 +0800" channel="广东影视">
+    <title lang="zh">午间大强档:正义之战(27-31)</title>
+  </programme>
+  <programme start="20261216160000 +0800" stop="20261216183000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸前战剧场:战火青春(29-31)</title>
+  </programme>
+  <programme start="20261216183000 +0800" stop="20261216184500 +0800" channel="广东影视">
+    <title lang="zh">有请大医生</title>
+  </programme>
+  <programme start="20261216184500 +0800" stop="20261216223000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸剧场:刀光枪影(40-44)</title>
+  </programme>
+  <programme start="20261216223000 +0800" stop="20261216224500 +0800" channel="广东影视">
+    <title lang="zh">广东电影报道+有请大医生</title>
+  </programme>
+  <programme start="20261216224500 +0800" stop="20261217002000 +0800" channel="广东影视">
+    <title lang="zh">剧无霸经典剧场:雳剑(34-36)</title>
+  </programme>
   <programme start="20261215032500 +0800" stop="20261215063000 +0800" channel="广东4K超高清">
     <title lang="zh">4K深夜剧场</title>
   </programme>
@@ -17254,6 +17350,51 @@
   </programme>
   <programme start="20261215210000 +0800" stop="20261216000000 +0800" channel="广东嘉佳卡通">
     <title lang="zh">喜羊羊与灰太狼</title>
+  </programme>
+  <programme start="20261216000000 +0800" stop="20261216060000 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">喜羊羊与灰太狼</title>
+  </programme>
+  <programme start="20261216060000 +0800" stop="20261216080900 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">猪猪侠之竞速小英雄</title>
+  </programme>
+  <programme start="20261216080900 +0800" stop="20261216101800 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">超级飞侠之奇芯宝藏</title>
+  </programme>
+  <programme start="20261216101800 +0800" stop="20261216120200 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">薇薇猫的日常</title>
+  </programme>
+  <programme start="20261216120200 +0800" stop="20261216130000 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">猪猪侠之竞速小英雄(十一)</title>
+  </programme>
+  <programme start="20261216130000 +0800" stop="20261216141500 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">奶龙之奇妙冒险</title>
+  </programme>
+  <programme start="20261216141500 +0800" stop="20261216155500 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">奇妙萌可之闪耀流星</title>
+  </programme>
+  <programme start="20261216155500 +0800" stop="20261216170200 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">薇薇猫的日常</title>
+  </programme>
+  <programme start="20261216170200 +0800" stop="20261216172700 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">猪猪侠之竞速小英雄(十一)</title>
+  </programme>
+  <programme start="20261216172700 +0800" stop="20261216190300 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">爆笑虫子</title>
+  </programme>
+  <programme start="20261216190300 +0800" stop="20261216192900 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">奇妙萌可之奇迹公主</title>
+  </programme>
+  <programme start="20261216192900 +0800" stop="20261216194100 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">机神战队</title>
+  </programme>
+  <programme start="20261216194100 +0800" stop="20261216211500 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">喜羊羊与灰太狼之狂野新宇宙</title>
+  </programme>
+  <programme start="20261216211500 +0800" stop="20261216211800 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">嗨!小喇叭-奥飞IP矩阵发布会</title>
+  </programme>
+  <programme start="20261216211800 +0800" stop="20261217000000 +0800" channel="广东嘉佳卡通">
+    <title lang="zh">喜羊羊与灰太狼之狂野新宇宙</title>
   </programme>
   <programme start="20261215010000 +0800" stop="20261215060000 +0800" channel="广东岭南戏曲">
     <title lang="zh">风雅潮韵:狸猫换太子(2)</title>
