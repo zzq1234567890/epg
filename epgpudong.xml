@@ -1,42 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="pudong-epg" source-info-name="浦东观察">
-  <channel id="浦东电视台">
-    <display-name lang="zh">浦东电视台</display-name>
+  <channel id="浦东电视台直播">
+    <display-name lang="zh">浦东电视台直播</display-name>
   </channel>
-  <programme start="20261216070000 +0800" stop="20261216073000 +0800" channel="浦东电视台">
+  <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="浦东电视台直播">
     <title lang="zh">早安</title>
   </programme>
-  <programme start="20261216073000 +0800" stop="20261216080000 +0800" channel="浦东电视台">
+  <programme start="20261217073000 +0800" stop="20261217080000 +0800" channel="浦东电视台直播">
     <title lang="zh">《浦东新闻》</title>
   </programme>
-  <programme start="20261216080000 +0800" stop="20261216120000 +0800" channel="浦东电视台">
-    <title lang="zh">连续剧：平凡之路（8-11）</title>
+  <programme start="20261217080000 +0800" stop="20261217120000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：平凡之路（12-15）</title>
   </programme>
-  <programme start="20261216120000 +0800" stop="20261216123000 +0800" channel="浦东电视台">
+  <programme start="20261217120000 +0800" stop="20261217123000 +0800" channel="浦东电视台直播">
     <title lang="zh">《浦东新闻》</title>
   </programme>
-  <programme start="20261216123000 +0800" stop="20261216130000 +0800" channel="浦东电视台">
-    <title lang="zh">《浦东新脸谱》</title>
+  <programme start="20261217123000 +0800" stop="20261217130000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《东方艺术长廊》</title>
   </programme>
-  <programme start="20261216130000 +0800" stop="20261216180000 +0800" channel="浦东电视台">
-    <title lang="zh">电视剧：唐宫奇案之青雾风鸣（18-23）</title>
+  <programme start="20261217130000 +0800" stop="20261217180000 +0800" channel="浦东电视台直播">
+    <title lang="zh">电视剧：唐宫奇案之青雾风鸣（24-29）</title>
   </programme>
-  <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="浦东电视台">
+  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="浦东电视台直播">
     <title lang="zh">《浦东纪事》《仁心医者》</title>
   </programme>
-  <programme start="20261216183000 +0800" stop="20261216190000 +0800" channel="浦东电视台">
+  <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="浦东电视台直播">
     <title lang="zh">动画片</title>
   </programme>
-  <programme start="20261216190000 +0800" stop="20261216193000 +0800" channel="浦东电视台">
+  <programme start="20261217190000 +0800" stop="20261217193000 +0800" channel="浦东电视台直播">
     <title lang="zh">《新闻联播》</title>
   </programme>
-  <programme start="20261216193000 +0800" stop="20261216200000 +0800" channel="浦东电视台">
+  <programme start="20261217193000 +0800" stop="20261217200000 +0800" channel="浦东电视台直播">
     <title lang="zh">《浦东新闻》</title>
   </programme>
-  <programme start="20261216200000 +0800" stop="20261216203000 +0800" channel="浦东电视台">
-    <title lang="zh">《食安360》《平安浦东》</title>
+  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新脸谱》</title>
   </programme>
-  <programme start="20261216203000 +0800" stop="20261217003000 +0800" channel="浦东电视台">
-    <title lang="zh">连续剧：一代匠师（5-8）</title>
+  <programme start="20261217203000 +0800" stop="20261218003000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：一代匠师（9-12）</title>
   </programme>
 </tv>
