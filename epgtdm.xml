@@ -26,7 +26,6 @@
   </channel>
   <programme start="20261216070000 +0800" stop="20261216080000 +0800" channel="澳視澳門 91台">
     <title lang="zh">早晨新聞</title>
-    <live/>
   </programme>
   <programme start="20261216080000 +0800" stop="20261216090000 +0800" channel="澳視澳門 91台">
     <title lang="zh">澳門早晨</title>
@@ -87,6 +86,7 @@
   </programme>
   <programme start="20261216163000 +0800" stop="20261216165600 +0800" channel="澳視澳門 91台">
     <title lang="zh">兒童節目︰妙奇變身少女第1季</title>
+    <live/>
   </programme>
   <programme start="20261216165600 +0800" stop="20261216170000 +0800" channel="澳視澳門 91台">
     <title lang="zh">兒童節目︰萌浪兔 第2季</title>
@@ -363,6 +363,7 @@
   </programme>
   <programme start="20261216162500 +0800" stop="20261216170000 +0800" channel="澳視葡文 92台">
     <title lang="zh">Os Smurfs</title>
+    <live/>
   </programme>
   <programme start="20261216170000 +0800" stop="20261216172000 +0800" channel="澳視葡文 92台">
     <title lang="zh">Briko</title>
@@ -456,7 +457,6 @@
   </programme>
   <programme start="20261216070000 +0800" stop="20261216080000 +0800" channel="澳門資訊 94台">
     <title lang="zh">早晨新聞</title>
-    <live/>
   </programme>
   <programme start="20261216080000 +0800" stop="20261216090000 +0800" channel="澳門資訊 94台">
     <title lang="zh">澳門早晨</title>
@@ -529,6 +529,7 @@
   </programme>
   <programme start="20261216163000 +0800" stop="20261216170000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
+    <live/>
   </programme>
   <programme start="20261216170000 +0800" stop="20261216173000 +0800" channel="澳門資訊 94台">
     <title lang="zh">新聞報道</title>
@@ -736,6 +737,7 @@
   </programme>
   <programme start="20261216153500 +0800" stop="20261216163500 +0800" channel="澳門體育 93台">
     <title lang="zh">2026中國羽毛球公開賽：混雙4強</title>
+    <live/>
   </programme>
   <programme start="20261216163500 +0800" stop="20261216174000 +0800" channel="澳門體育 93台">
     <title lang="zh">2026中國羽毛球公開賽：女單4強</title>
@@ -847,6 +849,7 @@
   </programme>
   <programme start="20261216160500 +0800" stop="20261216163500 +0800" channel="澳門綜藝 95台">
     <title lang="zh">煉狗術師 lll</title>
+    <live/>
   </programme>
   <programme start="20261216163500 +0800" stop="20261216173000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">追逐猛獸之厄爾尼諾</title>
@@ -982,7 +985,6 @@
   </programme>
   <programme start="20261216070000 +0800" stop="20261216073000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">#文青這樣玩</title>
-    <live/>
   </programme>
   <programme start="20261216073000 +0800" stop="20261216080000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">英語新聞</title>
@@ -1037,6 +1039,7 @@
   </programme>
   <programme start="20261216160500 +0800" stop="20261216165500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">燦爛的風和海</title>
+    <live/>
   </programme>
   <programme start="20261216165500 +0800" stop="20261216171500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">記憶的印記</title>
