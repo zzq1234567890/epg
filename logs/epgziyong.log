@@ -43,6 +43,7 @@ XML解析失败: ./epgshanghai23.xml - 行 1, 列 1: Document is empty
 跳过不存在的文件: ./epgdifang.xml
 处理文件: ./epgastrogo.xml
 跳过不存在的文件: ./epgmncvision.xml
+处理文件: ./epgwedotv.xml
 处理节目表: ./epgdongsenasia.xml
 处理节目表: ./epgpudong.xml
 处理节目表: ./epgkankanlive.xml
@@ -75,9 +76,10 @@ XML解析失败: ./epgshanghai23.xml - 行 1, 列 1: Document is empty
 处理节目表: ./epg4gtv2.xml
 处理节目表: ./epgofiii.xml
 处理节目表: ./epgastrogo.xml
+处理节目表: ./epgwedotv.xml
 XML文件合并完成，已保存为 epgziyong.xml
 压缩文件已保存为 epgziyong.xml.gz
 
 合并统计:
-- 频道数量: 1547
-- 节目数量: 116685
+- 频道数量: 1596
+- 节目数量: 116879
