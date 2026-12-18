@@ -42,7 +42,8 @@ $xmlFiles = [
     './epgnewguangdong.xml',
      './epgdifang.xml',
      './epgastrogo.xml',
-     './epgmncvision.xml'
+     './epgmncvision.xml',
+     './epgwedotv.xml'
     //'./epgsingtel.xml'
      //'./epgunifi.xml'
  ];
