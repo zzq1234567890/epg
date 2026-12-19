@@ -26,835 +26,796 @@ SYSTEM "http://api.torrent-tv.ru/xmltv.dtd">
  <channel id="上海哈哈炫动">
   <display-name>上海哈哈炫动</display-name>
  </channel>
- <programme start="20261219000000 +0800" stop="20261219000600 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（18）</title>
- </programme>
- <programme start="20261219000600 +0800" stop="20261219004900 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（11）</title>
- </programme>
- <programme start="20261219004900 +0800" stop="20261219013500 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（12）</title>
- </programme>
- <programme start="20261219013500 +0800" stop="20261219021900 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（13）</title>
- </programme>
- <programme start="20261219021900 +0800" stop="20261219030600 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（14）</title>
- </programme>
- <programme start="20261219030600 +0800" stop="20261219035000 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（15）</title>
- </programme>
- <programme start="20261219035000 +0800" stop="20261219043400 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（16）</title>
- </programme>
- <programme start="20261219043400 +0800" stop="20261219052000 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（17）</title>
- </programme>
- <programme start="20261219052000 +0800" stop="20261219060400 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（18）</title>
- </programme>
- <programme start="20261219060400 +0800" stop="20261219064700 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《美人心计》（19）</title>
- </programme>
- <programme start="20261219064700 +0800" stop="20261219065000 +0800" channel="上海东方卫视">
-  <title>探宝上博　因AI而生　第二季（12）剔红海水飞鱼纹圆盒</title>
- </programme>
- <programme start="20261219065000 +0800" stop="20261219070000 +0800" channel="上海东方卫视">
-  <title>《国宝时刻》第二季（3）睡虎地秦简</title>
- </programme>
- <programme start="20261219070000 +0800" stop="20261219085900 +0800" channel="上海东方卫视">
-  <title>中华人民共和国国歌＋看东方</title>
- </programme>
- <programme start="20261219085900 +0800" stop="20261219090300 +0800" channel="上海东方卫视">
-  <title>天气预报</title>
- </programme>
- <programme start="20261219090300 +0800" stop="20261219093800 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《悬崖》（25）</title>
- </programme>
- <programme start="20261219093800 +0800" stop="20261219102200 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《悬崖》（26）</title>
- </programme>
- <programme start="20261219102200 +0800" stop="20261219110700 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《悬崖》（27）</title>
- </programme>
- <programme start="20261219110700 +0800" stop="20261219112900 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《悬崖》（28）上</title>
- </programme>
- <programme start="20261219112900 +0800" stop="20261219120000 +0800" channel="上海东方卫视">
-  <title>潮童天下1173期最美新疆第六季六</title>
- </programme>
- <programme start="20261219120000 +0800" stop="20261219122800 +0800" channel="上海东方卫视">
-  <title>中国考古报道（137）</title>
- </programme>
- <programme start="20261219122800 +0800" stop="20261219131000 +0800" channel="上海东方卫视">
-  <title>双城记872台青好麻吉第二季02</title>
- </programme>
- <programme start="20261219131000 +0800" stop="20261219135500 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《早春晴朗》（13）</title>
- </programme>
- <programme start="20261219135500 +0800" stop="20261219144200 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《早春晴朗》（14）</title>
- </programme>
- <programme start="20261219144200 +0800" stop="20261219152800 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《早春晴朗》（15）</title>
- </programme>
- <programme start="20261219152800 +0800" stop="20261219161300 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《早春晴朗》（16）</title>
- </programme>
- <programme start="20261219161300 +0800" stop="20261219165400 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《早春晴朗》（17）</title>
- </programme>
- <programme start="20261219165400 +0800" stop="20261219171900 +0800" channel="上海东方卫视">
-  <title>《东方名医》（1）：崔淑敏</title>
- </programme>
- <programme start="20261219171900 +0800" stop="20261219175100 +0800" channel="上海东方卫视">
-  <title>1＋1旅行记（8）2026季</title>
- </programme>
- <programme start="20261219175100 +0800" stop="20261219180000 +0800" channel="上海东方卫视">
-  <title>《国宝时刻》第二季（4）唐三彩载乐骆驼俑</title>
- </programme>
- <programme start="20261219180000 +0800" stop="20261219185700 +0800" channel="上海东方卫视">
-  <title>东方新闻</title>
- </programme>
- <programme start="20261219185700 +0800" stop="20261219190000 +0800" channel="上海东方卫视">
-  <title>天气预报</title>
- </programme>
- <programme start="20261219190000 +0800" stop="20261219193200 +0800" channel="上海东方卫视">
-  <title>转（中央台）新闻联播</title>
- </programme>
- <programme start="20261219193200 +0800" stop="20261219202100 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《兰香如故》（27）</title>
- </programme>
- <programme start="20261219202100 +0800" stop="20261219211900 +0800" channel="上海东方卫视">
-  <title>一路前行第三季（8）</title>
- </programme>
- <programme start="20261219211900 +0800" stop="20261219221300 +0800" channel="上海东方卫视">
-  <title>东方金曲大赏</title>
- </programme>
- <programme start="20261219221300 +0800" stop="20261219222800 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（19）</title>
- </programme>
- <programme start="20261219222800 +0800" stop="20261219224200 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（20）</title>
- </programme>
- <programme start="20261219224200 +0800" stop="20261219225800 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（21）</title>
- </programme>
- <programme start="20261219225800 +0800" stop="20261219231500 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（22）</title>
- </programme>
- <programme start="20261219231500 +0800" stop="20261219233300 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（23）</title>
- </programme>
- <programme start="20261219233300 +0800" stop="20261219235100 +0800" channel="上海东方卫视">
-  <title>电视连续剧：《罪案痕迹》（24）</title>
- </programme>
- <programme start="20261219235100 +0800" stop="20261220000000 +0800" channel="上海东方卫视">
+ <programme start="20261220000000 +0800" stop="20261220001200 +0800" channel="上海东方卫视">
   <title>电视连续剧：《罪案痕迹》（25）</title>
  </programme>
- <programme start="20261219000000 +0800" stop="20261219000700 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（14）</title>
+ <programme start="20261220001200 +0800" stop="20261220005600 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（20）</title>
  </programme>
- <programme start="20261219000700 +0800" stop="20261219004900 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（15）</title>
+ <programme start="20261220005600 +0800" stop="20261220014200 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（21）</title>
  </programme>
- <programme start="20261219004900 +0800" stop="20261219013100 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（16）</title>
+ <programme start="20261220014200 +0800" stop="20261220022600 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（22）</title>
  </programme>
- <programme start="20261219013100 +0800" stop="20261219021300 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（17）</title>
+ <programme start="20261220022600 +0800" stop="20261220031100 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（23）</title>
  </programme>
- <programme start="20261219021300 +0800" stop="20261219060100 +0800" channel="上海新闻综合">
-  <title>祝您晚安</title>
+ <programme start="20261220031100 +0800" stop="20261220035200 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（24）</title>
  </programme>
- <programme start="20261219060100 +0800" stop="20261219063000 +0800" channel="上海新闻综合">
-  <title>海外路路通（567）　留学双线申请——美国＋中国香港</title>
+ <programme start="20261220035200 +0800" stop="20261220042100 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（25）</title>
  </programme>
- <programme start="20261219063000 +0800" stop="20261219070000 +0800" channel="上海新闻综合">
-  <title>爱上海（99）：克里姆林宫瑰宝齐聚世博会博物馆年末大展</title>
+ <programme start="20261220042100 +0800" stop="20261220050100 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（26）</title>
  </programme>
- <programme start="20261219070000 +0800" stop="20261219090500 +0800" channel="上海新闻综合">
-  <title>上海早晨</title>
+ <programme start="20261220050100 +0800" stop="20261220054400 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（27）</title>
  </programme>
- <programme start="20261219090500 +0800" stop="20261219095000 +0800" channel="上海新闻综合">
-  <title>27集连续剧：老舅（17）</title>
+ <programme start="20261220054400 +0800" stop="20261220062800 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（28）</title>
  </programme>
- <programme start="20261219095000 +0800" stop="20261219103500 +0800" channel="上海新闻综合">
-  <title>27集连续剧：老舅（18）</title>
+ <programme start="20261220062800 +0800" stop="20261220064700 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《美人心计》（29）上</title>
  </programme>
- <programme start="20261219103500 +0800" stop="20261219110500 +0800" channel="上海新闻综合">
-  <title>1／7（1153）</title>
+ <programme start="20261220064700 +0800" stop="20261220065200 +0800" channel="上海东方卫视">
+  <title>探宝上博　因AI而生　第二季（13）八牛贮贝器</title>
  </programme>
- <programme start="20261219110500 +0800" stop="20261219120000 +0800" channel="上海新闻综合">
-  <title>这就是中国（362）　在殷墟谈中华文明</title>
+ <programme start="20261220065200 +0800" stop="20261220070000 +0800" channel="上海东方卫视">
+  <title>《国宝时刻》第二季（4）唐三彩载乐骆驼俑</title>
  </programme>
- <programme start="20261219120000 +0800" stop="20261219123000 +0800" channel="上海新闻综合">
-  <title>中国考古报道（137）</title>
+ <programme start="20261220070000 +0800" stop="20261220085900 +0800" channel="上海东方卫视">
+  <title>中华人民共和国国歌＋看东方</title>
  </programme>
- <programme start="20261219123000 +0800" stop="20261219130000 +0800" channel="上海新闻综合">
-  <title>中日新视界（605）　自选午餐就是香！</title>
+ <programme start="20261220085900 +0800" stop="20261220090300 +0800" channel="上海东方卫视">
+  <title>天气预报</title>
  </programme>
- <programme start="20261219130000 +0800" stop="20261219134800 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（18）</title>
+ <programme start="20261220090300 +0800" stop="20261220092500 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《悬崖》（28）下</title>
  </programme>
- <programme start="20261219134800 +0800" stop="20261219143500 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（19）</title>
+ <programme start="20261220092500 +0800" stop="20261220101100 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《悬崖》（29）</title>
  </programme>
- <programme start="20261219143500 +0800" stop="20261219152200 +0800" channel="上海新闻综合">
+ <programme start="20261220101100 +0800" stop="20261220105500 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《悬崖》（30）</title>
+ </programme>
+ <programme start="20261220105500 +0800" stop="20261220113800 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《悬崖》（31）</title>
+ </programme>
+ <programme start="20261220113800 +0800" stop="20261220120000 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《悬崖》（32）上</title>
+ </programme>
+ <programme start="20261220120000 +0800" stop="20261220124200 +0800" channel="上海东方卫视">
+  <title>环球交叉点</title>
+ </programme>
+ <programme start="20261220124200 +0800" stop="20261220132800 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《早春晴朗》（18）</title>
+ </programme>
+ <programme start="20261220132800 +0800" stop="20261220141700 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《早春晴朗》（19）</title>
+ </programme>
+ <programme start="20261220141700 +0800" stop="20261220150800 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《早春晴朗》（20）</title>
+ </programme>
+ <programme start="20261220150800 +0800" stop="20261220155900 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《早春晴朗》（21）</title>
+ </programme>
+ <programme start="20261220155900 +0800" stop="20261220164400 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《早春晴朗》（22）</title>
+ </programme>
+ <programme start="20261220164400 +0800" stop="20261220172500 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《早春晴朗》（23）</title>
+ </programme>
+ <programme start="20261220172500 +0800" stop="20261220175000 +0800" channel="上海东方卫视">
+  <title>《东方名医》（1）：崔淑敏</title>
+ </programme>
+ <programme start="20261220175000 +0800" stop="20261220180000 +0800" channel="上海东方卫视">
+  <title>《国宝时刻》第二季（5）《富春山居图》卷</title>
+ </programme>
+ <programme start="20261220180000 +0800" stop="20261220185700 +0800" channel="上海东方卫视">
+  <title>东方新闻</title>
+ </programme>
+ <programme start="20261220185700 +0800" stop="20261220190000 +0800" channel="上海东方卫视">
+  <title>天气预报</title>
+ </programme>
+ <programme start="20261220190000 +0800" stop="20261220193200 +0800" channel="上海东方卫视">
+  <title>转（中央台）新闻联播</title>
+ </programme>
+ <programme start="20261220193200 +0800" stop="20261220201600 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《兰香如故》（28）</title>
+ </programme>
+ <programme start="20261220201600 +0800" stop="20261220210400 +0800" channel="上海东方卫视">
+  <title>电视连续剧：《兰香如故》（29）</title>
+ </programme>
+ <programme start="20261220210400 +0800" stop="20261220223200 +0800" channel="上海东方卫视">
+  <title>听，谁在唱歌第二季（11）</title>
+ </programme>
+ <programme start="20261220223200 +0800" stop="20261220230500 +0800" channel="上海东方卫视">
+  <title>天真一代第二季（7）</title>
+ </programme>
+ <programme start="20261220230500 +0800" stop="20261221000000 +0800" channel="上海东方卫视">
+  <title>听，谁在唱歌第二季（11）</title>
+ </programme>
+ <programme start="20261220000000 +0800" stop="20261220003600 +0800" channel="上海新闻综合">
   <title>44集连续剧：霞光（20）</title>
  </programme>
- <programme start="20261219152200 +0800" stop="20261219163000 +0800" channel="上海新闻综合">
+ <programme start="20261220003600 +0800" stop="20261220011800 +0800" channel="上海新闻综合">
   <title>44集连续剧：霞光（21）</title>
  </programme>
- <programme start="20261219163000 +0800" stop="20261219165800 +0800" channel="上海新闻综合">
+ <programme start="20261220011800 +0800" stop="20261220060100 +0800" channel="上海新闻综合">
+  <title>祝您晚安</title>
+ </programme>
+ <programme start="20261220060100 +0800" stop="20261220063000 +0800" channel="上海新闻综合">
+  <title>锚点（95）：从超材料到超构材料学</title>
+ </programme>
+ <programme start="20261220063000 +0800" stop="20261220070000 +0800" channel="上海新闻综合">
   <title>海外路路通（567）　留学双线申请——美国＋中国香港</title>
  </programme>
- <programme start="20261219165800 +0800" stop="20261219172900 +0800" channel="上海新闻综合">
-  <title>摩登厨房（201）</title>
+ <programme start="20261220070000 +0800" stop="20261220090500 +0800" channel="上海新闻综合">
+  <title>上海早晨</title>
  </programme>
- <programme start="20261219172900 +0800" stop="20261219183000 +0800" channel="上海新闻综合">
-  <title>新闻坊</title>
+ <programme start="20261220090500 +0800" stop="20261220095000 +0800" channel="上海新闻综合">
+  <title>27集连续剧：老舅（19）</title>
  </programme>
- <programme start="20261219183000 +0800" stop="20261219191500 +0800" channel="上海新闻综合">
-  <title>新闻报道　新闻透视　观众中来　天气预报</title>
+ <programme start="20261220095000 +0800" stop="20261220103800 +0800" channel="上海新闻综合">
+  <title>27集连续剧：老舅（20）</title>
  </programme>
- <programme start="20261219191500 +0800" stop="20261219194800 +0800" channel="上海新闻综合">
+ <programme start="20261220103800 +0800" stop="20261220110500 +0800" channel="上海新闻综合">
   <title>下一站（252）梧桐树下</title>
  </programme>
- <programme start="20261219194800 +0800" stop="20261219203200 +0800" channel="上海新闻综合">
-  <title>40集连续剧：公诉（15）</title>
+ <programme start="20261220110500 +0800" stop="20261220120000 +0800" channel="上海新闻综合">
+  <title>中国考古报道（137）</title>
  </programme>
- <programme start="20261219203200 +0800" stop="20261219212600 +0800" channel="上海新闻综合">
-  <title>40集连续剧：公诉（16）</title>
- </programme>
- <programme start="20261219212600 +0800" stop="20261219213000 +0800" channel="上海新闻综合">
-  <title>《新闻夜线》天气预报</title>
- </programme>
- <programme start="20261219213000 +0800" stop="20261219220000 +0800" channel="上海新闻综合">
-  <title>新闻夜线</title>
- </programme>
- <programme start="20261219220000 +0800" stop="20261219223000 +0800" channel="上海新闻综合">
+ <programme start="20261220120000 +0800" stop="20261220123000 +0800" channel="上海新闻综合">
   <title>锚点（96）：在宇宙模型中研究电网的安全</title>
  </programme>
- <programme start="20261219223000 +0800" stop="20261219231200 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（18）</title>
+ <programme start="20261220123000 +0800" stop="20261220130000 +0800" channel="上海新闻综合">
+  <title>海外路路通（567）　留学双线申请——美国＋中国香港</title>
  </programme>
- <programme start="20261219231200 +0800" stop="20261219235400 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（19）</title>
+ <programme start="20261220130000 +0800" stop="20261220134800 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（22）</title>
  </programme>
- <programme start="20261219235400 +0800" stop="20261220000000 +0800" channel="上海新闻综合">
-  <title>44集连续剧：霞光（20）</title>
+ <programme start="20261220134800 +0800" stop="20261220143500 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（23）</title>
  </programme>
- <programme start="20261219000000 +0800" stop="20261219004000 +0800" channel="上海第一财经">
-  <title>财经夜行线</title>
+ <programme start="20261220143500 +0800" stop="20261220152200 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（24）</title>
  </programme>
- <programme start="20261219004000 +0800" stop="20261219012000 +0800" channel="上海第一财经">
-  <title>2026陆家嘴金融沙龙（第41期）：汇聚全球金融英才，共筑浦东人才高地——国际化金融人才引育的浦东实践</title>
+ <programme start="20261220152200 +0800" stop="20261220163000 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（25）</title>
  </programme>
- <programme start="20261219012000 +0800" stop="20261219014000 +0800" channel="上海第一财经">
-  <title>《总部面对面·在上海　创未来》系列第2集：擎动沪上　匠造未来</title>
+ <programme start="20261220163000 +0800" stop="20261220165800 +0800" channel="上海新闻综合">
+  <title>下一站（252）梧桐树下</title>
  </programme>
- <programme start="20261219014000 +0800" stop="20261219023500 +0800" channel="上海第一财经">
-  <title>《公司与行业》</title>
+ <programme start="20261220165800 +0800" stop="20261220172900 +0800" channel="上海新闻综合">
+  <title>摩登厨房（202）</title>
  </programme>
- <programme start="20261219023500 +0800" stop="20261219060500 +0800" channel="上海第一财经">
-  <title>祝您晚安</title>
+ <programme start="20261220172900 +0800" stop="20261220183000 +0800" channel="上海新闻综合">
+  <title>新闻坊</title>
  </programme>
- <programme start="20261219060500 +0800" stop="20261219064000 +0800" channel="上海第一财经">
-  <title>陆家嘴金融沙龙2026年第43期：人工智能重塑公募投研新生态——观察、机遇与挑战</title>
+ <programme start="20261220183000 +0800" stop="20261220191500 +0800" channel="上海新闻综合">
+  <title>新闻报道　新闻透视　观众中来　天气预报</title>
  </programme>
- <programme start="20261219064000 +0800" stop="20261219070000 +0800" channel="上海第一财经">
-  <title>《首席评论》专访阿代尔　特纳：气候变局下的全球能源转型之问</title>
+ <programme start="20261220191500 +0800" stop="20261220194000 +0800" channel="上海新闻综合">
+  <title>爱上海（100）：原版音乐剧《爱因斯坦：时间相对论》中国首演</title>
  </programme>
- <programme start="20261219070000 +0800" stop="20261219073000 +0800" channel="上海第一财经">
-  <title>《创时代－引领区观察》“砺器铸心　匠造山河”系列3　深水筑基：航运中心建设的疏浚力量</title>
+ <programme start="20261220194000 +0800" stop="20261220194800 +0800" channel="上海新闻综合">
+  <title>好物齐刷刷</title>
  </programme>
- <programme start="20261219073000 +0800" stop="20261219080000 +0800" channel="上海第一财经">
-  <title>2026全球数商大会OPC社区　第一集</title>
+ <programme start="20261220194800 +0800" stop="20261220203200 +0800" channel="上海新闻综合">
+  <title>40集连续剧：公诉（17）</title>
  </programme>
- <programme start="20261219080000 +0800" stop="20261219083000 +0800" channel="上海第一财经">
-  <title>出海：从虹桥出发｜生命奔赴蓝海！生物医药与医疗器械出海的法律与商业必修课</title>
+ <programme start="20261220203200 +0800" stop="20261220212600 +0800" channel="上海新闻综合">
+  <title>40集连续剧：公诉（18）</title>
  </programme>
- <programme start="20261219083000 +0800" stop="20261219092000 +0800" channel="上海第一财经">
+ <programme start="20261220212600 +0800" stop="20261220213000 +0800" channel="上海新闻综合">
+  <title>《新闻夜线》天气预报</title>
+ </programme>
+ <programme start="20261220213000 +0800" stop="20261220220000 +0800" channel="上海新闻综合">
+  <title>新闻夜线</title>
+ </programme>
+ <programme start="20261220220000 +0800" stop="20261220223000 +0800" channel="上海新闻综合">
+  <title>寻味（297）“沪上冬补图鉴”第二集：冬补有料</title>
+ </programme>
+ <programme start="20261220223000 +0800" stop="20261220231200 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（22）</title>
+ </programme>
+ <programme start="20261220231200 +0800" stop="20261220235400 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（23）</title>
+ </programme>
+ <programme start="20261220235400 +0800" stop="20261221000000 +0800" channel="上海新闻综合">
+  <title>44集连续剧：霞光（24）</title>
+ </programme>
+ <programme start="20261220000000 +0800" stop="20261220005000 +0800" channel="上海第一财经">
   <title>价值投研社－巴菲特留给我们什么宝贵遗产？</title>
  </programme>
- <programme start="20261219092000 +0800" stop="20261219100000 +0800" channel="上海第一财经">
-  <title>2026陆家嘴金融沙龙（第41期）：汇聚全球金融英才，共筑浦东人才高地——国际化金融人才引育的浦东实践</title>
- </programme>
- <programme start="20261219100000 +0800" stop="20261219103000 +0800" channel="上海第一财经">
-  <title>两说（84）：AI巨浪之下：繁荣还是崩塌？取决于人的选择</title>
- </programme>
- <programme start="20261219103000 +0800" stop="20261219105000 +0800" channel="上海第一财经">
-  <title>《总部面对面·在上海　创未来》系列第2集：擎动沪上　匠造未来</title>
- </programme>
- <programme start="20261219105000 +0800" stop="20261219112000 +0800" channel="上海第一财经">
-  <title>驭势2027：机构年度策略荟｜摩根资产管理（中国）资深环球市场策略师　蒋先威</title>
- </programme>
- <programme start="20261219112000 +0800" stop="20261219114000 +0800" channel="上海第一财经">
-  <title>《新定位　新征程　“十五五”规划下的券商使命》西南证券的“重庆辨识度”是怎么炼成的</title>
- </programme>
- <programme start="20261219114000 +0800" stop="20261219120000 +0800" channel="上海第一财经">
-  <title>《新定位　新征程　“十五五”规划下的券商使命》研究开道　投资落子：　华福证券的“十五五”新坐标</title>
- </programme>
- <programme start="20261219120000 +0800" stop="20261219123500 +0800" channel="上海第一财经">
-  <title>未来商业秀—今天的本土化　需要更新哪些技能点？</title>
- </programme>
- <programme start="20261219123500 +0800" stop="20261219125000 +0800" channel="上海第一财经">
-  <title>顶级投资人丨MSCI：全球机构重新审视中国资产　期待投资基础设施持续优化</title>
- </programme>
- <programme start="20261219125000 +0800" stop="20261219132000 +0800" channel="上海第一财经">
-  <title>对话引领区（53）＂张江论剑＂科创沙龙第二十三期</title>
- </programme>
- <programme start="20261219132000 +0800" stop="20261219140000 +0800" channel="上海第一财经">
-  <title>陆家嘴金融沙龙2026年第43期：人工智能重塑公募投研新生态——观察、机遇与挑战</title>
- </programme>
- <programme start="20261219140000 +0800" stop="20261219143000 +0800" channel="上海第一财经">
-  <title>《创时代－引领区观察》“砺器铸心　匠造山河”系列4　国轮国造：疏浚重器背后的攻坚之路</title>
- </programme>
- <programme start="20261219143000 +0800" stop="20261219144500 +0800" channel="上海第一财经">
-  <title>机构年度策略荟丨申万金倩婧：2027年全球资产配置遵循两条主线　A股市场以轮动为主</title>
- </programme>
- <programme start="20261219144500 +0800" stop="20261219153000 +0800" channel="上海第一财经">
-  <title>价值投研社－巴菲特留给我们什么宝贵遗产？</title>
- </programme>
- <programme start="20261219153000 +0800" stop="20261219160500 +0800" channel="上海第一财经">
+ <programme start="20261220005000 +0800" stop="20261220011500 +0800" channel="上海第一财经">
   <title>两说（86）：AI很伟大，但70％的成败不在AI</title>
  </programme>
- <programme start="20261219160500 +0800" stop="20261219165000 +0800" channel="上海第一财经">
-  <title>出海：从虹桥出发｜总部乘风出海！虹桥出海企业总部集聚区如何打通民企全球化新通道？</title>
+ <programme start="20261220011500 +0800" stop="20261220014000 +0800" channel="上海第一财经">
+  <title>《创时代－引领区观察》“砺器铸心　匠造山河”系列3　深水筑基：航运中心建设的疏浚力量</title>
  </programme>
- <programme start="20261219165000 +0800" stop="20261219172000 +0800" channel="上海第一财经">
-  <title>驭势2027：机构年度策略荟｜摩根士丹利王滢　2027年选股为王　国产替代为中长期主线</title>
- </programme>
- <programme start="20261219172000 +0800" stop="20261219174500 +0800" channel="上海第一财经">
-  <title>《首席评论》专访阿代尔　特纳：气候变局下的全球能源转型之问</title>
- </programme>
- <programme start="20261219174500 +0800" stop="20261219180000 +0800" channel="上海第一财经">
-  <title>第一声音（188）泰佩思琦</title>
- </programme>
- <programme start="20261219180000 +0800" stop="20261219185500 +0800" channel="上海第一财经">
+ <programme start="20261220014000 +0800" stop="20261220022800 +0800" channel="上海第一财经">
   <title>《第六交易日》</title>
  </programme>
- <programme start="20261219185500 +0800" stop="20261219192500 +0800" channel="上海第一财经">
-  <title>两说（84）：AI巨浪之下：繁荣还是崩塌？取决于人的选择</title>
- </programme>
- <programme start="20261219192500 +0800" stop="20261219200000 +0800" channel="上海第一财经">
-  <title>陆家嘴金融沙龙2026年第43期：人工智能重塑公募投研新生态——观察、机遇与挑战</title>
- </programme>
- <programme start="20261219200000 +0800" stop="20261219204000 +0800" channel="上海第一财经">
-  <title>出海：从虹桥出发｜聚力共赴蓝海！　虹桥如何激活全球专业服务网络价值？（键2，加走马灯）</title>
- </programme>
- <programme start="20261219204000 +0800" stop="20261219210000 +0800" channel="上海第一财经">
-  <title>《总部面对面·在上海　创未来》系列第2集：擎动沪上　匠造未来</title>
- </programme>
- <programme start="20261219210000 +0800" stop="20261219214000 +0800" channel="上海第一财经">
-  <title>陆家嘴金融沙龙2026年第四十期　：链接理财资管资源、深化同业协同、服务实体经济高质量发展</title>
- </programme>
- <programme start="20261219214000 +0800" stop="20261219220000 +0800" channel="上海第一财经">
-  <title>首席策略荟丨高盛首席中国经济学家　闪辉</title>
- </programme>
- <programme start="20261219220000 +0800" stop="20261219222900 +0800" channel="上海第一财经">
-  <title>两说（87）变局中的香港下一程</title>
- </programme>
- <programme start="20261219222900 +0800" stop="20261219230000 +0800" channel="上海第一财经">
-  <title>未来商业秀—今天的本土化　需要更新哪些技能点？</title>
- </programme>
- <programme start="20261219230000 +0800" stop="20261219233000 +0800" channel="上海第一财经">
-  <title>中国经济论坛（4）：金融协同　激活科创发展动能</title>
- </programme>
- <programme start="20261219233000 +0800" stop="20261220000000 +0800" channel="上海第一财经">
-  <title>对话引领区（53）＂张江论剑＂科创沙龙第二十三期</title>
- </programme>
- <programme start="20261219000000 +0800" stop="20261219003500 +0800" channel="上海五星体育">
-  <title>第十五届全国运动会游泳决赛</title>
- </programme>
- <programme start="20261219003500 +0800" stop="20261219013000 +0800" channel="上海五星体育">
-  <title>2026环崇明岛女子公路自行车世界巡回赛　第二天</title>
- </programme>
- <programme start="20261219013000 +0800" stop="20261219022500 +0800" channel="上海五星体育">
-  <title>2026美加墨世界杯K组小组赛第二轮：葡萄牙－乌兹别克斯坦</title>
- </programme>
- <programme start="20261219022500 +0800" stop="20261219032000 +0800" channel="上海五星体育">
-  <title>2026美加墨世界杯K组小组赛第二轮：英格兰－加纳</title>
- </programme>
- <programme start="20261219032000 +0800" stop="20261219041500 +0800" channel="上海五星体育">
-  <title>2027　澳大利亚网球公开赛外卡赛男子决赛：岛袋将－苏丹诺夫</title>
- </programme>
- <programme start="20261219041500 +0800" stop="20261219051500 +0800" channel="上海五星体育">
-  <title>2026中国台球俱乐部职业联赛混合团体表演赛</title>
- </programme>
- <programme start="20261219051500 +0800" stop="20261219052000 +0800" channel="上海五星体育">
-  <title>五星精彩《叁拾年30星》14</title>
- </programme>
- <programme start="20261219052000 +0800" stop="20261219054000 +0800" channel="上海五星体育">
-  <title>《五星足球：武磊国家队百场里程碑专访》</title>
- </programme>
- <programme start="20261219054000 +0800" stop="20261219063000 +0800" channel="上海五星体育">
-  <title>2026柏林马拉松</title>
- </programme>
- <programme start="20261219063000 +0800" stop="20261219072700 +0800" channel="上海五星体育">
-  <title>2026－2027赛季NBA常规赛：马刺－开拓者</title>
- </programme>
- <programme start="20261219072700 +0800" stop="20261219075700 +0800" channel="上海五星体育">
-  <title>2026MXGP世界摩托车越野锦标赛　上海站</title>
- </programme>
- <programme start="20261219075700 +0800" stop="20261219081700 +0800" channel="上海五星体育">
-  <title>健身时代（2026－50）</title>
- </programme>
- <programme start="20261219081700 +0800" stop="20261219090000 +0800" channel="上海五星体育">
-  <title>2025第十五届全国运动会乒乓球男单半决赛：王楚钦－樊振东</title>
- </programme>
- <programme start="20261219090000 +0800" stop="20261219113000 +0800" channel="上海五星体育">
-  <title>卫星直播：2026－27赛季NBA常规赛：湖人－森林狼</title>
- </programme>
- <programme start="20261219113000 +0800" stop="20261219113500 +0800" channel="上海五星体育">
-  <title>五星精彩《叁拾年30星》1</title>
- </programme>
- <programme start="20261219113500 +0800" stop="20261219114000 +0800" channel="上海五星体育">
-  <title>五星精彩《叁拾年30星》2</title>
- </programme>
- <programme start="20261219114000 +0800" stop="20261219115000 +0800" channel="上海五星体育">
-  <title>【五星精彩】2026美加墨世界杯小组赛第二轮　H组　西班牙　vs　沙特阿拉伯　赛事集锦</title>
- </programme>
- <programme start="20261219115000 +0800" stop="20261219120000 +0800" channel="上海五星体育">
-  <title>【五星精彩】2026美加墨世界杯小组赛第二轮　G组　比利时－－伊朗　赛事集锦</title>
- </programme>
- <programme start="20261219120000 +0800" stop="20261219124000 +0800" channel="上海五星体育">
-  <title>健身时代精选</title>
- </programme>
- <programme start="20261219124000 +0800" stop="20261219133200 +0800" channel="上海五星体育">
-  <title>2026国际帆船大奖赛迪拜站集锦</title>
- </programme>
- <programme start="20261219133200 +0800" stop="20261219140000 +0800" channel="上海五星体育">
-  <title>2026极速终点线3</title>
- </programme>
- <programme start="20261219140000 +0800" stop="20261219143000 +0800" channel="上海五星体育">
-  <title>棋牌新教室（2026－101）</title>
- </programme>
- <programme start="20261219143000 +0800" stop="20261219144500 +0800" channel="上海五星体育">
-  <title>《五星足球－汪海健2026中超赛季后专访》</title>
- </programme>
- <programme start="20261219144500 +0800" stop="20261219145000 +0800" channel="上海五星体育">
-  <title>五星精彩《叁拾年30星》13</title>
- </programme>
- <programme start="20261219145000 +0800" stop="20261219153000 +0800" channel="上海五星体育">
-  <title>健身时代精选</title>
- </programme>
- <programme start="20261219153000 +0800" stop="20261219170000 +0800" channel="上海五星体育">
-  <title>2026年“永业杯”WDSF世界体育舞蹈大奖赛总决赛暨中国体育舞蹈精英赛</title>
- </programme>
- <programme start="20261219170000 +0800" stop="20261219173000 +0800" channel="上海五星体育">
-  <title>五星精彩－弈棋耍大牌精彩牌局（230）</title>
- </programme>
- <programme start="20261219173000 +0800" stop="20261219175000 +0800" channel="上海五星体育">
-  <title>超G竞彩（2026－104）</title>
- </programme>
- <programme start="20261219175000 +0800" stop="20261219180000 +0800" channel="上海五星体育">
-  <title>【五星精彩】2026美加墨世界杯1／16决赛　南非VS加拿大</title>
- </programme>
- <programme start="20261219180000 +0800" stop="20261219190000 +0800" channel="上海五星体育">
-  <title>弈棋耍大牌5077</title>
- </programme>
- <programme start="20261219190000 +0800" stop="20261219193000 +0800" channel="上海五星体育">
-  <title>体育新闻</title>
- </programme>
- <programme start="20261219193000 +0800" stop="20261219202100 +0800" channel="上海五星体育">
-  <title>健身时代－正气操</title>
- </programme>
- <programme start="20261219202100 +0800" stop="20261219205800 +0800" channel="上海五星体育">
-  <title>2026中超第26轮：重庆铜梁龙－上海申花</title>
- </programme>
- <programme start="20261219205800 +0800" stop="20261219220000 +0800" channel="上海五星体育">
-  <title>2026－27赛季CBA联赛常规赛：南京同曦宙光－上海久事</title>
- </programme>
- <programme start="20261219220000 +0800" stop="20261219230000 +0800" channel="上海五星体育">
-  <title>弈棋耍大牌－上海三打一（3115）</title>
- </programme>
- <programme start="20261219230000 +0800" stop="20261219235500 +0800" channel="上海五星体育">
-  <title>2026－27赛季NBA常规赛：湖人－森林狼</title>
- </programme>
- <programme start="20261219235500 +0800" stop="20261220000000 +0800" channel="上海五星体育">
-  <title>2026世界一级方程式锦标赛摩纳哥站大奖赛</title>
- </programme>
- <programme start="20261219000000 +0800" stop="20261219001800 +0800" channel="上海都市频道">
-  <title>乐活上海（494）</title>
- </programme>
- <programme start="20261219001800 +0800" stop="20261219005900 +0800" channel="上海都市频道">
-  <title>X诊所（2518）季节变化对心情的影响</title>
- </programme>
- <programme start="20261219005900 +0800" stop="20261219015000 +0800" channel="上海都市频道">
-  <title>新老娘舅（5430）</title>
- </programme>
- <programme start="20261219015000 +0800" stop="20261219021500 +0800" channel="上海都市频道">
-  <title>纪录片真实影院（596）　他乡与故乡</title>
- </programme>
- <programme start="20261219021500 +0800" stop="20261219025600 +0800" channel="上海都市频道">
-  <title>X诊所（2464）老年胆结石的防与治</title>
- </programme>
- <programme start="20261219025600 +0800" stop="20261219032100 +0800" channel="上海都市频道">
-  <title>乐活上海（493）</title>
- </programme>
- <programme start="20261219032100 +0800" stop="20261219041200 +0800" channel="上海都市频道">
-  <title>新老娘舅（5429）</title>
- </programme>
- <programme start="20261219041200 +0800" stop="20261219043800 +0800" channel="上海都市频道">
-  <title>人气美食（5177）</title>
- </programme>
- <programme start="20261219043800 +0800" stop="20261219051800 +0800" channel="上海都市频道">
-  <title>X诊所（2520）认清中风预警</title>
- </programme>
- <programme start="20261219051800 +0800" stop="20261219060000 +0800" channel="上海都市频道">
-  <title>纪录片真实影院（595）　埃德加·斯诺：跨越世界的署名3</title>
- </programme>
- <programme start="20261219060000 +0800" stop="20261219065900 +0800" channel="上海都市频道">
-  <title>新老娘舅（5430）</title>
- </programme>
- <programme start="20261219065900 +0800" stop="20261219072500 +0800" channel="上海都市频道">
-  <title>人气美食（5174）</title>
- </programme>
- <programme start="20261219072500 +0800" stop="20261219075000 +0800" channel="上海都市频道">
-  <title>36．7℃周末版（46）守护呼吸屏障</title>
- </programme>
- <programme start="20261219075000 +0800" stop="20261219075500 +0800" channel="上海都市频道">
-  <title>AI科普荟－好物志（33）</title>
- </programme>
- <programme start="20261219075500 +0800" stop="20261219081300 +0800" channel="上海都市频道">
-  <title>36．7℃·妙手仁心（98）</title>
- </programme>
- <programme start="20261219081300 +0800" stop="20261219090600 +0800" channel="上海都市频道">
-  <title>艺品百味（414）</title>
- </programme>
- <programme start="20261219090600 +0800" stop="20261219093100 +0800" channel="上海都市频道">
-  <title>乐活上海（493）</title>
- </programme>
- <programme start="20261219093100 +0800" stop="20261219100100 +0800" channel="上海都市频道">
-  <title>老好的生活—银龄生活（108）</title>
- </programme>
- <programme start="20261219100100 +0800" stop="20261219102200 +0800" channel="上海都市频道">
-  <title>开心全接触－极智装（1643）</title>
- </programme>
- <programme start="20261219102200 +0800" stop="20261219111700 +0800" channel="上海都市频道">
-  <title>新老娘舅（5430）</title>
- </programme>
- <programme start="20261219111700 +0800" stop="20261219113300 +0800" channel="上海都市频道">
-  <title>都市焕新家（397）</title>
- </programme>
- <programme start="20261219113300 +0800" stop="20261219114500 +0800" channel="上海都市频道">
-  <title>老好的生活　老宅变新居（16）</title>
- </programme>
- <programme start="20261219114500 +0800" stop="20261219115100 +0800" channel="上海都市频道">
-  <title>人气美食（4894）</title>
- </programme>
- <programme start="20261219115100 +0800" stop="20261219115800 +0800" channel="上海都市频道">
-  <title>人气美食（5145）</title>
- </programme>
- <programme start="20261219115800 +0800" stop="20261219125200 +0800" channel="上海都市频道">
-  <title>好吃记得夸我（264）</title>
- </programme>
- <programme start="20261219125200 +0800" stop="20261219132400 +0800" channel="上海都市频道">
-  <title>X诊所·愈见（14）</title>
- </programme>
- <programme start="20261219132400 +0800" stop="20261219135500 +0800" channel="上海都市频道">
-  <title>老好的生活（340）</title>
- </programme>
- <programme start="20261219135500 +0800" stop="20261219143800 +0800" channel="上海都市频道">
-  <title>40集连续剧：无所畏惧（25）</title>
- </programme>
- <programme start="20261219143800 +0800" stop="20261219152300 +0800" channel="上海都市频道">
-  <title>40集连续剧：无所畏惧（26）</title>
- </programme>
- <programme start="20261219152300 +0800" stop="20261219161800 +0800" channel="上海都市频道">
-  <title>新老娘舅（5430）</title>
- </programme>
- <programme start="20261219161800 +0800" stop="20261219164500 +0800" channel="上海都市频道">
-  <title>人气美食（5175）</title>
- </programme>
- <programme start="20261219164500 +0800" stop="20261219171400 +0800" channel="上海都市频道">
-  <title>乐活上海（494）</title>
- </programme>
- <programme start="20261219171400 +0800" stop="20261219173600 +0800" channel="上海都市频道">
-  <title>开心全接触－极智装（1648）</title>
- </programme>
- <programme start="20261219173600 +0800" stop="20261219175900 +0800" channel="上海都市频道">
-  <title>星旅途（178）</title>
- </programme>
- <programme start="20261219175900 +0800" stop="20261219190000 +0800" channel="上海都市频道">
-  <title>新老娘舅（5431）　当初义无反顾在一起　为何如今冲突不断难沟通？</title>
- </programme>
- <programme start="20261219190000 +0800" stop="20261219192900 +0800" channel="上海都市频道">
-  <title>老好的生活—银龄生活（109）</title>
- </programme>
- <programme start="20261219192900 +0800" stop="20261219201800 +0800" channel="上海都市频道">
-  <title>艺品百味（415）　唱享人生沈小岑</title>
- </programme>
- <programme start="20261219201800 +0800" stop="20261219203600 +0800" channel="上海都市频道">
-  <title>指法明理（12）</title>
- </programme>
- <programme start="20261219203600 +0800" stop="20261219211000 +0800" channel="上海都市频道">
-  <title>X诊所·愈见（15）</title>
- </programme>
- <programme start="20261219211000 +0800" stop="20261219220600 +0800" channel="上海都市频道">
-  <title>好吃记得夸我（264）</title>
- </programme>
- <programme start="20261219220600 +0800" stop="20261219222700 +0800" channel="上海都市频道">
-  <title>开心全接触－极智装（1648）</title>
- </programme>
- <programme start="20261219222700 +0800" stop="20261219223800 +0800" channel="上海都市频道">
-  <title>开心全接触－宠享生活（9）</title>
- </programme>
- <programme start="20261219223800 +0800" stop="20261219232300 +0800" channel="上海都市频道">
-  <title>艺品百味（415）</title>
- </programme>
- <programme start="20261219232300 +0800" stop="20261219235300 +0800" channel="上海都市频道">
-  <title>开心全接触－我们退休啦（2861）</title>
- </programme>
- <programme start="20261219235300 +0800" stop="20261220000000 +0800" channel="上海都市频道">
-  <title>老好的生活—银龄生活（109）</title>
- </programme>
- <programme start="20261219000000 +0800" stop="20261219060000 +0800" channel="上海哈哈炫动">
+ <programme start="20261220022800 +0800" stop="20261220060500 +0800" channel="上海第一财经">
   <title>祝您晚安</title>
  </programme>
- <programme start="20261219060000 +0800" stop="20261219060600 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（1）</title>
+ <programme start="20261220060500 +0800" stop="20261220064500 +0800" channel="上海第一财经">
+  <title>陆家嘴金融沙龙2026年第四十期　：链接理财资管资源、深化同业协同、服务实体经济高质量发展</title>
  </programme>
- <programme start="20261219060600 +0800" stop="20261219061400 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（2）</title>
+ <programme start="20261220064500 +0800" stop="20261220070000 +0800" channel="上海第一财经">
+  <title>《新定位　新征程　“十五五”规划下的券商使命》研究开道　投资落子：　华福证券的“十五五”新坐标</title>
  </programme>
- <programme start="20261219061400 +0800" stop="20261219062000 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（3）</title>
+ <programme start="20261220070000 +0800" stop="20261220073000 +0800" channel="上海第一财经">
+  <title>《创时代－引领区观察》“砺器铸心　匠造山河”系列4　国轮国造：疏浚重器背后的攻坚之路</title>
  </programme>
- <programme start="20261219062000 +0800" stop="20261219062700 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（4）</title>
+ <programme start="20261220073000 +0800" stop="20261220081500 +0800" channel="上海第一财经">
+  <title>2026全球数商大会OPC社区　第二集</title>
  </programme>
- <programme start="20261219062700 +0800" stop="20261219063300 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（5）</title>
+ <programme start="20261220081500 +0800" stop="20261220083000 +0800" channel="上海第一财经">
+  <title>顶级投资人丨MSCI：全球机构重新审视中国资产　期待投资基础设施持续优化</title>
  </programme>
- <programme start="20261219063300 +0800" stop="20261219064000 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（6）</title>
+ <programme start="20261220083000 +0800" stop="20261220090000 +0800" channel="上海第一财经">
+  <title>中国经济论坛（4）：金融协同　激活科创发展动能</title>
  </programme>
- <programme start="20261219064000 +0800" stop="20261219064600 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（7）</title>
+ <programme start="20261220090000 +0800" stop="20261220100000 +0800" channel="上海第一财经">
+  <title>《第六交易日》</title>
  </programme>
- <programme start="20261219064600 +0800" stop="20261219065200 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（8）</title>
+ <programme start="20261220100000 +0800" stop="20261220103000 +0800" channel="上海第一财经">
+  <title>两说（86）：AI很伟大，但70％的成败不在AI</title>
  </programme>
- <programme start="20261219065200 +0800" stop="20261219070000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（13）</title>
+ <programme start="20261220103000 +0800" stop="20261220110000 +0800" channel="上海第一财经">
+  <title>出海：从虹桥出发丨烟火闯世界！中式餐饮出海　供应链如何发挥“主战场”效应？</title>
  </programme>
- <programme start="20261219070000 +0800" stop="20261219072000 +0800" channel="上海哈哈炫动">
-  <title>动画片《愚公移山》（7、8）</title>
+ <programme start="20261220110000 +0800" stop="20261220112500 +0800" channel="上海第一财经">
+  <title>驭势2027：机构年度策略荟｜光大证券王开　资产配置展望　AI和气候重塑投资曲线？</title>
  </programme>
- <programme start="20261219072000 +0800" stop="20261219072800 +0800" channel="上海哈哈炫动">
+ <programme start="20261220112500 +0800" stop="20261220115000 +0800" channel="上海第一财经">
+  <title>《首席评论》专访阿代尔　特纳：气候变局下的全球能源转型之问</title>
+ </programme>
+ <programme start="20261220115000 +0800" stop="20261220120500 +0800" channel="上海第一财经">
+  <title>第一声音（188）泰佩思琦</title>
+ </programme>
+ <programme start="20261220120500 +0800" stop="20261220125000 +0800" channel="上海第一财经">
+  <title>2026全球数商大会OPC社区　第三集</title>
+ </programme>
+ <programme start="20261220125000 +0800" stop="20261220132000 +0800" channel="上海第一财经">
+  <title>两说（87）变局中的香港下一程</title>
+ </programme>
+ <programme start="20261220132000 +0800" stop="20261220140000 +0800" channel="上海第一财经">
+  <title>陆家嘴金融沙龙2026年第四十期　：链接理财资管资源、深化同业协同、服务实体经济高质量发展</title>
+ </programme>
+ <programme start="20261220140000 +0800" stop="20261220143000 +0800" channel="上海第一财经">
+  <title>《创时代－引领区观察》“砺器铸心　匠造山河”系列3　深水筑基：航运中心建设的疏浚力量</title>
+ </programme>
+ <programme start="20261220143000 +0800" stop="20261220150000 +0800" channel="上海第一财经">
+  <title>出海：从虹桥出发｜聚力共赴蓝海！　虹桥如何激活全球专业服务网络价值？（键2，加走马灯）</title>
+ </programme>
+ <programme start="20261220150000 +0800" stop="20261220152000 +0800" channel="上海第一财经">
+  <title>《总部面对面·在上海　创未来》系列第2集：擎动沪上　匠造未来</title>
+ </programme>
+ <programme start="20261220152000 +0800" stop="20261220155000 +0800" channel="上海第一财经">
+  <title>两说（84）：AI巨浪之下：繁荣还是崩塌？取决于人的选择</title>
+ </programme>
+ <programme start="20261220155000 +0800" stop="20261220162500 +0800" channel="上海第一财经">
+  <title>2026陆家嘴金融沙龙（第41期）：汇聚全球金融英才，共筑浦东人才高地——国际化金融人才引育的浦东实践</title>
+ </programme>
+ <programme start="20261220162500 +0800" stop="20261220170000 +0800" channel="上海第一财经">
+  <title>未来商业秀—今天的本土化　需要更新哪些技能点？</title>
+ </programme>
+ <programme start="20261220170000 +0800" stop="20261220171500 +0800" channel="上海第一财经">
+  <title>《新定位　新征程　“十五五”规划下的券商使命》西南证券的“重庆辨识度”是怎么炼成的</title>
+ </programme>
+ <programme start="20261220171500 +0800" stop="20261220173000 +0800" channel="上海第一财经">
+  <title>《新定位　新征程　“十五五”规划下的券商使命》研究开道　投资落子：　华福证券的“十五五”新坐标</title>
+ </programme>
+ <programme start="20261220173000 +0800" stop="20261220180000 +0800" channel="上海第一财经">
+  <title>对话引领区（53）＂张江论剑＂科创沙龙第二十三期</title>
+ </programme>
+ <programme start="20261220180000 +0800" stop="20261220190000 +0800" channel="上海第一财经">
+  <title>《第六交易日》</title>
+ </programme>
+ <programme start="20261220190000 +0800" stop="20261220193000 +0800" channel="上海第一财经">
+  <title>两说（86）：AI很伟大，但70％的成败不在AI</title>
+ </programme>
+ <programme start="20261220193000 +0800" stop="20261220201000 +0800" channel="上海第一财经">
+  <title>陆家嘴金融沙龙2026年第四十期　：链接理财资管资源、深化同业协同、服务实体经济高质量发展</title>
+ </programme>
+ <programme start="20261220201000 +0800" stop="20261220203000 +0800" channel="上海第一财经">
+  <title>顶级投资人丨东方汇理资管：进入“低信任世界”　投资人需要全新的投资手册</title>
+ </programme>
+ <programme start="20261220203000 +0800" stop="20261220210000 +0800" channel="上海第一财经">
+  <title>《创时代－引领区观察》“砺器铸心　匠造山河”系列5核“芯”守护：以自主研发筑牢安全底线</title>
+ </programme>
+ <programme start="20261220210000 +0800" stop="20261220212500 +0800" channel="上海第一财经">
+  <title>对话引领区（54）：＂张江论剑＂科创沙龙第二十四期</title>
+ </programme>
+ <programme start="20261220212500 +0800" stop="20261220221500 +0800" channel="上海第一财经">
+  <title>价值投研社－巴菲特留给我们什么宝贵遗产？</title>
+ </programme>
+ <programme start="20261220221500 +0800" stop="20261220224000 +0800" channel="上海第一财经">
+  <title>《科创Z世代》谁来定义下一个时代？</title>
+ </programme>
+ <programme start="20261220224000 +0800" stop="20261220232000 +0800" channel="上海第一财经">
+  <title>出海：从虹桥出发｜货通全球新赛道！虹桥如何破解长三角制造企业出海难题？</title>
+ </programme>
+ <programme start="20261220232000 +0800" stop="20261221000000 +0800" channel="上海第一财经">
+  <title>《第六交易日》</title>
+ </programme>
+ <programme start="20261220000000 +0800" stop="20261220003500 +0800" channel="上海五星体育">
+  <title>2026世界一级方程式锦标赛摩纳哥站大奖赛</title>
+ </programme>
+ <programme start="20261220003500 +0800" stop="20261220013000 +0800" channel="上海五星体育">
+  <title>2026环崇明岛女子公路自行车世界巡回赛　第三天</title>
+ </programme>
+ <programme start="20261220013000 +0800" stop="20261220022500 +0800" channel="上海五星体育">
+  <title>2026美加墨世界杯L组小组赛第二轮：　巴拿马－克罗地亚</title>
+ </programme>
+ <programme start="20261220022500 +0800" stop="20261220032000 +0800" channel="上海五星体育">
+  <title>2026美加墨世界杯K组小组赛第二轮：哥伦比亚－刚果</title>
+ </programme>
+ <programme start="20261220032000 +0800" stop="20261220041500 +0800" channel="上海五星体育">
+  <title>2027　澳大利亚网球公开赛外卡赛男子双打决赛：班蒂亚／卡德－上杉海斗／柚木武</title>
+ </programme>
+ <programme start="20261220041500 +0800" stop="20261220051500 +0800" channel="上海五星体育">
+  <title>2026中国台球俱乐部职业联赛混合团体</title>
+ </programme>
+ <programme start="20261220051500 +0800" stop="20261220052500 +0800" channel="上海五星体育">
+  <title>【五星精彩】2026美加墨世界杯1／16决赛：德国－巴拉圭　赛事集锦</title>
+ </programme>
+ <programme start="20261220052500 +0800" stop="20261220054000 +0800" channel="上海五星体育">
+  <title>【五星精彩】NBA绝杀名场面集锦（2）</title>
+ </programme>
+ <programme start="20261220054000 +0800" stop="20261220063000 +0800" channel="上海五星体育">
+  <title>2026芝加哥马拉松</title>
+ </programme>
+ <programme start="20261220063000 +0800" stop="20261220072700 +0800" channel="上海五星体育">
+  <title>2026－27赛季NBA常规赛：勇士－马刺</title>
+ </programme>
+ <programme start="20261220072700 +0800" stop="20261220082400 +0800" channel="上海五星体育">
+  <title>2026ATP1000迈阿密大师赛决赛：辛纳－莱赫卡</title>
+ </programme>
+ <programme start="20261220082400 +0800" stop="20261220092100 +0800" channel="上海五星体育">
+  <title>2026ATP蒙特卡洛大师赛半决赛：兹维列夫－辛纳</title>
+ </programme>
+ <programme start="20261220092100 +0800" stop="20261220100000 +0800" channel="上海五星体育">
+  <title>2025第十五届全国运动会乒乓球男单决赛：林诗栋－樊振东</title>
+ </programme>
+ <programme start="20261220100000 +0800" stop="20261220123000 +0800" channel="上海五星体育">
+  <title>卫星直播：2026－27赛季NBA常规赛：湖人－掘金</title>
+ </programme>
+ <programme start="20261220123000 +0800" stop="20261220131000 +0800" channel="上海五星体育">
+  <title>健身时代精选</title>
+ </programme>
+ <programme start="20261220131000 +0800" stop="20261220134000 +0800" channel="上海五星体育">
+  <title>2026环上海·新城自行车赛奉贤－南汇赛段</title>
+ </programme>
+ <programme start="20261220134000 +0800" stop="20261220135000 +0800" channel="上海五星体育">
+  <title>【五星精彩】2026美加墨世界杯1／16决赛：墨西哥－厄瓜多尔　赛事集锦</title>
+ </programme>
+ <programme start="20261220135000 +0800" stop="20261220140000 +0800" channel="上海五星体育">
+  <title>【五星精彩】2026美加墨世界杯1／16决赛：比利时　vs　塞内加尔　比赛集锦</title>
+ </programme>
+ <programme start="20261220140000 +0800" stop="20261220143000 +0800" channel="上海五星体育">
+  <title>棋牌新教室（2026－102）</title>
+ </programme>
+ <programme start="20261220143000 +0800" stop="20261220145000 +0800" channel="上海五星体育">
+  <title>健身时代（2026－51）</title>
+ </programme>
+ <programme start="20261220145000 +0800" stop="20261220153000 +0800" channel="上海五星体育">
+  <title>健身时代精选</title>
+ </programme>
+ <programme start="20261220153000 +0800" stop="20261220170000 +0800" channel="上海五星体育">
+  <title>2026年“永业杯”WDSF世界体育舞蹈大奖赛总决赛暨中国体育舞蹈精英赛</title>
+ </programme>
+ <programme start="20261220170000 +0800" stop="20261220173000 +0800" channel="上海五星体育">
+  <title>五星精彩－弈棋耍大牌精彩牌局（231）</title>
+ </programme>
+ <programme start="20261220173000 +0800" stop="20261220175000 +0800" channel="上海五星体育">
+  <title>超G竞彩（2026－105）</title>
+ </programme>
+ <programme start="20261220175000 +0800" stop="20261220180000 +0800" channel="上海五星体育">
+  <title>《超级装》</title>
+ </programme>
+ <programme start="20261220180000 +0800" stop="20261220190000 +0800" channel="上海五星体育">
+  <title>弈棋耍大牌5078</title>
+ </programme>
+ <programme start="20261220190000 +0800" stop="20261220192500 +0800" channel="上海五星体育">
+  <title>体育新闻</title>
+ </programme>
+ <programme start="20261220192500 +0800" stop="20261220213500 +0800" channel="上海五星体育">
+  <title>现场直播：2026－27赛季CBA联赛常规赛：上海久事－江苏肯帝亚</title>
+ </programme>
+ <programme start="20261220213500 +0800" stop="20261220215000 +0800" channel="上海五星体育">
+  <title>【五星精彩】NBA绝杀名场面集锦（1）</title>
+ </programme>
+ <programme start="20261220215000 +0800" stop="20261220220000 +0800" channel="上海五星体育">
+  <title>【五星精彩】2026美加墨世界杯小组赛第三轮　C组　摩洛哥　vs　海地　赛事集锦</title>
+ </programme>
+ <programme start="20261220220000 +0800" stop="20261220230000 +0800" channel="上海五星体育">
+  <title>弈棋耍大牌－上海三打一（3117）</title>
+ </programme>
+ <programme start="20261220230000 +0800" stop="20261220235700 +0800" channel="上海五星体育">
+  <title>2026－27赛季NBA常规赛：湖人－掘金</title>
+ </programme>
+ <programme start="20261220235700 +0800" stop="20261221000000 +0800" channel="上海五星体育">
+  <title>第十五届全国运动会赛艇决赛</title>
+ </programme>
+ <programme start="20261220000000 +0800" stop="20261220002100 +0800" channel="上海都市频道">
+  <title>老好的生活—银龄生活（109）</title>
+ </programme>
+ <programme start="20261220002100 +0800" stop="20261220011400 +0800" channel="上海都市频道">
+  <title>新老娘舅（5431）</title>
+ </programme>
+ <programme start="20261220011400 +0800" stop="20261220014200 +0800" channel="上海都市频道">
+  <title>人气美食（5174）</title>
+ </programme>
+ <programme start="20261220014200 +0800" stop="20261220023200 +0800" channel="上海都市频道">
+  <title>是女儿是妈妈第二季9（上）</title>
+ </programme>
+ <programme start="20261220023200 +0800" stop="20261220032200 +0800" channel="上海都市频道">
+  <title>是女儿是妈妈第二季9（下）</title>
+ </programme>
+ <programme start="20261220032200 +0800" stop="20261220040200 +0800" channel="上海都市频道">
+  <title>X诊所（2518）季节变化对心情的影响</title>
+ </programme>
+ <programme start="20261220040200 +0800" stop="20261220042700 +0800" channel="上海都市频道">
+  <title>乐活上海（494）</title>
+ </programme>
+ <programme start="20261220042700 +0800" stop="20261220051800 +0800" channel="上海都市频道">
+  <title>新老娘舅（5430）</title>
+ </programme>
+ <programme start="20261220051800 +0800" stop="20261220060000 +0800" channel="上海都市频道">
+  <title>X诊所（2519）超低位直肠癌也能保肛</title>
+ </programme>
+ <programme start="20261220060000 +0800" stop="20261220065700 +0800" channel="上海都市频道">
+  <title>新老娘舅（5431）</title>
+ </programme>
+ <programme start="20261220065700 +0800" stop="20261220072200 +0800" channel="上海都市频道">
+  <title>人气美食（5176）</title>
+ </programme>
+ <programme start="20261220072200 +0800" stop="20261220081900 +0800" channel="上海都市频道">
+  <title>美食纪录片：风味人间第五季（5）</title>
+ </programme>
+ <programme start="20261220081900 +0800" stop="20261220090400 +0800" channel="上海都市频道">
+  <title>艺品百味（415）</title>
+ </programme>
+ <programme start="20261220090400 +0800" stop="20261220092900 +0800" channel="上海都市频道">
+  <title>乐活上海（494）</title>
+ </programme>
+ <programme start="20261220092900 +0800" stop="20261220095600 +0800" channel="上海都市频道">
+  <title>老好的生活（340）</title>
+ </programme>
+ <programme start="20261220095600 +0800" stop="20261220101700 +0800" channel="上海都市频道">
+  <title>开心全接触－极智装（1643）</title>
+ </programme>
+ <programme start="20261220101700 +0800" stop="20261220110900 +0800" channel="上海都市频道">
+  <title>新老娘舅（5431）</title>
+ </programme>
+ <programme start="20261220110900 +0800" stop="20261220112500 +0800" channel="上海都市频道">
+  <title>都市焕新家（398）</title>
+ </programme>
+ <programme start="20261220112500 +0800" stop="20261220114400 +0800" channel="上海都市频道">
+  <title>指法明理（5）</title>
+ </programme>
+ <programme start="20261220114400 +0800" stop="20261220124100 +0800" channel="上海都市频道">
+  <title>美食纪录片：风味人间第五季（5）</title>
+ </programme>
+ <programme start="20261220124100 +0800" stop="20261220132300 +0800" channel="上海都市频道">
+  <title>X诊所（2519）超低位直肠癌也能保肛</title>
+ </programme>
+ <programme start="20261220132300 +0800" stop="20261220135200 +0800" channel="上海都市频道">
+  <title>乐活上海（493）</title>
+ </programme>
+ <programme start="20261220135200 +0800" stop="20261220143500 +0800" channel="上海都市频道">
+  <title>40集连续剧：无所畏惧（27）</title>
+ </programme>
+ <programme start="20261220143500 +0800" stop="20261220151900 +0800" channel="上海都市频道">
+  <title>40集连续剧：无所畏惧（28）</title>
+ </programme>
+ <programme start="20261220151900 +0800" stop="20261220161400 +0800" channel="上海都市频道">
+  <title>新老娘舅（5431）</title>
+ </programme>
+ <programme start="20261220161400 +0800" stop="20261220164000 +0800" channel="上海都市频道">
+  <title>人气美食（5177）</title>
+ </programme>
+ <programme start="20261220164000 +0800" stop="20261220170900 +0800" channel="上海都市频道">
+  <title>乐活上海（492）</title>
+ </programme>
+ <programme start="20261220170900 +0800" stop="20261220173100 +0800" channel="上海都市频道">
+  <title>开心全接触－极智装（1648）</title>
+ </programme>
+ <programme start="20261220173100 +0800" stop="20261220175800 +0800" channel="上海都市频道">
+  <title>老好的生活—银龄生活（109）</title>
+ </programme>
+ <programme start="20261220175800 +0800" stop="20261220190000 +0800" channel="上海都市频道">
+  <title>新老娘舅（5428）</title>
+ </programme>
+ <programme start="20261220190000 +0800" stop="20261220192900 +0800" channel="上海都市频道">
+  <title>老好的生活（341）</title>
+ </programme>
+ <programme start="20261220192900 +0800" stop="20261220202400 +0800" channel="上海都市频道">
+  <title>好吃记得夸我（305）　澳洲牛肉的自然好味道</title>
+ </programme>
+ <programme start="20261220202400 +0800" stop="20261220205000 +0800" channel="上海都市频道">
+  <title>36．7°C周末版（47）</title>
+ </programme>
+ <programme start="20261220205000 +0800" stop="20261220205500 +0800" channel="上海都市频道">
+  <title>AI科普荟－好物志（34）</title>
+ </programme>
+ <programme start="20261220205500 +0800" stop="20261220205600 +0800" channel="上海都市频道">
+  <title>一体化电视—公益篇</title>
+ </programme>
+ <programme start="20261220205600 +0800" stop="20261220215500 +0800" channel="上海都市频道">
+  <title>美食纪录片：风味人间第五季（6）</title>
+ </programme>
+ <programme start="20261220215500 +0800" stop="20261220224900 +0800" channel="上海都市频道">
+  <title>好吃记得夸我（305）</title>
+ </programme>
+ <programme start="20261220224900 +0800" stop="20261220231000 +0800" channel="上海都市频道">
+  <title>开心全接触－极智装（1648）</title>
+ </programme>
+ <programme start="20261220231000 +0800" stop="20261220234100 +0800" channel="上海都市频道">
+  <title>开心全接触－我们退休啦（2862）</title>
+ </programme>
+ <programme start="20261220234100 +0800" stop="20261221000000 +0800" channel="上海都市频道">
+  <title>老好的生活（341）</title>
+ </programme>
+ <programme start="20261220000000 +0800" stop="20261220060000 +0800" channel="上海哈哈炫动">
+  <title>祝您晚安</title>
+ </programme>
+ <programme start="20261220060000 +0800" stop="20261220060600 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（9）</title>
+ </programme>
+ <programme start="20261220060600 +0800" stop="20261220061400 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（10）</title>
+ </programme>
+ <programme start="20261220061400 +0800" stop="20261220062000 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（11）</title>
+ </programme>
+ <programme start="20261220062000 +0800" stop="20261220062700 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（12）</title>
+ </programme>
+ <programme start="20261220062700 +0800" stop="20261220063300 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（13）</title>
+ </programme>
+ <programme start="20261220063300 +0800" stop="20261220064000 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（14）</title>
+ </programme>
+ <programme start="20261220064000 +0800" stop="20261220064600 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（15）</title>
+ </programme>
+ <programme start="20261220064600 +0800" stop="20261220065200 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（16）</title>
+ </programme>
+ <programme start="20261220065200 +0800" stop="20261220070000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（11）</title>
+ </programme>
+ <programme start="20261220070000 +0800" stop="20261220072000 +0800" channel="上海哈哈炫动">
+  <title>动画片《愚公移山》（9、10）</title>
+ </programme>
+ <programme start="20261220072000 +0800" stop="20261220072800 +0800" channel="上海哈哈炫动">
   <title>星星班长之冒险空间（22）</title>
  </programme>
- <programme start="20261219072800 +0800" stop="20261219074100 +0800" channel="上海哈哈炫动">
+ <programme start="20261220072800 +0800" stop="20261220074100 +0800" channel="上海哈哈炫动">
   <title>欢乐蹦蹦跳（1239）</title>
  </programme>
- <programme start="20261219074100 +0800" stop="20261219080000 +0800" channel="上海哈哈炫动">
+ <programme start="20261220074100 +0800" stop="20261220075500 +0800" channel="上海哈哈炫动">
   <title>欢乐蹦蹦跳（1240）</title>
  </programme>
- <programme start="20261219080000 +0800" stop="20261219082300 +0800" channel="上海哈哈炫动">
-  <title>甜心格格三（8）</title>
+ <programme start="20261220075500 +0800" stop="20261220082200 +0800" channel="上海哈哈炫动">
+  <title>甜心格格三（14）</title>
  </programme>
- <programme start="20261219082300 +0800" stop="20261219083000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（18）</title>
+ <programme start="20261220082200 +0800" stop="20261220082900 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（17）</title>
  </programme>
- <programme start="20261219083000 +0800" stop="20261219085300 +0800" channel="上海哈哈炫动">
-  <title>甜心格格三（9）</title>
+ <programme start="20261220082900 +0800" stop="20261220085200 +0800" channel="上海哈哈炫动">
+  <title>甜心格格三（15）</title>
  </programme>
- <programme start="20261219085300 +0800" stop="20261219090100 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（11）</title>
+ <programme start="20261220085200 +0800" stop="20261220090000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（5）</title>
  </programme>
- <programme start="20261219090100 +0800" stop="20261219092300 +0800" channel="上海哈哈炫动">
-  <title>甜心格格三（10）</title>
+ <programme start="20261220090000 +0800" stop="20261220092200 +0800" channel="上海哈哈炫动">
+  <title>甜心格格三（16）</title>
  </programme>
- <programme start="20261219092300 +0800" stop="20261219093000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（4）</title>
+ <programme start="20261220092200 +0800" stop="20261220092500 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆一（7）</title>
  </programme>
- <programme start="20261219093000 +0800" stop="20261219100000 +0800" channel="上海哈哈炫动">
-  <title>甜心格格三（11）</title>
+ <programme start="20261220092500 +0800" stop="20261220093000 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆二（3）</title>
  </programme>
- <programme start="20261219100000 +0800" stop="20261219102300 +0800" channel="上海哈哈炫动">
-  <title>甜心格格三（12）</title>
+ <programme start="20261220093000 +0800" stop="20261220095300 +0800" channel="上海哈哈炫动">
+  <title>甜心格格三（17）</title>
  </programme>
- <programme start="20261219102300 +0800" stop="20261219103000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（6）</title>
- </programme>
- <programme start="20261219103000 +0800" stop="20261219110000 +0800" channel="上海哈哈炫动">
-  <title>甜心格格三（13）</title>
- </programme>
- <programme start="20261219110000 +0800" stop="20261219111200 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队在中国·中国之旅（18）</title>
- </programme>
- <programme start="20261219111200 +0800" stop="20261219112500 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队在中国·中国之旅（19）</title>
- </programme>
- <programme start="20261219112500 +0800" stop="20261219115000 +0800" channel="上海哈哈炫动">
-  <title>新闻同学（1298）</title>
- </programme>
- <programme start="20261219115000 +0800" stop="20261219115300 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆二（12）</title>
- </programme>
- <programme start="20261219115300 +0800" stop="20261219115900 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆一（9）</title>
- </programme>
- <programme start="20261219115900 +0800" stop="20261219121100 +0800" channel="上海哈哈炫动">
-  <title>中国巧姑娘之黄道婆（9）</title>
- </programme>
- <programme start="20261219121100 +0800" stop="20261219122200 +0800" channel="上海哈哈炫动">
-  <title>中国巧姑娘之黄道婆（10）</title>
- </programme>
- <programme start="20261219122200 +0800" stop="20261219123000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（11）</title>
- </programme>
- <programme start="20261219123000 +0800" stop="20261219125500 +0800" channel="上海哈哈炫动">
-  <title>新大头儿子和小头爸爸5（451、452）</title>
- </programme>
- <programme start="20261219125500 +0800" stop="20261219130000 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆二（2）</title>
- </programme>
- <programme start="20261219130000 +0800" stop="20261219132600 +0800" channel="上海哈哈炫动">
-  <title>新大头儿子和小头爸爸5（453、454）</title>
- </programme>
- <programme start="20261219132600 +0800" stop="20261219135100 +0800" channel="上海哈哈炫动">
-  <title>新大头儿子和小头爸爸5（455、456）</title>
- </programme>
- <programme start="20261219135100 +0800" stop="20261219135400 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆一（9）</title>
- </programme>
- <programme start="20261219135400 +0800" stop="20261219140000 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆三（11）</title>
- </programme>
- <programme start="20261219140000 +0800" stop="20261219142700 +0800" channel="上海哈哈炫动">
-  <title>新大头儿子和小头爸爸5（457、458）</title>
- </programme>
- <programme start="20261219142700 +0800" stop="20261219145200 +0800" channel="上海哈哈炫动">
-  <title>新大头儿子和小头爸爸5（459、460）</title>
- </programme>
- <programme start="20261219145200 +0800" stop="20261219150000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（7）</title>
- </programme>
- <programme start="20261219150000 +0800" stop="20261219151300 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（3）</title>
- </programme>
- <programme start="20261219151300 +0800" stop="20261219152700 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（4）</title>
- </programme>
- <programme start="20261219152700 +0800" stop="20261219154000 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（5）</title>
- </programme>
- <programme start="20261219154000 +0800" stop="20261219155200 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（6）</title>
- </programme>
- <programme start="20261219155200 +0800" stop="20261219160000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（14）</title>
- </programme>
- <programme start="20261219160000 +0800" stop="20261219161200 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（7）</title>
- </programme>
- <programme start="20261219161200 +0800" stop="20261219162600 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（8）</title>
- </programme>
- <programme start="20261219162600 +0800" stop="20261219163900 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（9）</title>
- </programme>
- <programme start="20261219163900 +0800" stop="20261219165100 +0800" channel="上海哈哈炫动">
-  <title>海底小纵队第六季（10）</title>
- </programme>
- <programme start="20261219165100 +0800" stop="20261219165400 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆三（3）</title>
- </programme>
- <programme start="20261219165400 +0800" stop="20261219170000 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆一（9）</title>
- </programme>
- <programme start="20261219170000 +0800" stop="20261219171400 +0800" channel="上海哈哈炫动">
-  <title>聪明的顺溜第二季（47）</title>
- </programme>
- <programme start="20261219171400 +0800" stop="20261219172900 +0800" channel="上海哈哈炫动">
-  <title>聪明的顺溜第二季（48）</title>
- </programme>
- <programme start="20261219172900 +0800" stop="20261219174300 +0800" channel="上海哈哈炫动">
-  <title>熊出没之小小世界（1）</title>
- </programme>
- <programme start="20261219174300 +0800" stop="20261219174900 +0800" channel="上海哈哈炫动">
+ <programme start="20261220095300 +0800" stop="20261220100100 +0800" channel="上海哈哈炫动">
   <title>星星班长之冒险空间（12）</title>
  </programme>
- <programme start="20261219174900 +0800" stop="20261219175700 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（18）</title>
+ <programme start="20261220100100 +0800" stop="20261220102500 +0800" channel="上海哈哈炫动">
+  <title>甜心格格三（18）</title>
  </programme>
- <programme start="20261219175700 +0800" stop="20261219181100 +0800" channel="上海哈哈炫动">
-  <title>奇妙萌可之奇迹公主（15）</title>
+ <programme start="20261220102500 +0800" stop="20261220105200 +0800" channel="上海哈哈炫动">
+  <title>甜心格格三（19）</title>
  </programme>
- <programme start="20261219181100 +0800" stop="20261219182600 +0800" channel="上海哈哈炫动">
-  <title>奇妙萌可之奇迹公主（16）</title>
+ <programme start="20261220105200 +0800" stop="20261220110000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（8）</title>
  </programme>
- <programme start="20261219182600 +0800" stop="20261219183200 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（7）</title>
+ <programme start="20261220110000 +0800" stop="20261220111200 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队在中国·中国之旅（20）</title>
  </programme>
- <programme start="20261219183200 +0800" stop="20261219183800 +0800" channel="上海哈哈炫动">
-  <title>星星班长一（8）</title>
+ <programme start="20261220111200 +0800" stop="20261220112500 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队在中国·中国之旅（21）</title>
  </programme>
- <programme start="20261219183800 +0800" stop="20261219184100 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆一（6）</title>
- </programme>
- <programme start="20261219184100 +0800" stop="20261219184600 +0800" channel="上海哈哈炫动">
-  <title>茶婆婆渔婆婆蚕婆婆二（5）</title>
- </programme>
- <programme start="20261219184600 +0800" stop="20261219190000 +0800" channel="上海哈哈炫动">
-  <title>荧星梦工厂（635）</title>
- </programme>
- <programme start="20261219190000 +0800" stop="20261219192700 +0800" channel="上海哈哈炫动">
+ <programme start="20261220112500 +0800" stop="20261220115000 +0800" channel="上海哈哈炫动">
   <title>新闻同学（1299）</title>
  </programme>
- <programme start="20261219192700 +0800" stop="20261219193900 +0800" channel="上海哈哈炫动">
-  <title>欢乐蹦蹦跳（1241）</title>
+ <programme start="20261220115000 +0800" stop="20261220115800 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（5）</title>
  </programme>
- <programme start="20261219193900 +0800" stop="20261219194600 +0800" channel="上海哈哈炫动">
+ <programme start="20261220115800 +0800" stop="20261220121000 +0800" channel="上海哈哈炫动">
+  <title>中国巧姑娘之黄道婆（11）</title>
+ </programme>
+ <programme start="20261220121000 +0800" stop="20261220122100 +0800" channel="上海哈哈炫动">
+  <title>中国巧姑娘之黄道婆（12）</title>
+ </programme>
+ <programme start="20261220122100 +0800" stop="20261220122400 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆三（4）</title>
+ </programme>
+ <programme start="20261220122400 +0800" stop="20261220123000 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆二（1）</title>
+ </programme>
+ <programme start="20261220123000 +0800" stop="20261220125500 +0800" channel="上海哈哈炫动">
+  <title>新大头儿子和小头爸爸5（461、462）</title>
+ </programme>
+ <programme start="20261220125500 +0800" stop="20261220130000 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆一（8）</title>
+ </programme>
+ <programme start="20261220130000 +0800" stop="20261220132600 +0800" channel="上海哈哈炫动">
+  <title>新大头儿子和小头爸爸5（463、464）</title>
+ </programme>
+ <programme start="20261220132600 +0800" stop="20261220135100 +0800" channel="上海哈哈炫动">
+  <title>新大头儿子和小头爸爸5（465、466）</title>
+ </programme>
+ <programme start="20261220135100 +0800" stop="20261220135400 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆二（2）</title>
+ </programme>
+ <programme start="20261220135400 +0800" stop="20261220140000 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆三（8）</title>
+ </programme>
+ <programme start="20261220140000 +0800" stop="20261220142700 +0800" channel="上海哈哈炫动">
+  <title>新大头儿子和小头爸爸5（467、468）</title>
+ </programme>
+ <programme start="20261220142700 +0800" stop="20261220145200 +0800" channel="上海哈哈炫动">
+  <title>新大头儿子和小头爸爸5（469、470）</title>
+ </programme>
+ <programme start="20261220145200 +0800" stop="20261220150000 +0800" channel="上海哈哈炫动">
   <title>星星班长之冒险空间（1）</title>
  </programme>
- <programme start="20261219194600 +0800" stop="20261219200100 +0800" channel="上海哈哈炫动">
-  <title>超级飞侠第十五季（8）</title>
+ <programme start="20261220150000 +0800" stop="20261220151300 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（11）</title>
  </programme>
- <programme start="20261219200100 +0800" stop="20261219201500 +0800" channel="上海哈哈炫动">
-  <title>超级飞侠第十五季（9）</title>
+ <programme start="20261220151300 +0800" stop="20261220152700 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（12）</title>
  </programme>
- <programme start="20261219201500 +0800" stop="20261219203000 +0800" channel="上海哈哈炫动">
-  <title>超级飞侠第十五季（10）</title>
+ <programme start="20261220152700 +0800" stop="20261220154000 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（13）</title>
  </programme>
- <programme start="20261219203000 +0800" stop="20261219204600 +0800" channel="上海哈哈炫动">
-  <title>喜羊羊与灰太狼之羊村守护者（36）</title>
+ <programme start="20261220154000 +0800" stop="20261220155200 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（14）</title>
  </programme>
- <programme start="20261219204600 +0800" stop="20261219210300 +0800" channel="上海哈哈炫动">
-  <title>喜羊羊与灰太狼之羊村守护者（37）</title>
+ <programme start="20261220155200 +0800" stop="20261220160000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（13）</title>
  </programme>
- <programme start="20261219210300 +0800" stop="20261219211900 +0800" channel="上海哈哈炫动">
-  <title>喜羊羊与灰太狼之羊村守护者（38）</title>
+ <programme start="20261220160000 +0800" stop="20261220161200 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（15）</title>
  </programme>
- <programme start="20261219211900 +0800" stop="20261219213600 +0800" channel="上海哈哈炫动">
-  <title>喜羊羊与灰太狼之羊村守护者（39）</title>
+ <programme start="20261220161200 +0800" stop="20261220162600 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（16）</title>
  </programme>
- <programme start="20261219213600 +0800" stop="20261219215200 +0800" channel="上海哈哈炫动">
-  <title>喜羊羊与灰太狼之羊村守护者（40）</title>
+ <programme start="20261220162600 +0800" stop="20261220163900 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（17）</title>
  </programme>
- <programme start="20261219215200 +0800" stop="20261219220000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（2）</title>
+ <programme start="20261220163900 +0800" stop="20261220165100 +0800" channel="上海哈哈炫动">
+  <title>海底小纵队第六季（18）</title>
  </programme>
- <programme start="20261219220000 +0800" stop="20261219222700 +0800" channel="上海哈哈炫动">
-  <title>哈哈地球人第二季（7）</title>
+ <programme start="20261220165100 +0800" stop="20261220165400 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆二（7）</title>
  </programme>
- <programme start="20261219222700 +0800" stop="20261219225200 +0800" channel="上海哈哈炫动">
-  <title>哈哈地球人第二季（8）</title>
+ <programme start="20261220165400 +0800" stop="20261220170000 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆三（9）</title>
  </programme>
- <programme start="20261219225200 +0800" stop="20261219230000 +0800" channel="上海哈哈炫动">
+ <programme start="20261220170000 +0800" stop="20261220171400 +0800" channel="上海哈哈炫动">
+  <title>聪明的顺溜第二季（49）</title>
+ </programme>
+ <programme start="20261220171400 +0800" stop="20261220172900 +0800" channel="上海哈哈炫动">
+  <title>聪明的顺溜第二季（50）</title>
+ </programme>
+ <programme start="20261220172900 +0800" stop="20261220174300 +0800" channel="上海哈哈炫动">
+  <title>熊出没之小小世界（2）</title>
+ </programme>
+ <programme start="20261220174300 +0800" stop="20261220174900 +0800" channel="上海哈哈炫动">
   <title>星星班长之冒险空间（23）</title>
  </programme>
- <programme start="20261219230000 +0800" stop="20261219232700 +0800" channel="上海哈哈炫动">
-  <title>哈哈地球人第二季（9）</title>
+ <programme start="20261220174900 +0800" stop="20261220175700 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（3）</title>
  </programme>
- <programme start="20261219232700 +0800" stop="20261219235200 +0800" channel="上海哈哈炫动">
-  <title>哈哈地球人第二季（10）</title>
+ <programme start="20261220175700 +0800" stop="20261220181100 +0800" channel="上海哈哈炫动">
+  <title>奇妙萌可之奇迹公主（17）</title>
  </programme>
- <programme start="20261219235200 +0800" stop="20261220000000 +0800" channel="上海哈哈炫动">
-  <title>星星班长之冒险空间（16）</title>
+ <programme start="20261220181100 +0800" stop="20261220182600 +0800" channel="上海哈哈炫动">
+  <title>奇妙萌可之奇迹公主（18）</title>
+ </programme>
+ <programme start="20261220182600 +0800" stop="20261220183200 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（9）</title>
+ </programme>
+ <programme start="20261220183200 +0800" stop="20261220183800 +0800" channel="上海哈哈炫动">
+  <title>星星班长一（10）</title>
+ </programme>
+ <programme start="20261220183800 +0800" stop="20261220184100 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆三（2）</title>
+ </programme>
+ <programme start="20261220184100 +0800" stop="20261220184600 +0800" channel="上海哈哈炫动">
+  <title>茶婆婆渔婆婆蚕婆婆二（1）</title>
+ </programme>
+ <programme start="20261220184600 +0800" stop="20261220190000 +0800" channel="上海哈哈炫动">
+  <title>荧星梦工厂（636）</title>
+ </programme>
+ <programme start="20261220190000 +0800" stop="20261220192700 +0800" channel="上海哈哈炫动">
+  <title>新闻同学（1299）</title>
+ </programme>
+ <programme start="20261220192700 +0800" stop="20261220194000 +0800" channel="上海哈哈炫动">
+  <title>欢乐蹦蹦跳（1242）</title>
+ </programme>
+ <programme start="20261220194000 +0800" stop="20261220195300 +0800" channel="上海哈哈炫动">
+  <title>超级飞侠第十五季（11）</title>
+ </programme>
+ <programme start="20261220195300 +0800" stop="20261220200100 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（17）</title>
+ </programme>
+ <programme start="20261220200100 +0800" stop="20261220201500 +0800" channel="上海哈哈炫动">
+  <title>超级飞侠第十五季（12）</title>
+ </programme>
+ <programme start="20261220201500 +0800" stop="20261220203000 +0800" channel="上海哈哈炫动">
+  <title>超级飞侠第十五季（13）</title>
+ </programme>
+ <programme start="20261220203000 +0800" stop="20261220204600 +0800" channel="上海哈哈炫动">
+  <title>喜羊羊与灰太狼之羊村守护者（41）</title>
+ </programme>
+ <programme start="20261220204600 +0800" stop="20261220210300 +0800" channel="上海哈哈炫动">
+  <title>喜羊羊与灰太狼之羊村守护者（42）</title>
+ </programme>
+ <programme start="20261220210300 +0800" stop="20261220211900 +0800" channel="上海哈哈炫动">
+  <title>喜羊羊与灰太狼之羊村守护者（43）</title>
+ </programme>
+ <programme start="20261220211900 +0800" stop="20261220213600 +0800" channel="上海哈哈炫动">
+  <title>喜羊羊与灰太狼之羊村守护者（44）</title>
+ </programme>
+ <programme start="20261220213600 +0800" stop="20261220215200 +0800" channel="上海哈哈炫动">
+  <title>喜羊羊与灰太狼之羊村守护者（45）</title>
+ </programme>
+ <programme start="20261220215200 +0800" stop="20261220220000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（21）</title>
+ </programme>
+ <programme start="20261220220000 +0800" stop="20261220222700 +0800" channel="上海哈哈炫动">
+  <title>哈哈地球人第二季（11）</title>
+ </programme>
+ <programme start="20261220222700 +0800" stop="20261220225200 +0800" channel="上海哈哈炫动">
+  <title>哈哈地球人第二季（12）</title>
+ </programme>
+ <programme start="20261220225200 +0800" stop="20261220230000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（9）</title>
+ </programme>
+ <programme start="20261220230000 +0800" stop="20261220232700 +0800" channel="上海哈哈炫动">
+  <title>哈哈地球人第二季（13）</title>
+ </programme>
+ <programme start="20261220232700 +0800" stop="20261220234000 +0800" channel="上海哈哈炫动">
+  <title>哈哈地球人第三季（1）</title>
+ </programme>
+ <programme start="20261220234000 +0800" stop="20261220235200 +0800" channel="上海哈哈炫动">
+  <title>哈哈地球人第三季（2）</title>
+ </programme>
+ <programme start="20261220235200 +0800" stop="20261221000000 +0800" channel="上海哈哈炫动">
+  <title>星星班长之冒险空间（20）</title>
  </programme>
 </tv>
