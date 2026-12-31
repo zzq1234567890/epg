@@ -26,6 +26,7 @@
   </channel>
   <programme start="20270101070000 +0800" stop="20270101075500 +0800" channel="澳視澳門 91台">
     <title lang="zh">早晨新聞</title>
+    <live/>
   </programme>
   <programme start="20270101075500 +0800" stop="20270101080000 +0800" channel="澳視澳門 91台">
     <title lang="zh">國歌</title>
@@ -395,6 +396,7 @@
   </programme>
   <programme start="20270101070000 +0800" stop="20270101075500 +0800" channel="澳門資訊 94台">
     <title lang="zh">早晨新聞</title>
+    <live/>
   </programme>
   <programme start="20270101075500 +0800" stop="20270101080000 +0800" channel="澳門資訊 94台">
     <title lang="zh">國歌</title>
@@ -935,13 +937,13 @@
   </programme>
   <programme start="20270101052000 +0800" stop="20270101070000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">第二十三屆《澳廣視至愛新聽力》頒獎音樂會</title>
-    <live/>
   </programme>
   <programme start="20270101070000 +0800" stop="20270101072500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">“葡”出個味蕾</title>
   </programme>
   <programme start="20270101072500 +0800" stop="20270101075500 +0800" channel="澳門-Macau 96台">
     <title lang="zh">英語新聞</title>
+    <live/>
   </programme>
   <programme start="20270101075500 +0800" stop="20270101080000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">國歌</title>
